@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 17:19 UTC
+## Latest list — 2026-11-28 18:21 UTC
 
-New gems created between 2026-11-28 16:19 UTC and 2026-11-28 17:19 UTC.
+New gems created between 2026-11-28 17:19 UTC and 2026-11-28 18:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-28T17-19-11-601733Z.csv)
+[Full CSV](data/new-gems-2026-11-28T18-21-37-207525Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-28 16:35:41 | [delivrie](https://rubygems.org/gems/delivrie) | 0.1.1 | Surce Inc | MIT | Send transactional email and broadcasts, manage domains, contacts, templates an… |
-| 2026-11-28 16:48:48 | [libo11y](https://rubygems.org/gems/libo11y) | 0.2.0 | James Ainslie | Apache-2.0 | One-call OpenTelemetry setup with unified configuration, W3C context propagatio… |
-| 2026-11-28 17:01:32 | [crawlora-nba](https://rubygems.org/gems/crawlora-nba) | 0.1.1 | Crawlora | MIT | Ruby client for Crawlora's hosted NBA API. Covers games, standings, player and… |
-| 2026-11-28 17:06:39 | [crawlora-faceit](https://rubygems.org/gems/crawlora-faceit) | 0.1.1 | Crawlora | MIT | Ruby client for Crawlora's hosted FACEIT API. Covers leaderboards, players, tea… |
+| 2026-11-28 17:59:48 | [crawlora-mlb](https://rubygems.org/gems/crawlora-mlb) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted MLB API. Covers game schedules and details, b… |
+| 2026-11-28 18:07:29 | [crawlora-yahoo-sports](https://rubygems.org/gems/crawlora-yahoo-sports) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Yahoo Sports API. Covers league, team, player… |
 
 ## Data source
 
