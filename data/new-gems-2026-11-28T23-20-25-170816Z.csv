@@ -1,0 +1,40 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-28T22:31:43.405Z,rhoella,0.1.0,84,Metanorma,BSD-2-Clause,"Rhoella — from the Greek rhoia, the flow — a minimal Fluent localization engine: messages with pattern values, variable and message-reference placeables, selectors with exact matching, bounded resolution with cycle errors."
+2026-11-28T22:40:31.051Z,renewal-window-report,1.0.0,63,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of accounts with ARR and renewal date, bucket them as overdue, 0-30, 31-60, 61-90 or 91+ days to renewal, show accounts, ARR and share of total ARR per bucket, and list what renews within 30 days. Offline."
+2026-11-28T22:40:33.163Z,account-owner-load-report,1.0.0,60,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of accounts with owner and tier (1, 2, 3), show accounts per owner, tier 1 accounts, share of all accounts and an OVER LIMIT flag, then the average, the spread and who carries the most and fewest accounts. Offline."
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T22:49:40.771Z,lobzique,0.1.1,13,Jury Razumau,MIT,Rust-based Nokogiri replacement
