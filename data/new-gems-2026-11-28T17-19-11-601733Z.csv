@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-28T16:35:41.368Z,delivrie,0.1.1,94,Surce Inc,MIT,"Send transactional email and broadcasts, manage domains, contacts, templates and automations, work the Inbox and verify webhooks with Delivrie. No runtime dependencies."
+2026-11-28T16:48:48.762Z,libo11y,0.2.0,117,James Ainslie,Apache-2.0,"One-call OpenTelemetry setup with unified configuration, W3C context propagation, sensitivity redaction, application attribute registries, and three-way log/trace/metric correlation."
+2026-11-28T17:01:32.398Z,crawlora-nba,0.1.1,37,Crawlora,MIT,"Ruby client for Crawlora's hosted NBA API. Covers games, standings, player and team statistics, play-by-play, and dashboards across 70 endpoints."
+2026-11-28T17:06:39.884Z,crawlora-faceit,0.1.1,18,Crawlora,MIT,"Ruby client for Crawlora's hosted FACEIT API. Covers leaderboards, players, teams, matches, tournaments, clips, hubs, and public game modes across 35 endpoints."
