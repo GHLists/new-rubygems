@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-28T18:51:46.232Z,site_paths,0.1.0,56,Bodik,Apache-2.0,"Stop a site from telling strangers which private routes exist: a wall for Rack (Rails, Sinatra). No dependencies."
+2026-11-28T19:13:59.521Z,sqlite_doctor,0.4.0,15,Alex Kholodniak,MIT,"Runs pending migrations on a copy of the SQLite database, records the SQL ActiveRecord ran, and scans it with the sqlite-doctor binary. Adds bin/rails sqlite_doctor:check."

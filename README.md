@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 18:21 UTC
+## Latest list — 2026-11-28 19:22 UTC
 
-New gems created between 2026-11-28 17:19 UTC and 2026-11-28 18:21 UTC.
+New gems created between 2026-11-28 18:21 UTC and 2026-11-28 19:22 UTC.
 
-[Full CSV](data/new-gems-2026-11-28T18-21-37-207525Z.csv)
+[Full CSV](data/new-gems-2026-11-28T19-22-01-930911Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-28 17:59:48 | [crawlora-mlb](https://rubygems.org/gems/crawlora-mlb) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted MLB API. Covers game schedules and details, b… |
-| 2026-11-28 18:07:29 | [crawlora-yahoo-sports](https://rubygems.org/gems/crawlora-yahoo-sports) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Yahoo Sports API. Covers league, team, player… |
+| 2026-11-28 18:51:46 | [site_paths](https://rubygems.org/gems/site_paths) | 0.1.0 | Bodik | Apache-2.0 | Stop a site from telling strangers which private routes exist: a wall for Rack… |
+| 2026-11-28 19:13:59 | [sqlite_doctor](https://rubygems.org/gems/sqlite_doctor) | 0.4.0 | Alex Kholodniak | MIT | Runs pending migrations on a copy of the SQLite database, records the SQL Activ… |
 
 ## Data source
 
