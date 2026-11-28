@@ -1,0 +1,40 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T20:22:05.179Z,lobzique,0.1.0,16,Jury Razumau,MIT,Rust-based Nokogiri replacement
+2026-11-28T21:09:32.354Z,trigger-event-freshness,1.0.0,21,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of trigger events (funding, hiring, leadership change) with the date you saw each one, show how many days old it is and whether it is still inside your act-by window. Offline."
+2026-11-28T21:09:34.494Z,win-loss-reason-report,1.0.0,20,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of closed deals with an outcome, a reason and an amount, print the win rate and the lost and won reasons ranked by count, share and money. Offline."
+2026-11-28T21:18:26.742Z,sqlite_doctor,0.4.2,1,Alex Kholodniak,MIT,"Runs pending migrations on a copy of the SQLite database, records the SQL ActiveRecord ran, and scans it with the sqlite-doctor binary. Adds bin/rails sqlite_doctor:check."
