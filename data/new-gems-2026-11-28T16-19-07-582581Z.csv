@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-28T15:31:54.066Z,delivrie,0.1.0,71,South Circle,MIT,"Send transactional email and broadcasts, manage domains, contacts, templates and automations, work the Inbox and verify webhooks with Delivrie. No runtime dependencies."
+2026-11-28T16:03:26.408Z,critiqs-rails,0.5.0,59,Noah Jung,MIT,"Adds Critiqs to a Rails app's pages with one view helper, critiqs_tag, and serves Critiqs's browser bundle through the app's asset pipeline (Propshaft or Sprockets)."
