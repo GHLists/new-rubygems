@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-28 19:22 UTC
+## Latest list — 2026-11-28 20:19 UTC
 
-New gems created between 2026-11-28 18:21 UTC and 2026-11-28 19:22 UTC.
+New gems created between 2026-11-28 19:22 UTC and 2026-11-28 20:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-28T19-22-01-930911Z.csv)
+[Full CSV](data/new-gems-2026-11-28T20-19-23-289518Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-28 18:51:46 | [site_paths](https://rubygems.org/gems/site_paths) | 0.1.0 | Bodik | Apache-2.0 | Stop a site from telling strangers which private routes exist: a wall for Rack… |
-| 2026-11-28 19:13:59 | [sqlite_doctor](https://rubygems.org/gems/sqlite_doctor) | 0.4.0 | Alex Kholodniak | MIT | Runs pending migrations on a copy of the SQLite database, records the SQL Activ… |
+| 2026-11-28 19:35:04 | [ironhide_html_to_pdf](https://rubygems.org/gems/ironhide_html_to_pdf) | 1.0.0 | Oxbloom Software LLC | Nonstandard | Zero-compilation Ruby SDK over the Ironhide libhtml_to_pdf C ABI v1. |
+| 2026-11-28 19:45:08 | [postwire](https://rubygems.org/gems/postwire) | 0.1.0 | Dean Perry | MIT | The Ruby and Rails SDK for Postwire |
 
 ## Data source
 

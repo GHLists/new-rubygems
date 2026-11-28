@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-28T19:35:04.956Z,ironhide_html_to_pdf,1.0.0,48,Oxbloom Software LLC,Nonstandard,Zero-compilation Ruby SDK over the Ironhide libhtml_to_pdf C ABI v1.
+2026-11-28T19:45:08.835Z,postwire,0.1.0,60,Dean Perry,MIT,The Ruby and Rails SDK for Postwire
