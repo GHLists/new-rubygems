@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T00:11:08.701Z,backlink-anchor-mix,1.0.0,8,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of backlinks (source url, anchor text, rel) classify each anchor as branded, exact match, partial match, naked url, generic, empty or other, and show counts and shares. Offline."
+2026-11-29T00:11:11.275Z,competitor-mention-tally,1.0.0,4,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of deal notes and a list of competitors with aliases, count whole-word, case-insensitive mentions, the deals that name each competitor, and the deals that name two or more. Offline."
+2026-11-29T00:16:02.789Z,rhoella,0.1.2,0,Metanorma,BSD-2-Clause,"Rhoella — from the Greek rhoia, the flow — a minimal Fluent localization engine: messages with pattern values, variable and message-reference placeables, selectors with exact matching, bounded resolution with cycle errors."
