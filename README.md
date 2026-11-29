@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 07:20 UTC
+## Latest list — 2026-11-29 08:19 UTC
 
-New gems created between 2026-11-29 06:19 UTC and 2026-11-29 07:20 UTC.
+New gems created between 2026-11-29 07:20 UTC and 2026-11-29 08:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T07-20-06-359409Z.csv)
+[Full CSV](data/new-gems-2026-11-29T08-19-01-573662Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 06:26:55 | [steep-kit](https://rubygems.org/gems/steep-kit) | 0.1.1 | Mike Eirih | MIT | Companion toolkit for Ruby applications and gems typed with inline RBS and chec… |
-| 2026-11-29 06:27:03 | [personalized_song_gift](https://rubygems.org/gems/personalized_song_gift) | 0.1.0 | Personalized Song Gift | MIT | A personalized song gift with their name in the chorus, written from your story… |
+| 2026-11-29 07:25:18 | [phone-format-check](https://rubygems.org/gems/phone-format-check) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of contact ids and phone numbers, classify eac… |
+| 2026-11-29 07:25:19 | [reply-hour-histogram](https://rubygems.org/gems/reply-hour-histogram) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of reply ids, yyyy-mm-dd HH:mm timestamps and… |
 
 ## Data source
 
