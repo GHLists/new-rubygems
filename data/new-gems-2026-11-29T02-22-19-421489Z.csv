@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T01:53:20.138Z,magi2,0.1.0,56,Andy Wang,MIT,Opens the Magi 2 browser app and prints short prompt and review tips for text-to-video and image-to-video work.
+2026-11-29T02:03:13.772Z,serp-snippet-length-check,1.0.0,48,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of pages (url, title, description) count characters after trimming, classify each title and description as missing, too short, ok or too long against limits you set, and list pages to fix and duplicate texts. Offline."
+2026-11-29T02:03:15.502Z,post-format-mix,1.0.0,43,OneGTMLab,MIT,"Ruby CLI and library: from a CSV of posts (date, format, impressions) show the posts per format, share of posts, total, average and median impressions and the best post date of each, the most used format and the format with the highest average. Offline."
