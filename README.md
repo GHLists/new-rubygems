@@ -9,17 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 00:20 UTC
+## Latest list — 2026-11-29 01:19 UTC
 
-New gems created between 2026-11-28 23:20 UTC and 2026-11-29 00:20 UTC.
+New gems created between 2026-11-29 00:20 UTC and 2026-11-29 01:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T00-20-39-69962Z.csv)
+[Full CSV](data/new-gems-2026-11-29T01-19-22-595356Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 00:11:08 | [backlink-anchor-mix](https://rubygems.org/gems/backlink-anchor-mix) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of backlinks (source url, anchor text, rel) cl… |
-| 2026-11-29 00:11:11 | [competitor-mention-tally](https://rubygems.org/gems/competitor-mention-tally) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of deal notes and a list of competitors with a… |
-| 2026-11-29 00:16:02 | [rhoella](https://rubygems.org/gems/rhoella) | 0.1.2 | Metanorma | BSD-2-Clause | Rhoella — from the Greek rhoia, the flow — a minimal Fluent localization engine… |
+| 2026-11-29 00:45:08 | [base58_native](https://rubygems.org/gems/base58_native) | 0.1.0 | Pocketflows | MIT | Drop-in, behaviour-identical native replacement for Pocketflows' pure-Ruby Base… |
+| 2026-11-29 00:45:08 | [base58_native](https://rubygems.org/gems/base58_native) | 0.1.0 | Pocketflows | MIT | Drop-in, behaviour-identical native replacement for Pocketflows' pure-Ruby Base… |
+| 2026-11-29 00:45:08 | [base58_native](https://rubygems.org/gems/base58_native) | 0.1.0 | Pocketflows | MIT | Drop-in, behaviour-identical native replacement for Pocketflows' pure-Ruby Base… |
+| 2026-11-29 00:45:08 | [base58_native](https://rubygems.org/gems/base58_native) | 0.1.0 | Pocketflows | MIT | Drop-in, behaviour-identical native replacement for Pocketflows' pure-Ruby Base… |
+| 2026-11-29 00:58:13 | [diverse_shuffle](https://rubygems.org/gems/diverse_shuffle) | 0.1.0 | Love Wins Media, Inc. | MIT | Places songs in a random order under hard rules (how far apart neighbouring son… |
+| 2026-11-29 00:58:13 | [diverse_shuffle](https://rubygems.org/gems/diverse_shuffle) | 0.1.0 | Love Wins Media, Inc. | MIT | Places songs in a random order under hard rules (how far apart neighbouring son… |
+| 2026-11-29 01:12:50 | [boto-rb-scalar](https://rubygems.org/gems/boto-rb-scalar) | 0.21.0 | Evo Tech Builder | MIT | Scalar API reference for Boto apps, served by the :scalar plugin. |
 
 ## Data source
 
