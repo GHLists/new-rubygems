@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T18:22:48.507Z,torobi,0.1.0,34,takahashim,MIT,"Torobi describes models and training objectives in a Ruby Graph DSL, compiles them to an immutable GraphConfig IR, and executes training through an MLX-backed engine. Aimed at fine-tuning and distilling known architectures locally, without owning the training loop."
+2026-11-29T18:22:48.507Z,torobi,0.1.0,34,takahashim,MIT,"Torobi describes models and training objectives in a Ruby Graph DSL, compiles them to an immutable GraphConfig IR, and executes training through an MLX-backed engine. Aimed at fine-tuning and distilling known architectures locally, without owning the training loop."
+2026-11-29T19:01:52.539Z,telethon,0.1.0,38,shogi-dojo,MIT,"Pure-Ruby MTProto 2.0 client ported from Telethon (Python). Logs in as a user (code, 2FA, QR) and reads, exports, sends, edits, forwards, deletes and downloads messages. Zero runtime dependencies; also compiles to a native binary with Spinel."
+2026-11-29T19:18:41.838Z,kiyt,1.0.0,0,KIYT Labs,Apache-2.0,Official KIYT Brain API client

@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 18:19 UTC
+## Latest list — 2026-11-29 19:21 UTC
 
-New gems created between 2026-11-29 17:20 UTC and 2026-11-29 18:19 UTC.
+New gems created between 2026-11-29 18:19 UTC and 2026-11-29 19:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T18-19-50-559175Z.csv)
+[Full CSV](data/new-gems-2026-11-29T19-21-15-023735Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 17:25:26 | [crawlora-boardgamegeek](https://rubygems.org/gems/crawlora-boardgamegeek) | 0.2.0 | Crawlora | MIT | Ruby client for Crawlora's hosted BoardGameGeek API. Covers public game, geekli… |
-| 2026-11-29 17:41:27 | [crawlora-instagram](https://rubygems.org/gems/crawlora-instagram) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Instagram API. Covers public profile, post, c… |
-| 2026-11-29 17:41:51 | [crawlora-linkedin](https://rubygems.org/gems/crawlora-linkedin) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted LinkedIn API. Covers public company and produ… |
-| 2026-11-29 17:48:54 | [hybrid_scraper](https://rubygems.org/gems/hybrid_scraper) | 0.1.1 | Alenkaa Uther Argan | MIT | A Ruby library that fetches pages with fast static HTTP requests and falls back… |
-| 2026-11-29 17:52:01 | [sloop-base](https://rubygems.org/gems/sloop-base) | 0.1.2 | Jorge Lebrijo | MIT | Provides the App and Cred helpers shared by Stableloop applications. |
+| 2026-11-29 18:22:48 | [torobi](https://rubygems.org/gems/torobi) | 0.1.0 | takahashim | MIT | Torobi describes models and training objectives in a Ruby Graph DSL, compiles t… |
+| 2026-11-29 18:22:48 | [torobi](https://rubygems.org/gems/torobi) | 0.1.0 | takahashim | MIT | Torobi describes models and training objectives in a Ruby Graph DSL, compiles t… |
+| 2026-11-29 19:01:52 | [telethon](https://rubygems.org/gems/telethon) | 0.1.0 | shogi-dojo | MIT | Pure-Ruby MTProto 2.0 client ported from Telethon (Python). Logs in as a user (… |
+| 2026-11-29 19:18:41 | [kiyt](https://rubygems.org/gems/kiyt) | 1.0.0 | KIYT Labs | Apache-2.0 | Official KIYT Brain API client |
 
 ## Data source
 
