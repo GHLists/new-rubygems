@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T15:36:54.174Z,env-gateway,0.1.1,82,chanmio-se,MIT,"Env::Gateway provides a minimal credential gateway for Ruby applications. It centralizes credential definitions, resolves values through pluggable providers, and keeps secret values out of logs, exceptions, and inspect output."

@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 15:21 UTC
+## Latest list — 2026-11-29 16:20 UTC
 
-New gems created between 2026-11-29 14:18 UTC and 2026-11-29 15:21 UTC.
+New gems created between 2026-11-29 15:21 UTC and 2026-11-29 16:20 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T15-21-37-167643Z.csv)
+[Full CSV](data/new-gems-2026-11-29T16-20-23-013552Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 14:52:51 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.1.0 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
+| 2026-11-29 15:36:54 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.1.1 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
 
 ## Data source
 
