@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 03:20 UTC
+## Latest list — 2026-11-29 04:18 UTC
 
-New gems created between 2026-11-29 02:22 UTC and 2026-11-29 03:20 UTC.
+New gems created between 2026-11-29 03:20 UTC and 2026-11-29 04:18 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T03-20-21-894419Z.csv)
+[Full CSV](data/new-gems-2026-11-29T04-18-54-758829Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 03:17:51 | [boto-rb-scalar](https://rubygems.org/gems/boto-rb-scalar) | 0.22.1 | Evo Tech Builder | MIT | Scalar API reference for Boto apps, served by the :scalar plugin. |
-| 2026-11-29 03:18:34 | [comicinfo-comic_vine](https://rubygems.org/gems/comicinfo-comic_vine) | 0.1.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches Comic Vine for an issue, and… |
-| 2026-11-29 03:18:56 | [comicinfo-metron](https://rubygems.org/gems/comicinfo-metron) | 0.1.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches Metron for an issue, and retu… |
-| 2026-11-29 03:19:35 | [comicinfo-grand_comics_database](https://rubygems.org/gems/comicinfo-grand_comics_database) | 0.1.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches the Grand Comics Database for… |
+| 2026-11-29 03:38:07 | [search-intent-mix](https://rubygems.org/gems/search-intent-mix) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of keywords with an intent label you assigned… |
+| 2026-11-29 03:38:09 | [enrichment-retry-picker](https://rubygems.org/gems/enrichment-retry-picker) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of record_id, status (ok, not_found, error) an… |
+| 2026-11-29 04:10:51 | [boto-rb-scalar](https://rubygems.org/gems/boto-rb-scalar) | 0.23.0 | Evo Tech Builder | MIT | Scalar API reference for Boto apps, served by the :scalar plugin. |
 
 ## Data source
 
