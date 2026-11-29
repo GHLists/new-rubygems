@@ -9,17 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 05:18 UTC
+## Latest list — 2026-11-29 06:19 UTC
 
-New gems created between 2026-11-29 04:18 UTC and 2026-11-29 05:18 UTC.
+New gems created between 2026-11-29 05:18 UTC and 2026-11-29 06:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T05-18-59-244623Z.csv)
+[Full CSV](data/new-gems-2026-11-29T06-19-14-588749Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 04:22:31 | [boto-rb-scalar](https://rubygems.org/gems/boto-rb-scalar) | 0.23.1 | Evo Tech Builder | MIT | Scalar API reference for Boto apps, served by the :scalar plugin. |
-| 2026-11-29 05:03:15 | [crm-stage-map-check](https://rubygems.org/gems/crm-stage-map-check) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of record ids with an old stage and the new st… |
-| 2026-11-29 05:03:17 | [gtm-spend-share-report](https://rubygems.org/gems/gtm-spend-share-report) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of items with a layer label you assigned and a… |
+| 2026-11-29 05:40:18 | [comicinfo-comic_vine](https://rubygems.org/gems/comicinfo-comic_vine) | 0.2.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches Comic Vine for an issue, and… |
+| 2026-11-29 05:40:33 | [comicinfo-metron](https://rubygems.org/gems/comicinfo-metron) | 0.2.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches Metron for an issue, and retu… |
+| 2026-11-29 05:40:54 | [comicinfo-grand_comics_database](https://rubygems.org/gems/comicinfo-grand_comics_database) | 0.2.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches the Grand Comics Database for… |
+| 2026-11-29 05:56:44 | [steep-kit](https://rubygems.org/gems/steep-kit) | 0.1.0 | Mike Eirih | MIT | Companion toolkit for Ruby applications and gems typed with inline RBS and chec… |
+| 2026-11-29 06:13:17 | [product-whitespace-map](https://rubygems.org/gems/product-whitespace-map) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of account and product pairs, count owners per… |
+| 2026-11-29 06:13:19 | [nps-segment-report](https://rubygems.org/gems/nps-segment-report) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of respondent, segment and a 0 to 10 score, co… |
 
 ## Data source
 
