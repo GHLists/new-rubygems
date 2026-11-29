@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T17:25:26.82Z,crawlora-boardgamegeek,0.2.0,75,Crawlora,MIT,"Ruby client for Crawlora's hosted BoardGameGeek API. Covers public game, geeklist, review, thread, and taxonomy data across 18 endpoints."
+2026-11-29T17:41:27.601Z,crawlora-instagram,0.1.0,66,Crawlora,MIT,"Ruby client for Crawlora's hosted Instagram API. Covers public profile, post, comment, and Reels data across 5 endpoints."
+2026-11-29T17:41:51.068Z,crawlora-linkedin,0.1.0,64,Crawlora,MIT,Ruby client for Crawlora's hosted LinkedIn API. Covers public company and product catalogue data across 5 endpoints.
+2026-11-29T17:48:54.971Z,hybrid_scraper,0.1.1,56,Alenkaa Uther Argan,MIT,A Ruby library that fetches pages with fast static HTTP requests and falls back to a headless browser when JavaScript rendering is required.
+2026-11-29T17:52:01.982Z,sloop-base,0.1.2,63,Jorge Lebrijo,MIT,Provides the App and Cred helpers shared by Stableloop applications.
