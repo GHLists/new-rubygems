@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 11:20 UTC
+## Latest list — 2026-11-29 12:21 UTC
 
-New gems created between 2026-11-29 10:19 UTC and 2026-11-29 11:20 UTC.
+New gems created between 2026-11-29 11:20 UTC and 2026-11-29 12:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T11-20-13-452689Z.csv)
+[Full CSV](data/new-gems-2026-11-29T12-21-22-190125Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 10:29:30 | [sloop-base](https://rubygems.org/gems/sloop-base) | 0.1.0 | Jorge Lebrijo | MIT | Provides the App and Cred helpers shared by Stableloop applications. |
-| 2026-11-29 11:06:57 | [vanishly](https://rubygems.org/gems/vanishly) | 4.2.0 | Dennis Pohlmann | GPL-3.0-or-later | Crypto format v1 of Vanishly (AES-256-GCM, HKDF, PBKDF2) with OpenSSL, and one… |
-| 2026-11-29 11:12:47 | [spectar](https://rubygems.org/gems/spectar) | 0.0.1 | siddhantsr |  | spectar |
-| 2026-11-29 11:12:49 | [basescale](https://rubygems.org/gems/basescale) | 0.0.1 | siddhantsr |  | basescale |
+| 2026-11-29 11:59:24 | [jp-postal-lookup-search](https://rubygems.org/gems/jp-postal-lookup-search) | 1.0.0 | Justin Ang | MIT | Japanese postal code and address lookup with partial matching and normalization. |
 
 ## Data source
 
