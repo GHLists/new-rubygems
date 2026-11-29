@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 16:20 UTC
+## Latest list — 2026-11-29 17:20 UTC
 
-New gems created between 2026-11-29 15:21 UTC and 2026-11-29 16:20 UTC.
+New gems created between 2026-11-29 16:20 UTC and 2026-11-29 17:20 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T16-20-23-013552Z.csv)
+[Full CSV](data/new-gems-2026-11-29T17-20-33-848861Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 15:36:54 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.1.1 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
+| 2026-11-29 17:12:01 | [crawlora-yahoo-finance](https://rubygems.org/gems/crawlora-yahoo-finance) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Yahoo Finance API. Covers quotes, market data… |
+| 2026-11-29 17:13:32 | [crawlora-draftkings](https://rubygems.org/gems/crawlora-draftkings) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted DraftKings API. Covers public sportsbook, rac… |
+| 2026-11-29 17:15:15 | [crawlora-rottentomatoes](https://rubygems.org/gems/crawlora-rottentomatoes) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Rotten Tomatoes API. Covers movie and TV disc… |
+| 2026-11-29 17:15:35 | [crawlora-x](https://rubygems.org/gems/crawlora-x) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted X API. Covers post search and details, profil… |
 
 ## Data source
 
