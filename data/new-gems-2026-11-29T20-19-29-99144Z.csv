@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T19:27:28.265Z,copytop,0.1.0,70,copy.top,MIT,"copy.top (https://copy.top) tracks what top traders buy and sell on fomo, pumpfun and Hyperliquid, and lets people copy them. This gem wraps the public, read-only REST API: trader leaderboard, trader profiles, coins top traders are buying now, money flow, live trades, alerts and Hyperliquid markets…"
