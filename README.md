@@ -9,20 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 06:19 UTC
+## Latest list — 2026-11-29 07:20 UTC
 
-New gems created between 2026-11-29 05:18 UTC and 2026-11-29 06:19 UTC.
+New gems created between 2026-11-29 06:19 UTC and 2026-11-29 07:20 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T06-19-14-588749Z.csv)
+[Full CSV](data/new-gems-2026-11-29T07-20-06-359409Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 05:40:18 | [comicinfo-comic_vine](https://rubygems.org/gems/comicinfo-comic_vine) | 0.2.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches Comic Vine for an issue, and… |
-| 2026-11-29 05:40:33 | [comicinfo-metron](https://rubygems.org/gems/comicinfo-metron) | 0.2.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches Metron for an issue, and retu… |
-| 2026-11-29 05:40:54 | [comicinfo-grand_comics_database](https://rubygems.org/gems/comicinfo-grand_comics_database) | 0.2.0 | Shane Becker | MIT | A metadata source for the comicinfo gem: searches the Grand Comics Database for… |
-| 2026-11-29 05:56:44 | [steep-kit](https://rubygems.org/gems/steep-kit) | 0.1.0 | Mike Eirih | MIT | Companion toolkit for Ruby applications and gems typed with inline RBS and chec… |
-| 2026-11-29 06:13:17 | [product-whitespace-map](https://rubygems.org/gems/product-whitespace-map) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of account and product pairs, count owners per… |
-| 2026-11-29 06:13:19 | [nps-segment-report](https://rubygems.org/gems/nps-segment-report) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of respondent, segment and a 0 to 10 score, co… |
+| 2026-11-29 06:26:55 | [steep-kit](https://rubygems.org/gems/steep-kit) | 0.1.1 | Mike Eirih | MIT | Companion toolkit for Ruby applications and gems typed with inline RBS and chec… |
+| 2026-11-29 06:27:03 | [personalized_song_gift](https://rubygems.org/gems/personalized_song_gift) | 0.1.0 | Personalized Song Gift | MIT | A personalized song gift with their name in the chorus, written from your story… |
 
 ## Data source
 
