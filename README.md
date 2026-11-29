@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 09:21 UTC
+## Latest list — 2026-11-29 10:19 UTC
 
-New gems created between 2026-11-29 08:19 UTC and 2026-11-29 09:21 UTC.
+New gems created between 2026-11-29 09:21 UTC and 2026-11-29 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T09-21-34-924642Z.csv)
+[Full CSV](data/new-gems-2026-11-29T10-19-42-68354Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 08:33:12 | [upsert-plan](https://rubygems.org/gems/upsert-plan) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: compare an existing CSV with an incoming CSV by a key (on… |
-| 2026-11-29 08:33:14 | [funding-round-timeline](https://rubygems.org/gems/funding-round-timeline) | 1.0.0 | OneGTMLab | MIT | Ruby CLI and library: from a CSV of company, round, date and amount, show per c… |
+| 2026-11-29 10:02:30 | [kaleidl](https://rubygems.org/gems/kaleidl) | 0.1.6 | Ronald Tse | MIT | Declarative auto-numbering and labeling engine implementing MN 112 (Label Auto-… |
 
 ## Data source
 
