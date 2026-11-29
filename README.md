@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 12:21 UTC
+## Latest list — 2026-11-29 15:21 UTC
 
-New gems created between 2026-11-29 11:20 UTC and 2026-11-29 12:21 UTC.
+New gems created between 2026-11-29 14:18 UTC and 2026-11-29 15:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T12-21-22-190125Z.csv)
+[Full CSV](data/new-gems-2026-11-29T15-21-37-167643Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 11:59:24 | [jp-postal-lookup-search](https://rubygems.org/gems/jp-postal-lookup-search) | 1.0.0 | Justin Ang | MIT | Japanese postal code and address lookup with partial matching and normalization. |
+| 2026-11-29 14:52:51 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.1.0 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
 
 ## Data source
 
