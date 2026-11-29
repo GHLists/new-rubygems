@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 21:21 UTC
+## Latest list — 2026-11-29 22:18 UTC
 
-New gems created between 2026-11-29 20:19 UTC and 2026-11-29 21:21 UTC.
+New gems created between 2026-11-29 21:21 UTC and 2026-11-29 22:18 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T21-21-32-172481Z.csv)
+[Full CSV](data/new-gems-2026-11-29T22-18-46-575075Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 20:28:54 | [sharklib](https://rubygems.org/gems/sharklib) | 0.1.1 | staticgram.top/master | MIT | Проект не планируется стать масштабным, библиотека обновляется. Автор: staticgr… |
-| 2026-11-29 20:29:37 | [papidev](https://rubygems.org/gems/papidev) | 0.1.0 | Bartosz Krajka | MIT | The command line for Papi, API specs with review, semantic diff and a mock serv… |
+| 2026-11-29 21:55:27 | [juggalo_icp](https://rubygems.org/gems/juggalo_icp) | 0.2.0 | graial | MIT | Use this gem to run rack and roda on the ruby.wasm build for Internet Computer. |
 
 ## Data source
 
