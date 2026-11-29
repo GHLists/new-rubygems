@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T20:28:54.625Z,sharklib,0.1.1,62,staticgram.top/master,MIT,"Проект не планируется стать масштабным, библиотека обновляется. Автор: staticgram.top/master Канал: staticgram.top/sharklib"
+2026-11-29T20:29:37.609Z,papidev,0.1.0,61,Bartosz Krajka,MIT,"The command line for Papi, API specs with review, semantic diff and a mock server."

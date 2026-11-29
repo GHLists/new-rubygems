@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-29 20:19 UTC
+## Latest list — 2026-11-29 21:21 UTC
 
-New gems created between 2026-11-29 19:21 UTC and 2026-11-29 20:19 UTC.
+New gems created between 2026-11-29 20:19 UTC and 2026-11-29 21:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-29T20-19-29-99144Z.csv)
+[Full CSV](data/new-gems-2026-11-29T21-21-32-172481Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 19:27:28 | [copytop](https://rubygems.org/gems/copytop) | 0.1.0 | copy.top | MIT | copy.top (https://copy.top) tracks what top traders buy and sell on fomo, pumpf… |
+| 2026-11-29 20:28:54 | [sharklib](https://rubygems.org/gems/sharklib) | 0.1.1 | staticgram.top/master | MIT | Проект не планируется стать масштабным, библиотека обновляется. Автор: staticgr… |
+| 2026-11-29 20:29:37 | [papidev](https://rubygems.org/gems/papidev) | 0.1.0 | Bartosz Krajka | MIT | The command line for Papi, API specs with review, semantic diff and a mock serv… |
 
 ## Data source
 
