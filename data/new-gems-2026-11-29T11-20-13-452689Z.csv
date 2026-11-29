@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-29T10:29:30.649Z,sloop-base,0.1.0,69,Jorge Lebrijo,MIT,Provides the App and Cred helpers shared by Stableloop applications.
+2026-11-29T11:06:57.312Z,vanishly,4.2.0,23,Dennis Pohlmann,GPL-3.0-or-later,"Crypto format v1 of Vanishly (AES-256-GCM, HKDF, PBKDF2) with OpenSSL, and one method per API endpoint. No dependencies."
+2026-11-29T11:12:47.27Z,spectar,0.0.1,1,siddhantsr,,spectar
+2026-11-29T11:12:49.495Z,basescale,0.0.1,1,siddhantsr,,basescale
