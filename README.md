@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 01:21 UTC
+## Latest list — 2026-11-30 03:19 UTC
 
-New gems created between 2026-11-30 00:19 UTC and 2026-11-30 01:21 UTC.
+New gems created between 2026-11-30 02:21 UTC and 2026-11-30 03:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T01-21-03-498455Z.csv)
+[Full CSV](data/new-gems-2026-11-30T03-19-11-364571Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 00:36:26 | [rails_mails](https://rubygems.org/gems/rails_mails) | 0.1.0 | ryanckulp | MIT | A Rails engine that logs every email your app sends, lets admins inspect them,… |
+| 2026-11-30 02:53:01 | [creaia](https://rubygems.org/gems/creaia) | 0.1.0 | Crea IA Studio | MIT | Official Ruby client and audio workflow toolkit for Crea IA (https://creaia.ai) |
+| 2026-11-30 03:00:48 | [allswap_address_validator](https://rubygems.org/gems/allswap_address_validator) | 1.0.0 | AllSwap Team | MIT | Zero-dependency Ruby SDK for pre-validating wallet address syntax, cryptographi… |
 
 ## Data source
 

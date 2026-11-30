@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T02:53:01.552Z,creaia,0.1.0,51,Crea IA Studio,MIT,Official Ruby client and audio workflow toolkit for Crea IA (https://creaia.ai)
+2026-11-30T03:00:48.78Z,allswap_address_validator,1.0.0,34,AllSwap Team,MIT,"Zero-dependency Ruby SDK for pre-validating wallet address syntax, cryptographic checksums (EIP-55, Base58Check, Bech32/Bech32m, CRC16), and mandatory Memo / Destination Tag / Comment requirements across 46+ blockchains before executing cross-chain swaps via AllSwap (https://allswap.io/). Live inte…"
