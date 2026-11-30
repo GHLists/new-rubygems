@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T17:22:58.131Z,env-gateway,0.3.0,95,chanmio-se,MIT,"Env::Gateway provides a minimal credential gateway for Ruby applications. It centralizes credential definitions, resolves values from ENV, and keeps secret values out of logs, exceptions, and inspect output."
+2026-11-30T17:53:50.987Z,access_trail,0.1.0,39,tylercschneider,MIT,"access_trail keeps an append-only table of entries naming who accessed which record, in which account and when, and shows them on a mounted page to the people the host allows."
+2026-11-30T18:14:19.32Z,telethon,0.2.0,0,shogi-dojo,MIT,"Pure-Ruby MTProto 2.0 client ported from Telethon (Python). Logs in as a user (code, 2FA, QR) and reads, exports, sends, edits, forwards, deletes and downloads messages. Zero runtime dependencies; also compiles to a native binary with Spinel."
