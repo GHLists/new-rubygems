@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T07:38:06.798Z,pipeforge,0.1.0,61,venky,MIT,"Matches the columns of a CSV source to a target table by name, measures the values, and loads them through the application's models. ActiveRecord is supported; the application brings the library of its adapter."

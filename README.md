@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 06:19 UTC
+## Latest list — 2026-11-30 08:18 UTC
 
-New gems created between 2026-11-30 05:19 UTC and 2026-11-30 06:19 UTC.
+New gems created between 2026-11-30 07:21 UTC and 2026-11-30 08:18 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T06-19-55-950839Z.csv)
+[Full CSV](data/new-gems-2026-11-30T08-18-56-162584Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 05:48:17 | [luroa_spec](https://rubygems.org/gems/luroa_spec) | 0.1.0 | Luroa Team | MIT | Unlimited AI video & image generator on paid plans: sharp 2K pictures and video… |
+| 2026-11-30 07:38:06 | [pipeforge](https://rubygems.org/gems/pipeforge) | 0.1.0 | venky | MIT | Matches the columns of a CSV source to a target table by name, measures the val… |
 
 ## Data source
 
