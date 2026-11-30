@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T16:44:44.539Z,redacted_credential_diff,0.2.0,95,Tim Tilberg,MIT,"A git diff driver for Rails encrypted credentials. Replaces the decrypting driver Rails installs, so that git diff, git show and git log -p render each credentials file with its keys intact and every value and comment replaced by a keyed fingerprint."
