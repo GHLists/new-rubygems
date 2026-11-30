@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 14:21 UTC
+## Latest list — 2026-11-30 15:18 UTC
 
-New gems created between 2026-11-30 13:21 UTC and 2026-11-30 14:21 UTC.
+New gems created between 2026-11-30 14:21 UTC and 2026-11-30 15:18 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T14-21-55-809921Z.csv)
+[Full CSV](data/new-gems-2026-11-30T15-18-48-482095Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 13:59:08 | [runapi-gpt-image-2.6](https://rubygems.org/gems/runapi-gpt-image-2.6) | 0.2.0 | RunAPI | Apache-2.0 | The GPT Image 2.6 Ruby SDK provides text-to-image and image editing clients. Re… |
+| 2026-11-30 14:30:29 | [magi2ai](https://rubygems.org/gems/magi2ai) | 0.1.0 | Evan Mercer | MIT | Lightweight Ruby SDK and metadata helper for Magi2AI (magi2ai.com), supporting… |
 
 ## Data source
 

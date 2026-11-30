@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T14:30:29.985Z,magi2ai,0.1.0,69,Evan Mercer,MIT,"Lightweight Ruby SDK and metadata helper for Magi2AI (magi2ai.com), supporting Sand.ai MAGI 2 1080p AI video generation with native audio, image-to-video keyframes, and OpenAPI/MCP integration. Operated by SailorFlow LLC."
