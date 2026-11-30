@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T19:17:33.408Z,access_trail,0.2.0,0,tylercschneider,MIT,"access_trail keeps an append-only table of entries naming who accessed which record, in which account and when, and shows them on a mounted page to the people the host allows."

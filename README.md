@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 18:20 UTC
+## Latest list — 2026-11-30 19:19 UTC
 
-New gems created between 2026-11-30 17:20 UTC and 2026-11-30 18:20 UTC.
+New gems created between 2026-11-30 18:20 UTC and 2026-11-30 19:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T18-20-49-998934Z.csv)
+[Full CSV](data/new-gems-2026-11-30T19-19-31-76742Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 17:22:58 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.3.0 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
-| 2026-11-30 17:53:50 | [access_trail](https://rubygems.org/gems/access_trail) | 0.1.0 | tylercschneider | MIT | access_trail keeps an append-only table of entries naming who accessed which re… |
-| 2026-11-30 18:14:19 | [telethon](https://rubygems.org/gems/telethon) | 0.2.0 | shogi-dojo | MIT | Pure-Ruby MTProto 2.0 client ported from Telethon (Python). Logs in as a user (… |
+| 2026-11-30 19:17:33 | [access_trail](https://rubygems.org/gems/access_trail) | 0.2.0 | tylercschneider | MIT | access_trail keeps an append-only table of entries naming who accessed which re… |
 
 ## Data source
 
