@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 12:19 UTC
+## Latest list — 2026-11-30 14:21 UTC
 
-New gems created between 2026-11-30 11:21 UTC and 2026-11-30 12:19 UTC.
+New gems created between 2026-11-30 13:21 UTC and 2026-11-30 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T12-19-13-930581Z.csv)
+[Full CSV](data/new-gems-2026-11-30T14-21-55-809921Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 11:38:38 | [wahoo](https://rubygems.org/gems/wahoo) | 0.1.0 | swswiss | MIT | OAuth 2.0 (standard + PKCE), full CRUD for workouts, routes, plans, power zones… |
-| 2026-11-30 11:48:50 | [vmsp-sdk](https://rubygems.org/gems/vmsp-sdk) | 0.0.1 | APIMatic Developer | MIT | SDK for Shell VMSP API |
-| 2026-11-30 12:14:44 | [rhoella-cldr](https://rubygems.org/gems/rhoella-cldr) | 0.1.1 | Metanorma | BSD-2-Clause | rhoella-cldr — the OPTIONAL CLDR locale data for the rhoella Fluent engine: che… |
+| 2026-11-30 13:59:08 | [runapi-gpt-image-2.6](https://rubygems.org/gems/runapi-gpt-image-2.6) | 0.2.0 | RunAPI | Apache-2.0 | The GPT Image 2.6 Ruby SDK provides text-to-image and image editing clients. Re… |
 
 ## Data source
 
