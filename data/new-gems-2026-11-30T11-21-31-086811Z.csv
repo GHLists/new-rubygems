@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T10:24:28.912Z,juggalo_icp,0.3.1,79,graial,MIT,Use this gem to run rack and roda on the ruby.wasm build for Internet Computer.
+2026-11-30T10:32:00.493Z,rhoella-cldr,0.1.0,82,Metanorma,BSD-2-Clause,"rhoella-cldr — the OPTIONAL CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list patterns) baked from unicode-org/cldr-json at the release pinned in data/manifest.json. Pure data — no co…"
+2026-11-30T11:07:33.989Z,ruby_llm-providers-synap402,0.1.0,15,Linkrra,MIT,"Adds Synap402 (https://synap402.com) to RubyLLM: chat, streaming, tools, structured output and embeddings, with a model catalog from the live /v1/models endpoint."
