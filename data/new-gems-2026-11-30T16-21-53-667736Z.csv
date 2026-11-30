@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T15:40:10.941Z,subtitle_translator_online,0.1.0,61,SubtitleTranslatorOnline,MIT,"Subtitle translator built for movies, series, and creator videos. Zero-dependency Ruby client for free 40-cue context subtitle translation preview and SRT/VTT conversion."
+2026-11-30T15:46:52.914Z,satee-openfeature-provider,0.1.0,57,Satee,MIT,OpenFeature provider for Satee feature flags
+2026-11-30T15:50:27.761Z,freemusicvideo_spec,0.1.0,53,FreeMusicVideo,MIT,"Free music video maker for your own songs: upload your track and lyrics, watch every word sync on beat, and post it to YouTube, Shorts or TikTok tonight. Pure-Ruby LRC/SRT lyric converter, Suno section-tag cleaner, 16:9/9:16 safe-zone calculator, and 30-45s chorus clip validator for FreeMusicVideo."
+2026-11-30T16:14:19.421Z,redacted_credential_diff,0.1.0,8,Tim Tilberg,MIT,"A git diff driver for Rails encrypted credentials. Replaces the decrypting driver Rails installs, so that git diff, git show and git log -p render each credentials file with its keys intact and every value and comment replaced by a keyed fingerprint."
