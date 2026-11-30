@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 21:19 UTC
+## Latest list — 2026-11-30 22:21 UTC
 
-New gems created between 2026-11-30 20:20 UTC and 2026-11-30 21:19 UTC.
+New gems created between 2026-11-30 21:19 UTC and 2026-11-30 22:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T21-19-27-917519Z.csv)
+[Full CSV](data/new-gems-2026-11-30T22-21-29-397954Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 20:45:51 | [exceptbox](https://rubygems.org/gems/exceptbox) | 0.1.0 | Inzamam Tahir | MIT | Reports exceptions from Rails requests, ActiveJob and Sidekiq jobs, rake tasks… |
-| 2026-11-30 20:47:38 | [access_trail](https://rubygems.org/gems/access_trail) | 0.3.1 | tylercschneider | MIT | access_trail keeps an append-only table of entries naming who accessed which re… |
-| 2026-11-30 21:17:41 | [apiverve_audiotranscription](https://rubygems.org/gems/apiverve_audiotranscription) | 1.2.7 | APIVerve | MIT | Audio Transcription converts speech in an audio or video file into text. Upload… |
-| 2026-11-30 21:17:43 | [apiverve_animallookup](https://rubygems.org/gems/apiverve_animallookup) | 1.2.7 | APIVerve | MIT | Animal Lookup finds a species by common or scientific name and returns its Engl… |
+| 2026-11-30 21:40:30 | [exceptbox](https://rubygems.org/gems/exceptbox) | 0.1.1 | Inzamam Tahir | MIT | Reports exceptions from Rails requests, ActiveJob and Sidekiq jobs, rake tasks… |
+| 2026-11-30 21:45:33 | [crawlora-draftkings](https://rubygems.org/gems/crawlora-draftkings) | 0.2.0 | Crawlora | MIT | Ruby client for Crawlora's hosted DraftKings API. Covers public sportsbook, rac… |
+| 2026-11-30 21:45:47 | [juggalo_icp](https://rubygems.org/gems/juggalo_icp) | 0.3.2 | graial | MIT | Use this gem to run rack and roda on the ruby.wasm build for Internet Computer. |
+| 2026-11-30 21:58:16 | [vagrant-vz](https://rubygems.org/gems/vagrant-vz) | 0.1.0 | Joaquin Menchaca | MIT | Runs Vagrant machines on macOS through Apple's Virtualization.framework (VZ), d… |
+| 2026-11-30 22:05:48 | [access_trail](https://rubygems.org/gems/access_trail) | 0.4.0 | tylercschneider | MIT | access_trail keeps an append-only table of entries naming who accessed which re… |
 
 ## Data source
 

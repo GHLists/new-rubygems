@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T21:40:30.239Z,exceptbox,0.1.1,79,Inzamam Tahir,MIT,"Reports exceptions from Rails requests, ActiveJob and Sidekiq jobs, rake tasks and Rails.error to Exceptbox, with stack traces, request details, users and breadcrumbs. No runtime dependencies."
+2026-11-30T21:45:33.801Z,crawlora-draftkings,0.2.0,73,Crawlora,MIT,"Ruby client for Crawlora's hosted DraftKings API. Covers public sportsbook, racing, daily fantasy, Pick6, casino, and prediction-market catalogues across 31 endpoints."
+2026-11-30T21:45:47.67Z,juggalo_icp,0.3.2,68,graial,MIT,Use this gem to run rack and roda on the ruby.wasm build for Internet Computer.
+2026-11-30T21:58:16.115Z,vagrant-vz,0.1.0,42,Joaquin Menchaca,MIT,"Runs Vagrant machines on macOS through Apple's Virtualization.framework (VZ), driven by the vfkit command-line hypervisor."
+2026-11-30T22:05:48.089Z,access_trail,0.4.0,40,tylercschneider,MIT,"access_trail keeps an append-only table of entries naming who accessed which record, in which account and when, and shows them on a mounted page to the people the host allows."
