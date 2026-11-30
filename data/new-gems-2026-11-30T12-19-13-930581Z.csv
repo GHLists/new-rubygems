@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T11:38:38.319Z,wahoo,0.1.0,68,swswiss,MIT,"OAuth 2.0 (standard + PKCE), full CRUD for workouts, routes, plans, power zones and user, file uploads and webhooks, with first-class models, automatic pagination, unit conversions and automatic retries."
+2026-11-30T11:48:50.745Z,vmsp-sdk,0.0.1,58,APIMatic Developer,MIT,SDK for Shell VMSP API
+2026-11-30T12:14:44.458Z,rhoella-cldr,0.1.1,0,Metanorma,BSD-2-Clause,"rhoella-cldr — the OPTIONAL CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list patterns) baked from unicode-org/cldr-json at the release pinned in data/manifest.json. Pure data — no co…"
