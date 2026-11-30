@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 08:18 UTC
+## Latest list — 2026-11-30 09:19 UTC
 
-New gems created between 2026-11-30 07:21 UTC and 2026-11-30 08:18 UTC.
+New gems created between 2026-11-30 08:18 UTC and 2026-11-30 09:19 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T08-18-56-162584Z.csv)
+[Full CSV](data/new-gems-2026-11-30T09-19-06-613993Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 07:38:06 | [pipeforge](https://rubygems.org/gems/pipeforge) | 0.1.0 | venky | MIT | Matches the columns of a CSV source to a target table by name, measures the val… |
+| 2026-11-30 08:35:09 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.2.0 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
+| 2026-11-30 08:45:55 | [kaleidl](https://rubygems.org/gems/kaleidl) | 0.1.7 | Ronald Tse | MIT | Declarative auto-numbering and labeling engine implementing MN 112 (Label Auto-… |
 
 ## Data source
 

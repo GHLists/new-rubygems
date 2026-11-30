@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T08:35:09.172Z,env-gateway,0.2.0,72,chanmio-se,MIT,"Env::Gateway provides a minimal credential gateway for Ruby applications. It centralizes credential definitions, resolves values from ENV, and keeps secret values out of logs, exceptions, and inspect output."
+2026-11-30T08:45:55.699Z,kaleidl,0.1.7,72,Ronald Tse,MIT,"Declarative auto-numbering and labeling engine implementing MN 112 (Label Auto-assignment Definition Language, LADL). Parses labeling style profiles written in the LutaML instance syntax and evaluates labels, numbers and sequences against a content tree over the three LADL model trees: the content…"
