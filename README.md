@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 09:19 UTC
+## Latest list — 2026-11-30 10:21 UTC
 
-New gems created between 2026-11-30 08:18 UTC and 2026-11-30 09:19 UTC.
+New gems created between 2026-11-30 09:19 UTC and 2026-11-30 10:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T09-19-06-613993Z.csv)
+[Full CSV](data/new-gems-2026-11-30T10-21-31-756139Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 08:35:09 | [env-gateway](https://rubygems.org/gems/env-gateway) | 0.2.0 | chanmio-se | MIT | Env::Gateway provides a minimal credential gateway for Ruby applications. It ce… |
-| 2026-11-30 08:45:55 | [kaleidl](https://rubygems.org/gems/kaleidl) | 0.1.7 | Ronald Tse | MIT | Declarative auto-numbering and labeling engine implementing MN 112 (Label Auto-… |
+| 2026-11-30 09:43:43 | [sloop-base](https://rubygems.org/gems/sloop-base) | 0.1.4 | Jorge Lebrijo | MIT | Provides the App and Cred helpers shared by Stableloop applications. |
+| 2026-11-30 09:53:59 | [incenar](https://rubygems.org/gems/incenar) | 0.2.0 | InceNar | MIT | Dependency-free Ruby client for the InceNar API: retries with backoff, rate lim… |
+| 2026-11-30 10:07:07 | [uk_sms_range](https://rubygems.org/gems/uk_sms_range) | 0.1.0 | CryptoeSIM | MIT | Offline UK phone number helper: parses +44/0044/(0) formats, spaces numbers the… |
 
 ## Data source
 

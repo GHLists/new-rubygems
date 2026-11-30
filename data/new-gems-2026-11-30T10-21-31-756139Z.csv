@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T09:43:43.465Z,sloop-base,0.1.4,78,Jorge Lebrijo,MIT,Provides the App and Cred helpers shared by Stableloop applications.
+2026-11-30T09:53:59.825Z,incenar,0.2.0,48,InceNar,MIT,"Dependency-free Ruby client for the InceNar API: retries with backoff, rate limit handling, pagination and webhook verification."
+2026-11-30T10:07:07.435Z,uk_sms_range,0.1.0,12,CryptoeSIM,MIT,"Offline UK phone number helper: parses +44/0044/(0) formats, spaces numbers the UK way, flags Ofcom drama/test numbers, and tells you whether a number's range normally receives SMS verification codes."
