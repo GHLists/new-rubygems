@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-11-30 00:19 UTC
+## Latest list — 2026-11-30 01:21 UTC
 
-New gems created between 2026-11-29 23:21 UTC and 2026-11-30 00:19 UTC.
+New gems created between 2026-11-30 00:19 UTC and 2026-11-30 01:21 UTC.
 
-[Full CSV](data/new-gems-2026-11-30T00-19-36-245445Z.csv)
+[Full CSV](data/new-gems-2026-11-30T01-21-03-498455Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-29 23:21:55 | [activerecord-simple-batch-job](https://rubygems.org/gems/activerecord-simple-batch-job) | 0.1.2 | Colorfulcompany, Inc. |  | A library for managing batch jobs with execution records, concurrency control,… |
-| 2026-11-29 23:58:58 | [juggalo_icp](https://rubygems.org/gems/juggalo_icp) | 0.2.1 | graial | MIT | Use this gem to run rack and roda on the ruby.wasm build for Internet Computer. |
+| 2026-11-30 00:36:26 | [rails_mails](https://rubygems.org/gems/rails_mails) | 0.1.0 | ryanckulp | MIT | A Rails engine that logs every email your app sends, lets admins inspect them,… |
 
 ## Data source
 

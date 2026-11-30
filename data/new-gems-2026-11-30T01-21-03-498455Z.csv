@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T00:36:26.119Z,rails_mails,0.1.0,72,ryanckulp,MIT,"A Rails engine that logs every email your app sends, lets admins inspect them, and send Liquid-templated broadcast emails to your users."
