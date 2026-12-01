@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-11-30T23:38:28.775Z,featurevisor-schemas,4.1.0,64,Fahad Heylaal,MIT,Validate data against the schemas a Featurevisor datafile carries
+2026-11-30T23:42:29.663Z,credvault-post-analytics,0.1.1,61,CredVault,Nonstandard,First-party Post Analytics SDK for Ruby
+2026-12-01T00:00:10.101Z,raylib-spinel,0.1.1,51,rebuilt,Zlib,"raylib-spinel provides FFI bindings to the raylib library for the Spinel AOT compiler. This allows developers to write and test their code in CRuby during development, then compile it to native machine code using Spinel, achieving up to a 5× performance improvement. Spinel also simplifies distribut…"
