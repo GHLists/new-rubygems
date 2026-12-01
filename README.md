@@ -9,20 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 15:19 UTC
+## Latest list — 2026-12-01 17:20 UTC
 
-New gems created between 2026-12-01 14:19 UTC and 2026-12-01 15:19 UTC.
+New gems created between 2026-12-01 16:22 UTC and 2026-12-01 17:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T15-19-17-576042Z.csv)
+[Full CSV](data/new-gems-2026-12-01T17-20-07-169748Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 14:44:54 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 0.9.0 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 14:44:54 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 0.9.0 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 14:44:54 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 0.9.0 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 14:44:54 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 0.9.0 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 14:44:54 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 0.9.0 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 14:44:54 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 0.9.0 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
+| 2026-12-01 16:59:55 | [aws-sdk-assurance](https://rubygems.org/gems/aws-sdk-assurance) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS Assurance. This gem is part of the AWS SDK for Ru… |
+| 2026-12-01 16:59:55 | [aws-sdk-context](https://rubygems.org/gems/aws-sdk-context) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS Context. This gem is part of the AWS SDK for Ruby. |
+| 2026-12-01 17:15:38 | [waltrack](https://rubygems.org/gems/waltrack) | 0.1.0 | Waltrack | MIT | Track Walmart prices and products with a scheduled watchlist, price history and… |
+| 2026-12-01 17:15:40 | [watchlogdev](https://rubygems.org/gems/watchlogdev) | 0.1.0 | Watchlog | MIT | Track watch prices, by reference number or single listing, with a scheduled wat… |
+| 2026-12-01 17:15:43 | [bricktrack](https://rubygems.org/gems/bricktrack) | 0.1.0 | BrickTrack | MIT | Track LEGO set prices with a scheduled watchlist, price history and alerts. |
+| 2026-12-01 17:15:45 | [zaltrack](https://rubygems.org/gems/zaltrack) | 0.1.0 | ZalTrack | MIT | Track Zalando prices and products with a scheduled watchlist, price history and… |
 
 ## Data source
 
