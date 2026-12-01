@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 00:20 UTC
+## Latest list — 2026-12-01 01:20 UTC
 
-New gems created between 2026-11-30 23:22 UTC and 2026-12-01 00:20 UTC.
+New gems created between 2026-12-01 00:20 UTC and 2026-12-01 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T00-20-37-906551Z.csv)
+[Full CSV](data/new-gems-2026-12-01T01-20-05-861506Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-11-30 23:38:28 | [featurevisor-schemas](https://rubygems.org/gems/featurevisor-schemas) | 4.1.0 | Fahad Heylaal | MIT | Validate data against the schemas a Featurevisor datafile carries |
-| 2026-11-30 23:42:29 | [credvault-post-analytics](https://rubygems.org/gems/credvault-post-analytics) | 0.1.1 | CredVault | Nonstandard | First-party Post Analytics SDK for Ruby |
-| 2026-12-01 00:00:10 | [raylib-spinel](https://rubygems.org/gems/raylib-spinel) | 0.1.1 | rebuilt | Zlib | raylib-spinel provides FFI bindings to the raylib library for the Spinel AOT co… |
+| 2026-12-01 01:09:49 | [rhoella-cldr](https://rubygems.org/gems/rhoella-cldr) | 0.2.0 | Metanorma | BSD-2-Clause | rhoella-cldr — the OPTIONAL CLDR locale data for the rhoella Fluent engine: che… |
 
 ## Data source
 

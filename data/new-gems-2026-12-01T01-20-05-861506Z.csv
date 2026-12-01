@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T01:09:49.9Z,rhoella-cldr,0.2.0,18,Metanorma,BSD-2-Clause,"rhoella-cldr — the OPTIONAL CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list patterns, per-locale number symbols) baked from unicode-org/cldr-json at the release pinned in data/manif…"
