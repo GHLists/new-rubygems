@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T19:56:23.104Z,riffer-evals,0.61.1,54,Jake Bottrall,MIT,"Measure the quality of Riffer agent outputs with evaluators, scenarios, and an LLM-as-judge runner."
+2026-12-01T20:04:06.953Z,leadwebia,0.2.0,24,LeadWebia,MIT,"Find local businesses on Google Maps by niche and city, with their emails, phones and website audit; manage them as leads (CRM status, exports, prospect reports) and receive them by signed webhook. Client for the LeadWebia API v1, standard library only."
+2026-12-01T20:08:44.602Z,ruby-on-dspy,0.1.0,14,Samuel Ralak,MIT,"DSPy's API in Ruby. Signatures, predictors and modules are Ruby classes; the real DSPy 3.5.0 runs them, in a Python process the gem installs and manages."
+2026-12-01T20:20:34.243Z,datacircle-rails,0.1.0,0,Wayne Hamadi,MIT,"This Rails engine reads Datacircle's open API. You need no API key. The engine adds a client, rake tasks and view helpers to your app. Your app can list every GTM API. Your app can search every plan. Your app can rank the best plans for one API. Your app can show the ranks of one provider. The engi…"
+2026-12-01T20:20:57.285Z,placecontext,0.4.0,0,PlaceContext,MIT,"Declare workflows, queues and agent profiles, then execute jobs in your own application with PlaceContext orchestration."
