@@ -1,0 +1,17 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T01:23:29.221Z,rhoella-cldr,0.2.1,227,Metanorma,BSD-2-Clause,"rhoella-cldr — the OPTIONAL CLDR locale data for the rhoella Fluent engine: checksum-sealed JSON artifacts (plural rules, RBNF spellout/ordinal rule sets, gregorian calendar symbol tables, list patterns, per-locale number symbols) baked from unicode-org/cldr-json at the release pinned in data/manif…"
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:24:05.698Z,sqlite_extensions,0.1.0,34,Nialto Services,MIT,"Precompiled builds of SQLite's first-party loadable extensions, including vec1 and spellfix."
+2026-12-01T01:38:16.775Z,vagrant-vz,0.1.1,89,Joaquin Menchaca,MIT,"Runs Vagrant machines on macOS through Apple's Virtualization.framework (VZ), driven by the vfkit command-line hypervisor."
+2026-12-01T01:56:16.377Z,trucebearer-adjudicator,0.3.1,44,Trucebearer contributors,AGPL-3.0-or-later,"Checks orders and adjudicates each phase of a game turn. Plain Ruby, with maps as data and no runtime dependencies."
+2026-12-01T02:16:25.039Z,boto-rb-telemetry,0.26.1,0,Evo Tech Builder,MIT,OpenTelemetry traces and request logs for Boto
