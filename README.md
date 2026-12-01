@@ -9,23 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 18:20 UTC
+## Latest list — 2026-12-01 19:21 UTC
 
-New gems created between 2026-12-01 17:20 UTC and 2026-12-01 18:20 UTC.
+New gems created between 2026-12-01 18:20 UTC and 2026-12-01 19:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T18-20-12-050606Z.csv)
+[Full CSV](data/new-gems-2026-12-01T19-21-51-19975Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 17:28:04 | [erb_check](https://rubygems.org/gems/erb_check) | 0.1.0 | Crowd Cow | MIT | Compiles each ERB template the way Rails does, maps every Ruby fragment back to… |
-| 2026-12-01 17:39:40 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 1.0.1 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 17:39:40 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 1.0.1 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 17:39:40 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 1.0.1 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 17:39:40 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 1.0.1 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 17:39:40 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 1.0.1 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 17:39:40 | [continuum-supply-chain-firewall](https://rubygems.org/gems/continuum-supply-chain-firewall) | 1.0.1 | AWS Continuum | Apache-2.0 | Continuum For Software Supply Chain blocks malicious packages at install time. |
-| 2026-12-01 18:10:33 | [polyrun-legacy](https://rubygems.org/gems/polyrun-legacy) | 0.1.0 | Andrei Makarov | MIT | Polyrun Legacy provides local and CI test sharding, suite configuration, prepar… |
-| 2026-12-01 18:15:00 | [riffer-evals](https://rubygems.org/gems/riffer-evals) | 0.61.0 | Jake Bottrall | MIT | Measure the quality of Riffer agent outputs with evaluators, scenarios, and an… |
+| 2026-12-01 18:33:57 | [opokay](https://rubygems.org/gems/opokay) | 0.1.0 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
+| 2026-12-01 18:33:57 | [opokay](https://rubygems.org/gems/opokay) | 0.1.0 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
+| 2026-12-01 18:33:57 | [opokay](https://rubygems.org/gems/opokay) | 0.1.0 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
 
 ## Data source
 
