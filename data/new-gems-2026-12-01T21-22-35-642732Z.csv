@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T20:28:57.386Z,ruby-on-dspy,0.1.1,109,Samuel Ralak,MIT,"Write programs in Ruby and tune them with DSPy's own optimizers. The real DSPy runs them, installed and managed by the gem."
+2026-12-01T20:47:31.596Z,suada,0.2.0,65,ydah,MIT,"Build, preview and present Markdown slide decks with HTML layouts and CSS themes."
+2026-12-01T21:01:17.034Z,e2e_on_rails,1.21.0,67,"miceportal team, Grant Petersen-Speelman",MIT,"Alias gem that reserves e2e_on_rails, the canonical name this project adopts at 2.0, and installs exactly the same cypress-on-rails version. It ships no code of its own: require 'e2e_on_rails' simply requires 'cypress-on-rails'. Use cypress-on-rails directly if you are unsure. Rationale: ADR-0001,…"
+2026-12-01T21:17:26.206Z,zen_rules_engine,2.1.0,2,Melissa Eaton,MIT,A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust-Ruby interop
+2026-12-01T21:17:26.206Z,zen_rules_engine,2.1.0,2,Melissa Eaton,MIT,A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust-Ruby interop
+2026-12-01T21:17:26.206Z,zen_rules_engine,2.1.0,2,Melissa Eaton,MIT,A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust-Ruby interop
+2026-12-01T21:17:26.206Z,zen_rules_engine,2.1.0,2,Melissa Eaton,MIT,A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust-Ruby interop

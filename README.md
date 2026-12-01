@@ -9,19 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 20:22 UTC
+## Latest list — 2026-12-01 21:22 UTC
 
-New gems created between 2026-12-01 19:21 UTC and 2026-12-01 20:22 UTC.
+New gems created between 2026-12-01 20:22 UTC and 2026-12-01 21:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T20-22-50-876063Z.csv)
+[Full CSV](data/new-gems-2026-12-01T21-22-35-642732Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 19:56:23 | [riffer-evals](https://rubygems.org/gems/riffer-evals) | 0.61.1 | Jake Bottrall | MIT | Measure the quality of Riffer agent outputs with evaluators, scenarios, and an… |
-| 2026-12-01 20:04:06 | [leadwebia](https://rubygems.org/gems/leadwebia) | 0.2.0 | LeadWebia | MIT | Find local businesses on Google Maps by niche and city, with their emails, phon… |
-| 2026-12-01 20:08:44 | [ruby-on-dspy](https://rubygems.org/gems/ruby-on-dspy) | 0.1.0 | Samuel Ralak | MIT | DSPy's API in Ruby. Signatures, predictors and modules are Ruby classes; the re… |
-| 2026-12-01 20:20:34 | [datacircle-rails](https://rubygems.org/gems/datacircle-rails) | 0.1.0 | Wayne Hamadi | MIT | This Rails engine reads Datacircle's open API. You need no API key. The engine… |
-| 2026-12-01 20:20:57 | [placecontext](https://rubygems.org/gems/placecontext) | 0.4.0 | PlaceContext | MIT | Declare workflows, queues and agent profiles, then execute jobs in your own app… |
+| 2026-12-01 20:28:57 | [ruby-on-dspy](https://rubygems.org/gems/ruby-on-dspy) | 0.1.1 | Samuel Ralak | MIT | Write programs in Ruby and tune them with DSPy's own optimizers. The real DSPy… |
+| 2026-12-01 20:47:31 | [suada](https://rubygems.org/gems/suada) | 0.2.0 | ydah | MIT | Build, preview and present Markdown slide decks with HTML layouts and CSS theme… |
+| 2026-12-01 21:01:17 | [e2e_on_rails](https://rubygems.org/gems/e2e_on_rails) | 1.21.0 | miceportal team, Grant Peters… | MIT | Alias gem that reserves e2e_on_rails, the canonical name this project adopts at… |
+| 2026-12-01 21:17:26 | [zen_rules_engine](https://rubygems.org/gems/zen_rules_engine) | 2.1.0 | Melissa Eaton | MIT | A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust… |
+| 2026-12-01 21:17:26 | [zen_rules_engine](https://rubygems.org/gems/zen_rules_engine) | 2.1.0 | Melissa Eaton | MIT | A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust… |
+| 2026-12-01 21:17:26 | [zen_rules_engine](https://rubygems.org/gems/zen_rules_engine) | 2.1.0 | Melissa Eaton | MIT | A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust… |
+| 2026-12-01 21:17:26 | [zen_rules_engine](https://rubygems.org/gems/zen_rules_engine) | 2.1.0 | Melissa Eaton | MIT | A Ruby gem that provides bindings to the Zen Rules Engine using Magnus for Rust… |
 
 ## Data source
 
