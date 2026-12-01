@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 04:20 UTC
+## Latest list — 2026-12-01 07:21 UTC
 
-New gems created between 2026-12-01 03:20 UTC and 2026-12-01 04:20 UTC.
+New gems created between 2026-12-01 06:19 UTC and 2026-12-01 07:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T04-20-54-2022Z.csv)
+[Full CSV](data/new-gems-2026-12-01T07-21-17-199012Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 03:31:51 | [aws-sdk-amplifygen3](https://rubygems.org/gems/aws-sdk-amplifygen3) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS Amplify Gen 3. This gem is part of the AWS SDK fo… |
-| 2026-12-01 03:37:12 | [placecontext](https://rubygems.org/gems/placecontext) | 0.3.0 | PlaceContext | MIT | Declare workflows, queues and agent profiles, then execute jobs in your own app… |
+| 2026-12-01 06:23:28 | [collavre_translation](https://rubygems.org/gems/collavre_translation) | 0.2.0 | Collavre | AGPL | Optional comment translation for Collavre |
+| 2026-12-01 06:42:42 | [activerecord-simple-batch-job](https://rubygems.org/gems/activerecord-simple-batch-job) | 0.2.0 | Colorfulcompany, Inc. |  | A library for managing batch jobs with execution records, concurrency control,… |
+| 2026-12-01 06:49:40 | [boto-rb-telemetry](https://rubygems.org/gems/boto-rb-telemetry) | 0.27.0 | Evo Tech Builder | MIT | Monitor agent (requests, errors, traces and runtime) and request logs for Boto |
+| 2026-12-01 07:11:52 | [busload](https://rubygems.org/gems/busload) | 0.1.0 | Jason Dougherty | MIT | Busload puts Active Record work that would take many queries into one round tri… |
+| 2026-12-01 07:14:14 | [rasket](https://rubygems.org/gems/rasket) | 0.1.1 | Rasket | MIT | The Ruby client for the Rasket email API. Generated from the API's own OpenAPI… |
 
 ## Data source
 

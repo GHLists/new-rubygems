@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T06:23:28.075Z,collavre_translation,0.2.0,68,Collavre,AGPL,Optional comment translation for Collavre
+2026-12-01T06:42:42.234Z,activerecord-simple-batch-job,0.2.0,63,"Colorfulcompany, Inc.",,"A library for managing batch jobs with execution records, concurrency control, and error handling, built on ActiveRecord and dry-operation. Supports both Rails and non-Rails environments."
+2026-12-01T06:49:40.892Z,boto-rb-telemetry,0.27.0,65,Evo Tech Builder,MIT,"Monitor agent (requests, errors, traces and runtime) and request logs for Boto"
+2026-12-01T07:11:52.046Z,busload,0.1.0,7,Jason Dougherty,MIT,"Busload puts Active Record work that would take many queries into one round trip: relations load with their preloads in one statement, and bulk writes are sent together."
+2026-12-01T07:14:14.618Z,rasket,0.1.1,0,Rasket,MIT,"The Ruby client for the Rasket email API. Generated from the API's own OpenAPI document, with no dependencies; it retries only what is safe to repeat."
