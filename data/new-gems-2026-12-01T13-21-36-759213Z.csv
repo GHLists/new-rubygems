@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T13:07:22.294Z,omelchuk_igor_ivanovich_audit,1.0.0,14,Омельчук Игорь Иванович,,Расчёты для проверки дебиторской задолженности и долговой нагрузки
+2026-12-01T13:10:30.114Z,mailset,0.7.0,7,Intenseloop,Nonstandard,"Mailset for a Ruby server: send_email builds and sends a whole message from a mailbox your app was granted, Mailset::Webhooks verifies your hook, and every public command of the Mailset API is a typed method. Standard library only."
+2026-12-01T13:13:10.801Z,suada,0.1.0,0,ydah,MIT,"Build, preview and present Markdown slide decks with HTML layouts and CSS themes."

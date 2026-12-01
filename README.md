@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 10:19 UTC
+## Latest list — 2026-12-01 13:21 UTC
 
-New gems created between 2026-12-01 09:22 UTC and 2026-12-01 10:19 UTC.
+New gems created between 2026-12-01 12:21 UTC and 2026-12-01 13:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T10-19-23-904094Z.csv)
+[Full CSV](data/new-gems-2026-12-01T13-21-36-759213Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 10:04:14 | [runapi-muse-video](https://rubygems.org/gems/runapi-muse-video) | 0.3.0 | RunAPI | Apache-2.0 | Create asynchronous Muse Video tasks from a prompt or one source image. |
-| 2026-12-01 10:04:14 | [runapi-nemotron](https://rubygems.org/gems/runapi-nemotron) | 0.1.1 | RunAPI | Apache-2.0 | Transcribe audio with Nemotron 3.5 through the asynchronous speech-to-text API.… |
-| 2026-12-01 10:04:14 | [runapi-ltx-video](https://rubygems.org/gems/runapi-ltx-video) | 0.1.0 | RunAPI | Apache-2.0 | Generate videos from text, images, or audio with LTX Video through RunAPI. |
-| 2026-12-01 10:04:28 | [runapi-kie](https://rubygems.org/gems/runapi-kie) | 0.1.0 | RunAPI | Apache-2.0 | The KIE Ruby SDK is the language-specific package for KIE on RunAPI. Use this p… |
+| 2026-12-01 13:07:22 | [omelchuk_igor_ivanovich_audit](https://rubygems.org/gems/omelchuk_igor_ivanovich_audit) | 1.0.0 | Омельчук Игорь Иванович |  | Расчёты для проверки дебиторской задолженности и долговой нагрузки |
+| 2026-12-01 13:10:30 | [mailset](https://rubygems.org/gems/mailset) | 0.7.0 | Intenseloop | Nonstandard | Mailset for a Ruby server: send_email builds and sends a whole message from a m… |
+| 2026-12-01 13:13:10 | [suada](https://rubygems.org/gems/suada) | 0.1.0 | ydah | MIT | Build, preview and present Markdown slide decks with HTML layouts and CSS theme… |
 
 ## Data source
 
