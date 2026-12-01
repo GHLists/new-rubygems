@@ -9,20 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 09:22 UTC
+## Latest list — 2026-12-01 10:19 UTC
 
-New gems created between 2026-12-01 08:23 UTC and 2026-12-01 09:22 UTC.
+New gems created between 2026-12-01 09:22 UTC and 2026-12-01 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T09-22-14-690273Z.csv)
+[Full CSV](data/new-gems-2026-12-01T10-19-23-904094Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 08:52:51 | [busload](https://rubygems.org/gems/busload) | 0.1.2 | Jason Dougherty | MIT | Busload puts Active Record work that would take many queries into one round tri… |
-| 2026-12-01 08:53:18 | [rabbit-slide-komainu8-postgresql-conference-japan-2026](https://rubygems.org/gems/rabbit-slide-komainu8-postgresql-conference-japan-2026) | 1.0.3 | Horimoto Yasuhiro | CC-BY-SA-4.0; CC-BY-3.0 | 検索対象の文章と検索語には、同義語・略称・異体字・入力ミスなど、さまざまな表記の違いが生じます。 従来の検索では、正規化、辞書、ファジー検索などを組み合わせる… |
-| 2026-12-01 08:54:11 | [sauna_planner](https://rubygems.org/gems/sauna_planner) | 1.0.0 | DIVELUX | MIT | Ruby port of the free DIVELUX sauna tools. Sizes an electric sauna heater (kW r… |
-| 2026-12-01 08:56:38 | [satee-openfeature-provider](https://rubygems.org/gems/satee-openfeature-provider) | 0.1.1 | Satee | MIT | OpenFeature provider for Satee feature flags |
-| 2026-12-01 08:57:58 | [sverigeid](https://rubygems.org/gems/sverigeid) | 0.0.2 | Johan Dahlin | MIT | Unofficial SverigeID client library (under development). Not affiliated with or… |
-| 2026-12-01 09:20:13 | [uk_sms_range](https://rubygems.org/gems/uk_sms_range) | 0.1.1 | CryptoeSIM | MIT | Offline UK phone number helper: parses +44/0044/(0) formats, spaces numbers the… |
+| 2026-12-01 10:04:14 | [runapi-muse-video](https://rubygems.org/gems/runapi-muse-video) | 0.3.0 | RunAPI | Apache-2.0 | Create asynchronous Muse Video tasks from a prompt or one source image. |
+| 2026-12-01 10:04:14 | [runapi-nemotron](https://rubygems.org/gems/runapi-nemotron) | 0.1.1 | RunAPI | Apache-2.0 | Transcribe audio with Nemotron 3.5 through the asynchronous speech-to-text API.… |
+| 2026-12-01 10:04:14 | [runapi-ltx-video](https://rubygems.org/gems/runapi-ltx-video) | 0.1.0 | RunAPI | Apache-2.0 | Generate videos from text, images, or audio with LTX Video through RunAPI. |
+| 2026-12-01 10:04:28 | [runapi-kie](https://rubygems.org/gems/runapi-kie) | 0.1.0 | RunAPI | Apache-2.0 | The KIE Ruby SDK is the language-specific package for KIE on RunAPI. Use this p… |
 
 ## Data source
 

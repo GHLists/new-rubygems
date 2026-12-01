@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T10:04:14.347Z,runapi-muse-video,0.3.0,24,RunAPI,Apache-2.0,Create asynchronous Muse Video tasks from a prompt or one source image.
+2026-12-01T10:04:14.406Z,runapi-nemotron,0.1.1,23,RunAPI,Apache-2.0,"Transcribe audio with Nemotron 3.5 through the asynchronous speech-to-text API. Create a task with `model: ""nemotron-3.5-transcribe""` and `source_audio_url`, then fetch its result by task ID. Optional `timestamps` includes word timestamps and `target_language` selects the transcription language. Om…"
+2026-12-01T10:04:14.454Z,runapi-ltx-video,0.1.0,24,RunAPI,Apache-2.0,"Generate videos from text, images, or audio with LTX Video through RunAPI."
+2026-12-01T10:04:28.266Z,runapi-kie,0.1.0,20,RunAPI,Apache-2.0,"The KIE Ruby SDK is the language-specific package for KIE on RunAPI. Use this package for image and video upscaling workflows when your application needs request bodies, task status lookup, and consistent RunAPI errors in Ruby."
