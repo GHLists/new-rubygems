@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T22:49:55.136Z,shipnotes,0.1.0,49,TechWright Labs,MIT,"One YAML file per change, a pull request check that knows which entries a diff needs, semantic version bumps computed from the entries, breaking-change detection for OpenAPI and MCP contracts, a rendered CHANGELOG.md, and an optional Rails engine that publishes the changelog as HTML, JSON and Atom."
+2026-12-01T22:51:50.817Z,oxtail_html_to_pdf,1.6.0,32,Oxbloom Software LLC,Nonstandard,Zero-compilation Ruby SDK over the Oxtail libhtml_to_pdf C ABI v1.
+2026-12-01T22:51:50.817Z,oxtail_html_to_pdf,1.6.0,32,Oxbloom Software LLC,Nonstandard,Zero-compilation Ruby SDK over the Oxtail libhtml_to_pdf C ABI v1.
