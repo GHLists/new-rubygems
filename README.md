@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 13:21 UTC
+## Latest list — 2026-12-01 14:19 UTC
 
-New gems created between 2026-12-01 12:21 UTC and 2026-12-01 13:21 UTC.
+New gems created between 2026-12-01 13:21 UTC and 2026-12-01 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T13-21-36-759213Z.csv)
+[Full CSV](data/new-gems-2026-12-01T14-19-37-494808Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 13:07:22 | [omelchuk_igor_ivanovich_audit](https://rubygems.org/gems/omelchuk_igor_ivanovich_audit) | 1.0.0 | Омельчук Игорь Иванович |  | Расчёты для проверки дебиторской задолженности и долговой нагрузки |
-| 2026-12-01 13:10:30 | [mailset](https://rubygems.org/gems/mailset) | 0.7.0 | Intenseloop | Nonstandard | Mailset for a Ruby server: send_email builds and sends a whole message from a m… |
-| 2026-12-01 13:13:10 | [suada](https://rubygems.org/gems/suada) | 0.1.0 | ydah | MIT | Build, preview and present Markdown slide decks with HTML layouts and CSS theme… |
+| 2026-12-01 13:26:10 | [cpee-history](https://rubygems.org/gems/cpee-history) | 1.1.0 | Juergen eTM Mangler | GPL-3.0-or-later | see http://cpee.org |
+| 2026-12-01 13:30:58 | [hallpass](https://rubygems.org/gems/hallpass) | 0.0.1 | Hallpass contributors | MIT | Placeholder release that reserves the name. Hallpass will be a Rails engine for… |
+| 2026-12-01 13:58:58 | [heroku-applink](https://rubygems.org/gems/heroku-applink) | 0.1.0 | Heroku | BSD-3-Clause | Parse invocations from Salesforce and look up Heroku AppLink authorizations. |
+| 2026-12-01 14:16:24 | [exceptbox](https://rubygems.org/gems/exceptbox) | 0.1.2 | Inzamam Tahir | MIT | Reports exceptions from Rails requests, ActiveJob and Sidekiq jobs, rake tasks… |
 
 ## Data source
 

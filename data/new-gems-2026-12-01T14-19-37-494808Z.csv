@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T13:26:10.287Z,cpee-history,1.1.0,64,Juergen eTM Mangler,GPL-3.0-or-later,see http://cpee.org
+2026-12-01T13:30:58.597Z,hallpass,0.0.1,56,Hallpass contributors,MIT,"Placeholder release that reserves the name. Hallpass will be a Rails engine for passwordless sign-in, passkeys and server-side sessions. Not usable yet."
+2026-12-01T13:58:58.434Z,heroku-applink,0.1.0,39,Heroku,BSD-3-Clause,Parse invocations from Salesforce and look up Heroku AppLink authorizations.
+2026-12-01T14:16:24.107Z,exceptbox,0.1.2,0,Inzamam Tahir,MIT,"Reports exceptions from Rails requests, ActiveJob and Sidekiq jobs, rake tasks and Rails.error to Exceptbox, with stack traces, request details, users and breadcrumbs. No runtime dependencies."
