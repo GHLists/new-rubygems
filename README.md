@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-01 07:21 UTC
+## Latest list — 2026-12-01 08:23 UTC
 
-New gems created between 2026-12-01 06:19 UTC and 2026-12-01 07:21 UTC.
+New gems created between 2026-12-01 07:21 UTC and 2026-12-01 08:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-01T07-21-17-199012Z.csv)
+[Full CSV](data/new-gems-2026-12-01T08-23-24-485904Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-01 06:23:28 | [collavre_translation](https://rubygems.org/gems/collavre_translation) | 0.2.0 | Collavre | AGPL | Optional comment translation for Collavre |
-| 2026-12-01 06:42:42 | [activerecord-simple-batch-job](https://rubygems.org/gems/activerecord-simple-batch-job) | 0.2.0 | Colorfulcompany, Inc. |  | A library for managing batch jobs with execution records, concurrency control,… |
-| 2026-12-01 06:49:40 | [boto-rb-telemetry](https://rubygems.org/gems/boto-rb-telemetry) | 0.27.0 | Evo Tech Builder | MIT | Monitor agent (requests, errors, traces and runtime) and request logs for Boto |
-| 2026-12-01 07:11:52 | [busload](https://rubygems.org/gems/busload) | 0.1.0 | Jason Dougherty | MIT | Busload puts Active Record work that would take many queries into one round tri… |
-| 2026-12-01 07:14:14 | [rasket](https://rubygems.org/gems/rasket) | 0.1.1 | Rasket | MIT | The Ruby client for the Rasket email API. Generated from the API's own OpenAPI… |
+| 2026-12-01 07:37:01 | [oxtail_html_to_pdf](https://rubygems.org/gems/oxtail_html_to_pdf) | 1.5.0 | Oxbloom Software LLC | Nonstandard | Zero-compilation Ruby SDK over the Oxtail libhtml_to_pdf C ABI v1. |
+| 2026-12-01 07:37:01 | [oxtail_html_to_pdf](https://rubygems.org/gems/oxtail_html_to_pdf) | 1.5.0 | Oxbloom Software LLC | Nonstandard | Zero-compilation Ruby SDK over the Oxtail libhtml_to_pdf C ABI v1. |
+| 2026-12-01 08:02:38 | [busload](https://rubygems.org/gems/busload) | 0.1.1 | Jason Dougherty | MIT | Busload puts Active Record work that would take many queries into one round tri… |
+| 2026-12-01 08:14:02 | [boto-rb-telemetry](https://rubygems.org/gems/boto-rb-telemetry) | 0.28.0 | Evo Tech Builder | MIT | Monitor agent (requests, errors, traces and runtime) and request logs for Boto |
 
 ## Data source
 

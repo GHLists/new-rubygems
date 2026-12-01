@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-01T07:37:01.412Z,oxtail_html_to_pdf,1.5.0,39,Oxbloom Software LLC,Nonstandard,Zero-compilation Ruby SDK over the Oxtail libhtml_to_pdf C ABI v1.
+2026-12-01T07:37:01.412Z,oxtail_html_to_pdf,1.5.0,39,Oxbloom Software LLC,Nonstandard,Zero-compilation Ruby SDK over the Oxtail libhtml_to_pdf C ABI v1.
+2026-12-01T08:02:38.029Z,busload,0.1.1,64,Jason Dougherty,MIT,"Busload puts Active Record work that would take many queries into one round trip: relations load with their preloads in one statement, and bulk writes are sent together."
+2026-12-01T08:14:02.164Z,boto-rb-telemetry,0.28.0,6,Evo Tech Builder,MIT,"Monitor agent (requests, errors, traces and runtime) and request logs for Boto"
