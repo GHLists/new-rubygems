@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 15:22 UTC
+## Latest list — 2026-12-02 16:19 UTC
 
-New gems created between 2026-12-02 14:21 UTC and 2026-12-02 15:22 UTC.
+New gems created between 2026-12-02 15:22 UTC and 2026-12-02 16:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T15-22-27-937992Z.csv)
+[Full CSV](data/new-gems-2026-12-02T16-19-47-040077Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 14:42:04 | [heaven-sdk](https://rubygems.org/gems/heaven-sdk) | 0.1.0 | Heaven | Apache-2.0 | Lists, reads, creates and deletes Heaven Computers, waits for operations, runs… |
-| 2026-12-02 15:05:02 | [opokay](https://rubygems.org/gems/opokay) | 0.1.2 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
-| 2026-12-02 15:05:02 | [opokay](https://rubygems.org/gems/opokay) | 0.1.2 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
-| 2026-12-02 15:05:02 | [opokay](https://rubygems.org/gems/opokay) | 0.1.2 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
+| 2026-12-02 15:41:03 | [riffer-evals](https://rubygems.org/gems/riffer-evals) | 0.62.0 | Jake Bottrall | MIT | Measure the quality of Riffer agent outputs with evaluators, scenarios, and an… |
+| 2026-12-02 15:45:35 | [youtubetranscript-net](https://rubygems.org/gems/youtubetranscript-net) | 0.1.0 | YouTubeTranscript.net | MIT | Get YouTube transcripts with timestamps, download them as TXT/SRT/VTT, and run… |
+| 2026-12-02 15:57:37 | [control_check](https://rubygems.org/gems/control_check) | 0.1.0 | tylercschneider | MIT | control_check reads a Rails codebase's committed source at one commit, checks e… |
 
 ## Data source
 

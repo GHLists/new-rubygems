@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T15:41:03.349Z,riffer-evals,0.62.0,66,Jake Bottrall,MIT,"Measure the quality of Riffer agent outputs with evaluators, scenarios, and an LLM-as-judge runner."
+2026-12-02T15:45:35.99Z,youtubetranscript-net,0.1.0,52,YouTubeTranscript.net,MIT,"Get YouTube transcripts with timestamps, download them as TXT/SRT/VTT, and run bulk batches from Ruby. Standard library only."
+2026-12-02T15:57:37.25Z,control_check,0.1.0,36,tylercschneider,MIT,"control_check reads a Rails codebase's committed source at one commit, checks each control its control file names, and writes a JSON report and a summary carrying the report's digest."
