@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T13:27:31.041Z,discourse-disco-cli,0.3.0,77,Discourse Team,MIT,"Provides the building blocks of the disco command line tool: a registry that applications and plugins add their commands to, a bootstrap that parses the command line and boots Rails only for commands that need it, a base class for commands, and an exception handler that prints user-facing errors wi…"
+2026-12-02T13:27:45.026Z,mini_progress,0.1.0,74,Discourse Team,MIT,"MiniProgress reports the steps of a command line run and their progress. On a terminal it draws one live row per running step, while finished steps and notices scroll into the terminal history. Pipes, CI logs and dumb terminals get plain lines instead."

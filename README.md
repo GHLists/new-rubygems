@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 13:19 UTC
+## Latest list — 2026-12-02 14:21 UTC
 
-New gems created between 2026-12-02 12:21 UTC and 2026-12-02 13:19 UTC.
+New gems created between 2026-12-02 13:19 UTC and 2026-12-02 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T13-19-55-470922Z.csv)
+[Full CSV](data/new-gems-2026-12-02T14-21-21-171128Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 12:34:58 | [captchafox](https://rubygems.org/gems/captchafox) | 1.0.0 | Scoria Labs GmbH | Apache-2.0 | Official CaptchaFox integration for Ruby. It verifies the answers of the widget… |
-| 2026-12-02 12:40:11 | [wariguai](https://rubygems.org/gems/wariguai) | 1.3.0 | Wariguai | MIT | Bibliotheque officielle Wariguai pour Ruby et Rails (Payin, Payout, Liens de pa… |
+| 2026-12-02 13:27:31 | [discourse-disco-cli](https://rubygems.org/gems/discourse-disco-cli) | 0.3.0 | Discourse Team | MIT | Provides the building blocks of the disco command line tool: a registry that ap… |
+| 2026-12-02 13:27:45 | [mini_progress](https://rubygems.org/gems/mini_progress) | 0.1.0 | Discourse Team | MIT | MiniProgress reports the steps of a command line run and their progress. On a t… |
 
 ## Data source
 
