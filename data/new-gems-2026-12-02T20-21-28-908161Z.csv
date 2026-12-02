@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T20:06:29.366Z,ransack-mongoid,1.1.0,17,"Ernie Miller, Ryan Bigg, Jon Atack, Sean Carroll, JD Guzman, Nic Boie",MIT,"Ransack is the successor to the MetaSearch gem. It improves and expands upon MetaSearch's functionality, but does not have a 100%-compatible API. This is the gem with Mongoid support"
+2026-12-02T20:07:15.514Z,control_check,0.2.0,23,tylercschneider,MIT,"control_check reads a Rails codebase's committed source at one commit, checks each control its control file names, and writes a JSON report and a summary carrying the report's digest."

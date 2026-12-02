@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 19:21 UTC
+## Latest list — 2026-12-02 20:21 UTC
 
-New gems created between 2026-12-02 18:23 UTC and 2026-12-02 19:21 UTC.
+New gems created between 2026-12-02 19:21 UTC and 2026-12-02 20:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T19-21-16-763729Z.csv)
+[Full CSV](data/new-gems-2026-12-02T20-21-28-908161Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 19:16:29 | [prontuno](https://rubygems.org/gems/prontuno) | 0.1.0 | Prontuno Team | MIT | Send transactional email and manage domains, suppressions, webhooks, API keys a… |
-| 2026-12-02 19:21:14 | [on_cue](https://rubygems.org/gems/on_cue) | 0.2.0 | Tyler Schneider | MIT | A Rails engine that stores an item for a record at a time and calls the handler… |
+| 2026-12-02 20:06:29 | [ransack-mongoid](https://rubygems.org/gems/ransack-mongoid) | 1.1.0 | Ernie Miller, Ryan Bigg, Jon… | MIT | Ransack is the successor to the MetaSearch gem. It improves and expands upon Me… |
+| 2026-12-02 20:07:15 | [control_check](https://rubygems.org/gems/control_check) | 0.2.0 | tylercschneider | MIT | control_check reads a Rails codebase's committed source at one commit, checks e… |
 
 ## Data source
 
