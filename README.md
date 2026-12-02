@@ -9,19 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 21:20 UTC
+## Latest list — 2026-12-02 22:19 UTC
 
-New gems created between 2026-12-02 20:21 UTC and 2026-12-02 21:20 UTC.
+New gems created between 2026-12-02 21:20 UTC and 2026-12-02 22:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T21-20-09-934376Z.csv)
+[Full CSV](data/new-gems-2026-12-02T22-19-46-097813Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 20:35:32 | [erb_check](https://rubygems.org/gems/erb_check) | 0.2.0 | Crowd Cow | MIT | Compiles each ERB template the way Rails does, maps every Ruby fragment back to… |
-| 2026-12-02 20:58:32 | [on_cue](https://rubygems.org/gems/on_cue) | 0.3.0 | Tyler Schneider | MIT | A Rails engine that stores an item for a record at a time and calls the handler… |
-| 2026-12-02 21:03:38 | [camp_daylight](https://rubygems.org/gems/camp_daylight) | 0.1.0 | Camp Kitchen Field Notes | MIT | Small dependency-free Ruby library and command line tool that computes sunrise,… |
-| 2026-12-02 21:03:39 | [camp_recipe_scaler](https://rubygems.org/gems/camp_recipe_scaler) | 0.1.0 | Camp Kitchen Field Notes | MIT | Dependency-free Ruby library and command line tool that parses simple plain-tex… |
-| 2026-12-02 21:03:45 | [jez](https://rubygems.org/gems/jez) | 0.1.0 | Dan Brubaker Horst | MIT | Choose and verify a proportionate design for a Ruby change |
+| 2026-12-02 21:50:33 | [heaven-sdk](https://rubygems.org/gems/heaven-sdk) | 0.1.1 | Heaven | Apache-2.0 | Lists, reads, creates and deletes Heaven Computers, waits for operations, runs… |
 
 ## Data source
 
