@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 06:22 UTC
+## Latest list — 2026-12-02 07:19 UTC
 
-New gems created between 2026-12-02 05:21 UTC and 2026-12-02 06:22 UTC.
+New gems created between 2026-12-02 06:22 UTC and 2026-12-02 07:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T06-22-15-261152Z.csv)
+[Full CSV](data/new-gems-2026-12-02T07-19-57-218701Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 05:47:51 | [placecontext](https://rubygems.org/gems/placecontext) | 0.5.0 | PlaceContext | MIT | PlaceContext is a self-hosted workflow engine for platform teams. Use this gem… |
+| 2026-12-02 07:05:40 | [meiri](https://rubygems.org/gems/meiri) | 0.1.0 | ikotome | MIT | A Ruby library for Shichu Suimei (Four Pillars of Destiny). Calculates the four… |
 
 ## Data source
 

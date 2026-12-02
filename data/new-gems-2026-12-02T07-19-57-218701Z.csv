@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T07:05:40.049Z,meiri,0.1.0,27,ikotome,MIT,"A Ruby library for Shichu Suimei (Four Pillars of Destiny). Calculates the four pillars, tsuhensei (ten gods) and juniun (twelve stages) from a birth date. Sekki (solar term) times are computed internally from solar longitude using a truncated VSOP87 series, so no external ephemeris data is require…"
