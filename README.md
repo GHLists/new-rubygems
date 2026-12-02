@@ -9,16 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 14:21 UTC
+## Latest list — 2026-12-02 15:22 UTC
 
-New gems created between 2026-12-02 13:19 UTC and 2026-12-02 14:21 UTC.
+New gems created between 2026-12-02 14:21 UTC and 2026-12-02 15:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T14-21-21-171128Z.csv)
+[Full CSV](data/new-gems-2026-12-02T15-22-27-937992Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 13:27:31 | [discourse-disco-cli](https://rubygems.org/gems/discourse-disco-cli) | 0.3.0 | Discourse Team | MIT | Provides the building blocks of the disco command line tool: a registry that ap… |
-| 2026-12-02 13:27:45 | [mini_progress](https://rubygems.org/gems/mini_progress) | 0.1.0 | Discourse Team | MIT | MiniProgress reports the steps of a command line run and their progress. On a t… |
+| 2026-12-02 14:42:04 | [heaven-sdk](https://rubygems.org/gems/heaven-sdk) | 0.1.0 | Heaven | Apache-2.0 | Lists, reads, creates and deletes Heaven Computers, waits for operations, runs… |
+| 2026-12-02 15:05:02 | [opokay](https://rubygems.org/gems/opokay) | 0.1.2 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
+| 2026-12-02 15:05:02 | [opokay](https://rubygems.org/gems/opokay) | 0.1.2 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
+| 2026-12-02 15:05:02 | [opokay](https://rubygems.org/gems/opokay) | 0.1.2 | takahashim | MIT OR Apache-2.0 | opokay from Ruby: requests to `opokay worker`, and the document commands on it |
 
 ## Data source
 
