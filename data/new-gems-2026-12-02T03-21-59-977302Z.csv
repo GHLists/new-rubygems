@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T02:40:12.639Z,comicinfo-local,0.1.0,51,Shane Becker,MIT,"A metadata source for the comicinfo gem that needs no network: it keeps what Metron, Comic Vine and the Grand Comics Database answered, and looks issues up in it later"
