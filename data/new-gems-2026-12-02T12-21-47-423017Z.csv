@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T12:05:20.518Z,price_waterfall,0.1.1,27,Pratik Baravkar,MIT,"Define a pricing waterfall (base price, overrides, percentage and fixed discounts, volume tiers, rounding) with a small Ruby DSL, or load the same rules as data from JSON, YAML or a database, validated with every problem's path for admin forms. Custom step types, value sources and operators are reg…"
