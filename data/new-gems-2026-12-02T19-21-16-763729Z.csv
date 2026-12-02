@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T19:16:29.648Z,prontuno,0.1.0,0,Prontuno Team,MIT,"Send transactional email and manage domains, suppressions, webhooks, API keys and SMTP credentials with the Prontuno API, and verify signed webhook events."
+2026-12-02T19:21:14.982Z,on_cue,0.2.0,0,Tyler Schneider,MIT,A Rails engine that stores an item for a record at a time and calls the handler the host app registered for it once that time has passed.
