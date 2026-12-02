@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T10:07:21.078Z,xodex-zooplus-control-809,0.0.809,14,Xodex Research,MIT,Inert package used to validate registry transport during authorized security testing.
+2026-12-02T10:11:51.672Z,test-registry-control-809-1202,0.0.809,4,Test Research,MIT,Inert package used to validate registry transport during authorized testing.
