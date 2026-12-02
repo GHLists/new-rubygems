@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T17:22:17.379Z,discourse-disco-cli,0.3.1,104,Discourse Team,MIT,"Provides the building blocks of the disco command line tool: a registry that applications and plugins add their commands to, a bootstrap that parses the command line and boots Rails only for commands that need it, a base class for commands, and an exception handler that prints user-facing errors wi…"
+2026-12-02T17:26:43.545Z,on_cue,0.1.0,66,Tyler Schneider,MIT,A Rails engine that stores an item for a record at a time and calls the handler the host app registered for it once that time has passed.
+2026-12-02T17:34:51.228Z,ruby-ship,0.1.1,97,Ship Ecosystem contributors,MIT,Docker development environments and portable releases for Ruby apps
