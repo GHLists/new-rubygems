@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T22:45:42.976Z,on_cue,0.4.0,108,Tyler Schneider,MIT,A Rails engine that stores an item for a record at a time and calls the handler the host app registered for it once that time has passed.
+2026-12-02T23:04:32.115Z,foxlogin,0.3.1,23,METANETSOFT,MIT,"Fox Login SDK: sign-up, sign-in, sessions, token verification and the Management API. User data stays in its own region (EU, TR)."
+2026-12-02T23:12:52.968Z,active_record-atomic_counters,0.1.0,1,Minty Fresh,MIT,"Increments and decrements counters of ActiveRecord records in the database, atomically, and returns their new values."

@@ -9,15 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 22:19 UTC
+## Latest list — 2026-12-02 23:20 UTC
 
-New gems created between 2026-12-02 21:20 UTC and 2026-12-02 22:19 UTC.
+New gems created between 2026-12-02 22:19 UTC and 2026-12-02 23:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T22-19-46-097813Z.csv)
+[Full CSV](data/new-gems-2026-12-02T23-20-44-366678Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 21:50:33 | [heaven-sdk](https://rubygems.org/gems/heaven-sdk) | 0.1.1 | Heaven | Apache-2.0 | Lists, reads, creates and deletes Heaven Computers, waits for operations, runs… |
+| 2026-12-02 22:45:42 | [on_cue](https://rubygems.org/gems/on_cue) | 0.4.0 | Tyler Schneider | MIT | A Rails engine that stores an item for a record at a time and calls the handler… |
+| 2026-12-02 23:04:32 | [foxlogin](https://rubygems.org/gems/foxlogin) | 0.3.1 | METANETSOFT | MIT | Fox Login SDK: sign-up, sign-in, sessions, token verification and the Managemen… |
+| 2026-12-02 23:12:52 | [active_record-atomic_counters](https://rubygems.org/gems/active_record-atomic_counters) | 0.1.0 | Minty Fresh | MIT | Increments and decrements counters of ActiveRecord records in the database, ato… |
 
 ## Data source
 
