@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-02T05:47:51.366Z,placecontext,0.5.0,70,PlaceContext,MIT,"PlaceContext is a self-hosted workflow engine for platform teams. Use this gem to define jobs and named workflow steps in Ruby and run them in your own application. PlaceContext routes between steps, persists waits, and records human approvals and agent decisions. Job outputs become inputs for late…"

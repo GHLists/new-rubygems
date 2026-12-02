@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 03:21 UTC
+## Latest list — 2026-12-02 06:22 UTC
 
-New gems created between 2026-12-02 02:20 UTC and 2026-12-02 03:21 UTC.
+New gems created between 2026-12-02 05:21 UTC and 2026-12-02 06:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T03-21-59-977302Z.csv)
+[Full CSV](data/new-gems-2026-12-02T06-22-15-261152Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 02:40:12 | [comicinfo-local](https://rubygems.org/gems/comicinfo-local) | 0.1.0 | Shane Becker | MIT | A metadata source for the comicinfo gem that needs no network: it keeps what Me… |
+| 2026-12-02 05:47:51 | [placecontext](https://rubygems.org/gems/placecontext) | 0.5.0 | PlaceContext | MIT | PlaceContext is a self-hosted workflow engine for platform teams. Use this gem… |
 
 ## Data source
 
