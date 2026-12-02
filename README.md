@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-02 20:21 UTC
+## Latest list — 2026-12-02 21:20 UTC
 
-New gems created between 2026-12-02 19:21 UTC and 2026-12-02 20:21 UTC.
+New gems created between 2026-12-02 20:21 UTC and 2026-12-02 21:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-02T20-21-28-908161Z.csv)
+[Full CSV](data/new-gems-2026-12-02T21-20-09-934376Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 20:06:29 | [ransack-mongoid](https://rubygems.org/gems/ransack-mongoid) | 1.1.0 | Ernie Miller, Ryan Bigg, Jon… | MIT | Ransack is the successor to the MetaSearch gem. It improves and expands upon Me… |
-| 2026-12-02 20:07:15 | [control_check](https://rubygems.org/gems/control_check) | 0.2.0 | tylercschneider | MIT | control_check reads a Rails codebase's committed source at one commit, checks e… |
+| 2026-12-02 20:35:32 | [erb_check](https://rubygems.org/gems/erb_check) | 0.2.0 | Crowd Cow | MIT | Compiles each ERB template the way Rails does, maps every Ruby fragment back to… |
+| 2026-12-02 20:58:32 | [on_cue](https://rubygems.org/gems/on_cue) | 0.3.0 | Tyler Schneider | MIT | A Rails engine that stores an item for a record at a time and calls the handler… |
+| 2026-12-02 21:03:38 | [camp_daylight](https://rubygems.org/gems/camp_daylight) | 0.1.0 | Camp Kitchen Field Notes | MIT | Small dependency-free Ruby library and command line tool that computes sunrise,… |
+| 2026-12-02 21:03:39 | [camp_recipe_scaler](https://rubygems.org/gems/camp_recipe_scaler) | 0.1.0 | Camp Kitchen Field Notes | MIT | Dependency-free Ruby library and command line tool that parses simple plain-tex… |
+| 2026-12-02 21:03:45 | [jez](https://rubygems.org/gems/jez) | 0.1.0 | Dan Brubaker Horst | MIT | Choose and verify a proportionate design for a Ruby change |
 
 ## Data source
 
