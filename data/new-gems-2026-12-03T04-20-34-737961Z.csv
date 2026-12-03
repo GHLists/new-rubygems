@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T03:53:47.241Z,prontuno,0.2.0,61,Prontuno Team,MIT,"Send transactional email and manage domains, suppressions, webhooks, API keys and SMTP credentials with the Prontuno API, verify signed webhook events, and deliver Action Mailer email through Prontuno."
