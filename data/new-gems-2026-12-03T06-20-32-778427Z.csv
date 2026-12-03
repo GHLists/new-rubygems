@@ -1,0 +1,10 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T05:44:38.649Z,coincheck-core,19.4.10,64,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:44:48.972Z,coincheck,19.4.10,65,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:44:51.89Z,coincheck-api,19.4.10,68,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:44:55.152Z,coincheck-common,19.4.10,65,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:45:00.196Z,coincheck-main,19.4.10,64,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:45:03.128Z,coincheck-test,19.4.10,68,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:45:05.964Z,coincheck_core,19.4.10,67,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:45:08.749Z,coincheck_internal,19.4.10,67,Coincheck Inc.,MIT,Internal shared library for Coincheck services
+2026-12-03T05:49:18.248Z,tengda_nextgen_ai_tools,0.1.0,57,Tengda Studio,MIT,"Programmatic Ruby catalog referencing NENE (nene.im), MiClaw Studio (miclaw.im), Omni Video (omnivideo.xyz), Happy Horse AI (happy-horse.im), HookClaw (hookclaw.com), MusicToVideo (musictovideo.im), Image 2 (image-2.org), and Seedance 2 (seedance-2.im)."

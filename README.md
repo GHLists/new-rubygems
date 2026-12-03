@@ -9,15 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 04:20 UTC
+## Latest list — 2026-12-03 06:20 UTC
 
-New gems created between 2026-12-03 03:22 UTC and 2026-12-03 04:20 UTC.
+New gems created between 2026-12-03 05:22 UTC and 2026-12-03 06:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-03T04-20-34-737961Z.csv)
+[Full CSV](data/new-gems-2026-12-03T06-20-32-778427Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-03 03:53:47 | [prontuno](https://rubygems.org/gems/prontuno) | 0.2.0 | Prontuno Team | MIT | Send transactional email and manage domains, suppressions, webhooks, API keys a… |
+| 2026-12-03 05:44:38 | [coincheck-core](https://rubygems.org/gems/coincheck-core) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:44:48 | [coincheck](https://rubygems.org/gems/coincheck) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:44:51 | [coincheck-api](https://rubygems.org/gems/coincheck-api) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:44:55 | [coincheck-common](https://rubygems.org/gems/coincheck-common) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:45:00 | [coincheck-main](https://rubygems.org/gems/coincheck-main) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:45:03 | [coincheck-test](https://rubygems.org/gems/coincheck-test) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:45:05 | [coincheck_core](https://rubygems.org/gems/coincheck_core) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:45:08 | [coincheck_internal](https://rubygems.org/gems/coincheck_internal) | 19.4.10 | Coincheck Inc. | MIT | Internal shared library for Coincheck services |
+| 2026-12-03 05:49:18 | [tengda_nextgen_ai_tools](https://rubygems.org/gems/tengda_nextgen_ai_tools) | 0.1.0 | Tengda Studio | MIT | Programmatic Ruby catalog referencing NENE (nene.im), MiClaw Studio (miclaw.im)… |
 
 ## Data source
 
