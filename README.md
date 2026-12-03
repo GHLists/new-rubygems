@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 14:20 UTC
+## Latest list — 2026-12-03 15:23 UTC
 
-New gems created between 2026-12-03 13:21 UTC and 2026-12-03 14:20 UTC.
+New gems created between 2026-12-03 14:20 UTC and 2026-12-03 15:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-03T14-20-57-552598Z.csv)
+[Full CSV](data/new-gems-2026-12-03T15-23-18-879318Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-03 13:45:43 | [config-rails](https://rubygems.org/gems/config-rails) | 0.1.1 | Deepak Mahakale | MIT | A small patch for the config gem (rubyconfig/config) that adds Rails.applicatio… |
-| 2026-12-03 13:47:33 | [foxlogin](https://rubygems.org/gems/foxlogin) | 0.4.0 | METANETSOFT | MIT | Fox Login SDK: sign-up, sign-in, sessions, token verification and the Managemen… |
-| 2026-12-03 14:14:20 | [kawaii_progress](https://rubygems.org/gems/kawaii_progress) | 0.1.0 | Elijah S. Krukowski | MIT | KawaiiProgress provides customizable terminal progress bars with thread-safe up… |
+| 2026-12-03 14:31:30 | [wile](https://rubygems.org/gems/wile) | 0.9.261203 | CarlosJHR64 | MIT | `Wile` is a prescriptive task dispatcher for Ruby gem projects, built around a… |
 
 ## Data source
 
