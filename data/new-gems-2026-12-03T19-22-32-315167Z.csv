@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T18:36:07.48Z,css_inline-rails,0.25.0,59,Dmitry Dygalo,MIT,"Hooks `css_inline` into ActionMailer so that stylesheets linked from your mailer views are inlined into ""style"" attributes on delivery."

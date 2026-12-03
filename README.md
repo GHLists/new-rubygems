@@ -9,19 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 18:22 UTC
+## Latest list — 2026-12-03 19:22 UTC
 
-New gems created between 2026-12-03 17:22 UTC and 2026-12-03 18:22 UTC.
+New gems created between 2026-12-03 18:22 UTC and 2026-12-03 19:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-03T18-22-43-706529Z.csv)
+[Full CSV](data/new-gems-2026-12-03T19-22-32-315167Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-03 17:45:40 | [elelem-ghostty](https://rubygems.org/gems/elelem-ghostty) | 0.1.1 | mo khan | MIT; Apache-2.0; Unicode-3.0 | Keeps a libghostty-vt screen of everything elelem prints, so a session can be r… |
-| 2026-12-03 17:45:40 | [elelem-ghostty](https://rubygems.org/gems/elelem-ghostty) | 0.1.1 | mo khan | MIT; Apache-2.0; Unicode-3.0 | Keeps a libghostty-vt screen of everything elelem prints, so a session can be r… |
-| 2026-12-03 17:45:40 | [elelem-ghostty](https://rubygems.org/gems/elelem-ghostty) | 0.1.1 | mo khan | MIT; Apache-2.0; Unicode-3.0 | Keeps a libghostty-vt screen of everything elelem prints, so a session can be r… |
-| 2026-12-03 17:45:40 | [elelem-ghostty](https://rubygems.org/gems/elelem-ghostty) | 0.1.1 | mo khan | MIT; Apache-2.0; Unicode-3.0 | Keeps a libghostty-vt screen of everything elelem prints, so a session can be r… |
-| 2026-12-03 17:45:40 | [elelem-ghostty](https://rubygems.org/gems/elelem-ghostty) | 0.1.1 | mo khan | MIT; Apache-2.0; Unicode-3.0 | Keeps a libghostty-vt screen of everything elelem prints, so a session can be r… |
+| 2026-12-03 18:36:07 | [css_inline-rails](https://rubygems.org/gems/css_inline-rails) | 0.25.0 | Dmitry Dygalo | MIT | Hooks `css_inline` into ActionMailer so that stylesheets linked from your maile… |
 
 ## Data source
 
