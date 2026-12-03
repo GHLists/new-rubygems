@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T19:27:17.28Z,elelem-ghostty,0.1.2,37,mo khan,MIT; Apache-2.0; Unicode-3.0,"Keeps a libghostty-vt screen of everything elelem prints, so a session can be redrawn."
+2026-12-03T19:27:17.28Z,elelem-ghostty,0.1.2,37,mo khan,MIT; Apache-2.0; Unicode-3.0,"Keeps a libghostty-vt screen of everything elelem prints, so a session can be redrawn."
+2026-12-03T19:27:17.28Z,elelem-ghostty,0.1.2,37,mo khan,MIT; Apache-2.0; Unicode-3.0,"Keeps a libghostty-vt screen of everything elelem prints, so a session can be redrawn."
+2026-12-03T19:27:17.28Z,elelem-ghostty,0.1.2,37,mo khan,MIT; Apache-2.0; Unicode-3.0,"Keeps a libghostty-vt screen of everything elelem prints, so a session can be redrawn."
+2026-12-03T19:27:17.28Z,elelem-ghostty,0.1.2,37,mo khan,MIT; Apache-2.0; Unicode-3.0,"Keeps a libghostty-vt screen of everything elelem prints, so a session can be redrawn."
+2026-12-03T19:50:59.297Z,enkash-pg,1.0.0,56,EnKash SDK Team,MIT,Official Ruby SDK for the EnKash payment gateway.
+2026-12-03T19:55:09.261Z,mettr,0.2.0,56,mettr,MIT,"Sends a Ruby app's side of mettr's live analytics: the product's own events, crawlers' visits, 404s, exceptions, response times and subscriptions, and serves the browser script from your own domain."
+2026-12-03T20:03:22.714Z,aptologia-datos,2026.11.1,30,Aptología,CC-BY-4.0,Catálogo de los 54 datasets abiertos de Aptología sobre vivienda en Colombia. Aptologia::Datos.pagina(slug) devuelve la URL canónica de cada dataset en aptologia.com. Los datos se publican con licencia CC BY 4.0.
