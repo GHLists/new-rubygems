@@ -9,22 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 00:21 UTC
+## Latest list — 2026-12-03 02:20 UTC
 
-New gems created between 2026-12-02 23:20 UTC and 2026-12-03 00:21 UTC.
+New gems created between 2026-12-03 01:21 UTC and 2026-12-03 02:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-03T00-21-15-235705Z.csv)
+[Full CSV](data/new-gems-2026-12-03T02-20-02-399234Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-02 23:26:27 | [tianguis](https://rubygems.org/gems/tianguis) | 0.2.0 | Luis Ezcurdia Razo | MIT | Fetch data from National Market Information System of Mexico (SNIIM) |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
-| 2026-12-02 23:34:29 | [daachorse](https://rubygems.org/gems/daachorse) | 0.1.0 | FoundRole | MIT; Apache-2.0 | Ruby bindings for the daachorse Rust crate: compact double-array Aho-Corasick a… |
+| 2026-12-03 01:24:59 | [benchdog](https://rubygems.org/gems/benchdog) | 0.1.0 | Joe Gaudet | MIT | Feature flags for Ruby: gates, rollouts, variants and audit. |
+| 2026-12-03 01:25:20 | [benchdog-rails](https://rubygems.org/gems/benchdog-rails) | 0.1.0 | Joe Gaudet | MIT | Benchdog for Rails: an ActiveRecord store, the dashboard engine, a helper and a… |
+| 2026-12-03 01:25:48 | [benchdog-flipper](https://rubygems.org/gems/benchdog-flipper) | 0.1.0 | Joe Gaudet | MIT | Benchdog on Flipper data: a Flipper backend, an importer, and the Flipper HTTP… |
+| 2026-12-03 01:33:43 | [tianguis](https://rubygems.org/gems/tianguis) | 0.2.1 | Luis Ezcurdia Razo | MIT | Fetch data from National Market Information System of Mexico (SNIIM) |
+| 2026-12-03 01:42:07 | [elelem-socket](https://rubygems.org/gems/elelem-socket) | 0.1.0 | mo khan | MIT | An elelem plugin that adds elelem --sock PATH: serve a session on a Unix socket… |
 
 ## Data source
 

@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T01:24:59.317Z,benchdog,0.1.0,78,Joe Gaudet,MIT,"Feature flags for Ruby: gates, rollouts, variants and audit."
+2026-12-03T01:25:20.081Z,benchdog-rails,0.1.0,67,Joe Gaudet,MIT,"Benchdog for Rails: an ActiveRecord store, the dashboard engine, a helper and a concern."
+2026-12-03T01:25:48.39Z,benchdog-flipper,0.1.0,71,Joe Gaudet,MIT,"Benchdog on Flipper data: a Flipper backend, an importer, and the Flipper HTTP API."
+2026-12-03T01:33:43.55Z,tianguis,0.2.1,60,Luis Ezcurdia Razo,MIT,Fetch data from National Market Information System of Mexico (SNIIM)
+2026-12-03T01:42:07.603Z,elelem-socket,0.1.0,61,mo khan,MIT,"An elelem plugin that adds elelem --sock PATH: serve a session on a Unix socket, or ask one."
