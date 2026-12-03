@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T10:19:57.518Z,xoshiro256,0.1.0,0,Tommaso Barbato,MIT,"A small, deterministic, dependency-free Ruby implementation of the xoshiro256++ pseudorandom number generator, with SplitMix64 seeding and jump support."
