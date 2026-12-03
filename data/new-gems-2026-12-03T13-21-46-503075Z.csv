@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T13:18:13.009Z,config-rails,0.1.0,0,Deepak Mahakale,MIT,"A small patch for the config gem (rubyconfig/config) that adds Rails.application.credentials as a Settings source, so Settings.x.y reads from settings YAML files and Rails credentials alike."
+2026-12-03T13:18:55.997Z,audio_cpp,0.2.0,0,ruslan,MIT,"FFI bindings to the C API of audio.cpp, a C++/ggml runtime for audio models (GigaAM, Whisper, Parakeet, Nemotron diarization, Kokoro and many more), with an idiomatic Ruby layer for offline and streaming recognition, diarization and synthesis, plus a pure-Ruby WAV reader and writer. The gem builds…"
