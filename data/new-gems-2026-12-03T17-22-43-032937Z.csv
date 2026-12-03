@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T16:21:22.921Z,ltr,0.1.0,78,Fullscript,MIT,"Dataset aggregation, Bayesian optimization, XGBoost training, SageMaker deployment, and inference services for learning-to-rank search models."
+2026-12-03T16:28:31.729Z,rodauth-bankid,1.0.0,62,Marcel Asio,MIT,"Rodauth features for the Swedish BankID RP API v6: animated QR, same-device autostart with return URL, server-side attempt state, identity linking to Rodauth accounts, signing with stored evidence, and BankID as the re-authentication step for sensitive actions."
+2026-12-03T17:12:34.141Z,taiwan_payments,0.2.0,14,Jay W,MIT,"Take payments and issue e-invoices (電子發票) in Taiwan from Ruby. Supports ECPay (綠界) payments and e-invoices. NewebPay (藍新) payments are experimental: built from the official manual and tested offline, not yet verified against NewebPay's sandbox. ezPay e-invoices are planned. No runtime dependencies,…"
