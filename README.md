@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 11:21 UTC
+## Latest list — 2026-12-03 12:20 UTC
 
-New gems created between 2026-12-03 10:20 UTC and 2026-12-03 11:21 UTC.
+New gems created between 2026-12-03 11:21 UTC and 2026-12-03 12:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-03T11-21-20-289999Z.csv)
+[Full CSV](data/new-gems-2026-12-03T12-20-18-656285Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-03 10:22:27 | [einbuergerungstest_deutschland](https://rubygems.org/gems/einbuergerungstest_deutschland) | 1.0.0 | Nesra Vomigarbi | CC-BY-4.0 | Bundles all 460 questions of the official BAMF catalogue for the Einbürgerungst… |
-| 2026-12-03 10:57:37 | [proofmode-cli](https://rubygems.org/gems/proofmode-cli) | 0.14.0 | Guardian Project | Apache-2.0 | Check and generate ProofMode proofs from the command line, using the proofmode… |
-| 2026-12-03 11:14:10 | [rblean](https://rubygems.org/gems/rblean) | 0.0.1 | dak2 | MIT | rblean talks LSP to the language server that ships with Lean 4 (lean --server,… |
+| 2026-12-03 11:23:56 | [audio_cpp](https://rubygems.org/gems/audio_cpp) | 0.1.0 | ruslan | MIT | FFI bindings to the C API of audio.cpp, a C++/ggml runtime for audio models (Gi… |
+| 2026-12-03 12:17:52 | [taiwan_payments](https://rubygems.org/gems/taiwan_payments) | 0.1.0 | Jay W | MIT | Take payments and issue e-invoices (電子發票) in Taiwan from Ruby. Supports ECPay (… |
 
 ## Data source
 

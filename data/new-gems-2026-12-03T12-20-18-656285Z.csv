@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T11:23:56.222Z,audio_cpp,0.1.0,76,ruslan,MIT,"FFI bindings to the C API of audio.cpp, a C++/ggml runtime for audio models (GigaAM, Whisper, Parakeet, Nemotron diarization, Kokoro and many more), with an idiomatic Ruby layer for offline and streaming recognition, diarization and synthesis, plus a pure-Ruby WAV reader and writer. The gem builds…"
+2026-12-03T12:17:52.714Z,taiwan_payments,0.1.0,0,Jay W,MIT,"Take payments and issue e-invoices (電子發票) in Taiwan from Ruby. Supports ECPay (綠界) payments and e-invoices, with NewebPay (藍新) and ezPay planned. No runtime dependencies, an optional Rails layer, signed test doubles for callbacks, errors and documentation in English, Traditional Chinese and Japanes…"
