@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-03 13:21 UTC
+## Latest list — 2026-12-03 14:20 UTC
 
-New gems created between 2026-12-03 12:20 UTC and 2026-12-03 13:21 UTC.
+New gems created between 2026-12-03 13:21 UTC and 2026-12-03 14:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-03T13-21-46-503075Z.csv)
+[Full CSV](data/new-gems-2026-12-03T14-20-57-552598Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-03 13:18:13 | [config-rails](https://rubygems.org/gems/config-rails) | 0.1.0 | Deepak Mahakale | MIT | A small patch for the config gem (rubyconfig/config) that adds Rails.applicatio… |
-| 2026-12-03 13:18:55 | [audio_cpp](https://rubygems.org/gems/audio_cpp) | 0.2.0 | ruslan | MIT | FFI bindings to the C API of audio.cpp, a C++/ggml runtime for audio models (Gi… |
+| 2026-12-03 13:45:43 | [config-rails](https://rubygems.org/gems/config-rails) | 0.1.1 | Deepak Mahakale | MIT | A small patch for the config gem (rubyconfig/config) that adds Rails.applicatio… |
+| 2026-12-03 13:47:33 | [foxlogin](https://rubygems.org/gems/foxlogin) | 0.4.0 | METANETSOFT | MIT | Fox Login SDK: sign-up, sign-in, sessions, token verification and the Managemen… |
+| 2026-12-03 14:14:20 | [kawaii_progress](https://rubygems.org/gems/kawaii_progress) | 0.1.0 | Elijah S. Krukowski | MIT | KawaiiProgress provides customizable terminal progress bars with thread-safe up… |
 
 ## Data source
 

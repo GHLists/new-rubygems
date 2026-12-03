@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T13:45:43.522Z,config-rails,0.1.1,68,Deepak Mahakale,MIT,"A small patch for the config gem (rubyconfig/config) that adds Rails.application.credentials as a Settings source, so Settings.x.y reads from settings YAML files and Rails credentials alike."
+2026-12-03T13:47:33.349Z,foxlogin,0.4.0,82,METANETSOFT,MIT,"Fox Login SDK: sign-up, sign-in, sessions, token verification and the Management API. User data stays in its own region (EU, TR)."
+2026-12-03T14:14:20.973Z,kawaii_progress,0.1.0,0,Elijah S. Krukowski,MIT,"KawaiiProgress provides customizable terminal progress bars with thread-safe updates, automatic refresh throttling, and ETA estimation. Built for modern Ruby with zero runtime dependencies and maximum kawaii."
