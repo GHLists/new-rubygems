@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T02:27:14.033Z,muse_image_prompts,0.1.0,64,Ethan Brooks,MIT,"Structured prompt template builder, aspect-ratio validator, and domain preset catalog for browser AI image generation workflows."
+2026-12-03T02:27:21.876Z,edittextinphoto_masks,0.1.0,66,Ethan Brooks,MIT,"Normalized bounding-box and brush-region mask utilities for localized text replacement, screenshot copy updates, and pixel redaction."
+2026-12-03T02:27:29.285Z,textinimage_canvas,0.1.0,65,Ethan Brooks,MIT,"Client-side HTML5 Canvas typography math: 4K offscreen scaling, curved circle-text arc geometry, speech-bubble layout, and DSEG7 date stamp formatting."
+2026-12-03T02:27:34.981Z,upscaylai_toolkit,0.1.0,62,Ethan Brooks,MIT,"Model preset registry, scale factor planner, and REST/MCP helper metadata for browser-based AI image upscaling workflows (Real-ESRGAN, waifu2x, GFPGAN, SeedVR2)."
+2026-12-03T02:27:40.752Z,seedmotionai_presets,0.1.0,72,Ethan Brooks,MIT,"Aspect-ratio, duration, and model capability preset utilities for browser AI image and video generation workflows (GPT Image 2, Nano Banana, Seedance 2.0, Veo 3.1, MiniMax)."
+2026-12-03T02:42:12.327Z,ruby-ship,0.1.2,69,Ship Ecosystem contributors,MIT,Docker development environments and portable releases for Ruby apps
