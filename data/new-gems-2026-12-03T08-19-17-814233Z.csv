@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T07:43:16.215Z,rb_function_overload,0.1.0,57,Ishaan Bhela,MIT,Declare multiple implementations of the same instance method and dispatch between them by the number of positional arguments.
+2026-12-03T07:47:45.449Z,twitterviewer,0.1.0,54,TwitterViewer,MIT,"Read public X (Twitter) posts, threads, profiles and replies as JSON, Markdown, text or PDF. Uses only the Ruby standard library."
+2026-12-03T07:55:28.619Z,jmp,0.1.0,47,Nitin,MIT,"Save SSH host profiles, connect with `jmp <alias>`, copy files with `jmp <alias> --copy <src> <dest>`, and manage hosts interactively with `jmp --config`."
