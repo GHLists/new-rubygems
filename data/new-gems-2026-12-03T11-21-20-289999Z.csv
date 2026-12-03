@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-03T10:22:27.128Z,einbuergerungstest_deutschland,1.0.0,70,Nesra Vomigarbi,CC-BY-4.0,"Bundles all 460 questions of the official BAMF catalogue for the Einbürgerungstest and the test ""Leben in Deutschland"" (300 nationwide, 160 state-specific), the EinbTestV test rules, BAMF test results 2009–2025 and Destatis naturalisation statistics as CSV files. Answers are not included. Dataset D…"
+2026-12-03T10:57:37.555Z,proofmode-cli,0.14.0,39,Guardian Project,Apache-2.0,"Check and generate ProofMode proofs from the command line, using the proofmode gem"
+2026-12-03T11:14:10.011Z,rblean,0.0.1,1,dak2,MIT,"rblean talks LSP to the language server that ships with Lean 4 (lean --server, or lake serve in a Lake project) and returns messages, tactic goals and hover information as Ruby objects. It can also verify a Lake project with lake check. Runtime dependencies: the Ruby standard library only."
