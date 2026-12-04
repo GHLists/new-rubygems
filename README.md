@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 17:21 UTC
+## Latest list — 2026-12-04 18:20 UTC
 
-New gems created between 2026-12-04 16:19 UTC and 2026-12-04 17:21 UTC.
+New gems created between 2026-12-04 17:21 UTC and 2026-12-04 18:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T17-21-08-91034Z.csv)
+[Full CSV](data/new-gems-2026-12-04T18-20-23-39922Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 16:21:28 | [picopack](https://rubygems.org/gems/picopack) | 0.1.0 | Hartley McGuire | MIT | Pure Ruby MessagePack |
-| 2026-12-04 17:11:39 | [ringwillow](https://rubygems.org/gems/ringwillow) | 1.0.0 | O2A2 LLC | MIT | Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks. |
-| 2026-12-04 17:12:32 | [wibawa](https://rubygems.org/gems/wibawa) | 0.1.0 | Johannes Dwi Cahyo Kristanto | MIT | Wibawa gives Rails apps a full admin panel from one small Ruby file per model:… |
+| 2026-12-04 17:29:57 | [ringwillow](https://rubygems.org/gems/ringwillow) | 1.0.1 | O2A2 LLC | MIT | Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks. |
+| 2026-12-04 17:46:45 | [dalben-cli](https://rubygems.org/gems/dalben-cli) | 0.1.0 | Gerrit Heiko Schimpf | MIT | Create apps, deploy Docker images, add Postgres and Redis, set config vars and… |
 
 ## Data source
 
