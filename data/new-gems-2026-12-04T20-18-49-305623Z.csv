@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T19:56:06.713Z,rubygems-1password,0.1.0,33,Dennis Paagman,MIT,"Keeps RubyGems and Bundler credentials in 1Password, via the 1Password CLI, when credential_store is set to 1password."
