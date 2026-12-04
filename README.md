@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 18:20 UTC
+## Latest list — 2026-12-04 19:20 UTC
 
-New gems created between 2026-12-04 17:21 UTC and 2026-12-04 18:20 UTC.
+New gems created between 2026-12-04 18:20 UTC and 2026-12-04 19:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T18-20-23-39922Z.csv)
+[Full CSV](data/new-gems-2026-12-04T19-20-56-250708Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 17:29:57 | [ringwillow](https://rubygems.org/gems/ringwillow) | 1.0.1 | O2A2 LLC | MIT | Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks. |
-| 2026-12-04 17:46:45 | [dalben-cli](https://rubygems.org/gems/dalben-cli) | 0.1.0 | Gerrit Heiko Schimpf | MIT | Create apps, deploy Docker images, add Postgres and Redis, set config vars and… |
+| 2026-12-04 18:29:42 | [shiny_nntp](https://rubygems.org/gems/shiny_nntp) | 0.1.0 | rob-lane | MIT | Ruby NNTP client library. Supports SSL/TLS and STARTTLS. Depends on FFI and the… |
+| 2026-12-04 18:30:36 | [testsurfer](https://rubygems.org/gems/testsurfer) | 0.5.0 | Frane Bandov | Apache-2.0 | Playwright-style locators, actions and web-first assertions for Ruby, plus a Ca… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T18:29:42.267Z,shiny_nntp,0.1.0,69,rob-lane,MIT,Ruby NNTP client library. Supports SSL/TLS and STARTTLS. Depends on FFI and the RapidYenc C library.
+2026-12-04T18:30:36.538Z,testsurfer,0.5.0,70,Frane Bandov,Apache-2.0,"Playwright-style locators, actions and web-first assertions for Ruby, plus a Capybara driver for Rails system tests. Tests drive the OS web view (WKWebView, WebKitGTK, WebView2) through a local vibesurfer daemon. No browser download."
