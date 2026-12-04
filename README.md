@@ -9,22 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 16:19 UTC
+## Latest list — 2026-12-04 17:21 UTC
 
-New gems created between 2026-12-04 15:22 UTC and 2026-12-04 16:19 UTC.
+New gems created between 2026-12-04 16:19 UTC and 2026-12-04 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T16-19-55-946736Z.csv)
+[Full CSV](data/new-gems-2026-12-04T17-21-08-91034Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
-| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
-| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
-| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
-| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
-| 2026-12-04 15:47:32 | [scribe-rails](https://rubygems.org/gems/scribe-rails) | 1.0.0 | Joe Gaudet | MIT | Scribe for Rails: the command server, the command log with undo, the search end… |
-| 2026-12-04 15:53:48 | [e621_openapi](https://rubygems.org/gems/e621_openapi) | 1.0.391 | Donovan_DMC | MIT | RBS types and a client for the e621.net API, generated from the E621OpenAPI spe… |
-| 2026-12-04 16:01:05 | [tv_mount_planner](https://rubygems.org/gems/tv_mount_planner) | 0.1.0 | Santa Clarita TV Mounting | MIT | Small dependency-free Ruby library and command-line tool that turns a TV diagon… |
+| 2026-12-04 16:21:28 | [picopack](https://rubygems.org/gems/picopack) | 0.1.0 | Hartley McGuire | MIT | Pure Ruby MessagePack |
+| 2026-12-04 17:11:39 | [ringwillow](https://rubygems.org/gems/ringwillow) | 1.0.0 | O2A2 LLC | MIT | Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks. |
+| 2026-12-04 17:12:32 | [wibawa](https://rubygems.org/gems/wibawa) | 0.1.0 | Johannes Dwi Cahyo Kristanto | MIT | Wibawa gives Rails apps a full admin panel from one small Ruby file per model:… |
 
 ## Data source
 

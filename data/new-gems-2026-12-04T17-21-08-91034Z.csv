@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T16:21:28.434Z,picopack,0.1.0,66,Hartley McGuire,MIT,Pure Ruby MessagePack
+2026-12-04T17:11:39.462Z,ringwillow,1.0.0,0,O2A2 LLC,MIT,"Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks."
+2026-12-04T17:12:32.216Z,wibawa,0.1.0,0,Johannes Dwi Cahyo Kristanto,MIT,"Wibawa gives Rails apps a full admin panel from one small Ruby file per model: scopes, filters, search, sortable index tables, batch and member actions, nested forms, CSV export and authorization adapters. It is built on ViewComponent and Turbo, and ships prebuilt Tailwind CSS, so host apps need no…"
