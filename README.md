@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 12:19 UTC
+## Latest list — 2026-12-04 13:21 UTC
 
-New gems created between 2026-12-04 11:21 UTC and 2026-12-04 12:19 UTC.
+New gems created between 2026-12-04 12:19 UTC and 2026-12-04 13:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T12-19-15-203968Z.csv)
+[Full CSV](data/new-gems-2026-12-04T13-21-43-227707Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 11:53:41 | [uznex-api-doc](https://rubygems.org/gems/uznex-api-doc) | 99.0.2 | UZNEX Ops | MIT | UZNEX build helper |
-| 2026-12-04 11:54:42 | [uznex](https://rubygems.org/gems/uznex) | 99.0.1 | UZNEX Ops | MIT | UZNEX build helper |
-| 2026-12-04 12:05:49 | [pdf-password-remover](https://rubygems.org/gems/pdf-password-remover) | 0.1.0 | HafzalBZ | MIT | Unlock a PDF with a supplied password |
+| 2026-12-04 12:23:16 | [kruczie](https://rubygems.org/gems/kruczie) | 1.1.0 | Znamenica | Nonstandard | Znamenny chant catalog for Rails |
+| 2026-12-04 13:18:08 | [story_player](https://rubygems.org/gems/story_player) | 0.1.0 | Andrei Makarov | MIT | Play browser tests as interactive stories, annotate pages, and review recorded… |
 
 ## Data source
 
