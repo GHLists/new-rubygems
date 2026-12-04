@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 13:21 UTC
+## Latest list — 2026-12-04 14:21 UTC
 
-New gems created between 2026-12-04 12:19 UTC and 2026-12-04 13:21 UTC.
+New gems created between 2026-12-04 13:21 UTC and 2026-12-04 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T13-21-43-227707Z.csv)
+[Full CSV](data/new-gems-2026-12-04T14-21-31-633003Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 12:23:16 | [kruczie](https://rubygems.org/gems/kruczie) | 1.1.0 | Znamenica | Nonstandard | Znamenny chant catalog for Rails |
-| 2026-12-04 13:18:08 | [story_player](https://rubygems.org/gems/story_player) | 0.1.0 | Andrei Makarov | MIT | Play browser tests as interactive stories, annotate pages, and review recorded… |
+| 2026-12-04 13:36:18 | [story_player](https://rubygems.org/gems/story_player) | 0.1.1 | Andrei Makarov | MIT | Play browser tests as interactive stories, annotate pages, and review recorded… |
+| 2026-12-04 13:57:57 | [lattice-grid](https://rubygems.org/gems/lattice-grid) | 0.1.0 | Joe Gaudet | MIT | The Lattice grid wire protocol for Rails and ActiveRecord. |
+| 2026-12-04 14:18:08 | [roda-gen](https://rubygems.org/gems/roda-gen) | 1.0.0 | Marcel Asio | MIT | Generates a fully wired Roda project: Sequel/PG, Redis sessions, Tailwind v4 +… |
 
 ## Data source
 

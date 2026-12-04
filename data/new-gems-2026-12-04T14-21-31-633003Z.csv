@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T13:36:18.732Z,story_player,0.1.1,62,Andrei Makarov,MIT,"Play browser tests as interactive stories, annotate pages, and review recorded runs."
+2026-12-04T13:57:57.314Z,lattice-grid,0.1.0,34,Joe Gaudet,MIT,The Lattice grid wire protocol for Rails and ActiveRecord.
+2026-12-04T14:18:08.717Z,roda-gen,1.0.0,0,Marcel Asio,MIT,"Generates a fully wired Roda project: Sequel/PG, Redis sessions, Tailwind v4 + daisyUI asset pipeline (npm at build time only), rack-attack, security headers, locale_kit, consent_kit, Rodauth + RBAC + profile auth, partitioned audit log, sequel-listen_job daemons, systemd + nginx deployment artifac…"
