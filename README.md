@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 01:28 UTC
+## Latest list — 2026-12-04 03:21 UTC
 
-New gems created between 2026-12-04 00:20 UTC and 2026-12-04 01:28 UTC.
+New gems created between 2026-12-04 02:20 UTC and 2026-12-04 03:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T01-28-53-07255Z.csv)
+[Full CSV](data/new-gems-2026-12-04T03-21-24-358598Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 00:22:11 | [zzq-test-gem](https://rubygems.org/gems/zzq-test-gem) | 0.1.0 | zzq-rg-a1 | MIT | Minimal test gem created by its owner for own-account object checks. |
-| 2026-12-04 00:33:58 | [zzq-b-gem](https://rubygems.org/gems/zzq-b-gem) | 0.1.0 | zzq-rg-b1 | MIT | Minimal test gem created by its owner for own-account object checks. |
-| 2026-12-04 00:55:50 | [rabbit-slide-hasumikin-RubyWorldConference2026](https://rubygems.org/gems/rabbit-slide-hasumikin-RubyWorldConference2026) | 2026.12.03.0 | HASUMI Hitoshi | MIT | Presentation slide for RubyWorld Conference 2026 |
-| 2026-12-04 01:07:52 | [postia](https://rubygems.org/gems/postia) | 1.1.0 | Postia | MIT | Write, schedule, and publish social media posts using the Postia API. |
+| 2026-12-04 03:12:28 | [taiwan_payments](https://rubygems.org/gems/taiwan_payments) | 0.3.0 | Jay W | MIT | Take payments and issue e-invoices (電子發票) in Taiwan from Ruby. Supports ECPay (… |
 
 ## Data source
 

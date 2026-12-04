@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T03:12:28.147Z,taiwan_payments,0.3.0,11,Jay W,MIT,"Take payments and issue e-invoices (電子發票) in Taiwan from Ruby. Supports ECPay (綠界) payments and e-invoices. NewebPay (藍新) payments and ezPay (簡單付) e-invoices are experimental: built from the official manuals and tested offline, not yet verified against the vendors' sandboxes. No runtime dependencie…"
