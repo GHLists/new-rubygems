@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 06:21 UTC
+## Latest list — 2026-12-04 07:21 UTC
 
-New gems created between 2026-12-04 05:22 UTC and 2026-12-04 06:21 UTC.
+New gems created between 2026-12-04 06:21 UTC and 2026-12-04 07:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T06-21-20-887535Z.csv)
+[Full CSV](data/new-gems-2026-12-04T07-21-09-936978Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 06:06:11 | [rblean](https://rubygems.org/gems/rblean) | 0.0.3 | dak2 | MIT | Drive Lean from Ruby through the language server built into Lean |
+| 2026-12-04 06:39:47 | [boto-rb-management-ui](https://rubygems.org/gems/boto-rb-management-ui) | 0.32.0 | Evo Tech Builder | MIT | The Boto management UI: the panel of a solution's services and the monitor, on… |
 
 ## Data source
 
