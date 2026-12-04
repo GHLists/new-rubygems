@@ -9,15 +9,34 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 10:19 UTC
+## Latest list — 2026-12-04 11:21 UTC
 
-New gems created between 2026-12-04 09:21 UTC and 2026-12-04 10:19 UTC.
+New gems created between 2026-12-04 10:19 UTC and 2026-12-04 11:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T10-19-04-599194Z.csv)
+[Full CSV](data/new-gems-2026-12-04T11-21-20-396377Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 09:42:04 | [vectali](https://rubygems.org/gems/vectali) | 0.4.1 | Vectali | Apache-2.0 | Vectali API client for image vectorization and vector downloads |
+| 2026-12-04 10:50:40 | [nexpdf-cloud](https://rubygems.org/gems/nexpdf-cloud) | 1.1.1 | NexDevIT | LicenseRef-Proprietary | Convert, OCR, merge, extract and build PDFs with the NexPDF Cloud HTTP API. Use… |
+| 2026-12-04 10:52:48 | [mollie_pay](https://rubygems.org/gems/mollie_pay) | 0.10.0 | Peter Berkenbosch | MIT | A headless Rails engine that bridges Mollie payments with SaaS billing patterns… |
+| 2026-12-04 10:57:03 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.1 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 10:57:03 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.1 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 10:57:03 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.1 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 10:57:03 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.1 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 10:57:03 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.1 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:04:46 | [logifos](https://rubygems.org/gems/logifos) | 0.1.1 | Ribose Inc. | MIT | Renders math formulas to deterministic SVG through the bundled logifos Rust eng… |
+| 2026-12-04 11:17:13 | [payzum](https://rubygems.org/gems/payzum) | 0.1.0 | Payzum | MIT | Accept crypto and stablecoins non-custodially with Payzum. The SDK owns webhook… |
 
 ## Data source
 
