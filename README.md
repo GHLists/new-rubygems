@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 00:20 UTC
+## Latest list — 2026-12-04 01:28 UTC
 
-New gems created between 2026-12-03 23:20 UTC and 2026-12-04 00:20 UTC.
+New gems created between 2026-12-04 00:20 UTC and 2026-12-04 01:28 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T00-20-04-330345Z.csv)
+[Full CSV](data/new-gems-2026-12-04T01-28-53-07255Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-03 23:39:12 | [student_manager_s0195917](https://rubygems.org/gems/student_manager_s0195917) | 1.0.0 | Krivonos Kirill |  | MVC desktop application for managing students using FXRuby and PostgreSQL. |
+| 2026-12-04 00:22:11 | [zzq-test-gem](https://rubygems.org/gems/zzq-test-gem) | 0.1.0 | zzq-rg-a1 | MIT | Minimal test gem created by its owner for own-account object checks. |
+| 2026-12-04 00:33:58 | [zzq-b-gem](https://rubygems.org/gems/zzq-b-gem) | 0.1.0 | zzq-rg-b1 | MIT | Minimal test gem created by its owner for own-account object checks. |
+| 2026-12-04 00:55:50 | [rabbit-slide-hasumikin-RubyWorldConference2026](https://rubygems.org/gems/rabbit-slide-hasumikin-RubyWorldConference2026) | 2026.12.03.0 | HASUMI Hitoshi | MIT | Presentation slide for RubyWorld Conference 2026 |
+| 2026-12-04 01:07:52 | [postia](https://rubygems.org/gems/postia) | 1.1.0 | Postia | MIT | Write, schedule, and publish social media posts using the Postia API. |
 
 ## Data source
 
