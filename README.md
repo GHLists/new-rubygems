@@ -9,19 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 04:19 UTC
+## Latest list — 2026-12-04 05:22 UTC
 
-New gems created between 2026-12-04 03:21 UTC and 2026-12-04 04:19 UTC.
+New gems created between 2026-12-04 04:19 UTC and 2026-12-04 05:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T04-19-07-063372Z.csv)
+[Full CSV](data/new-gems-2026-12-04T05-22-05-715805Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 04:04:21 | [pax-cli](https://rubygems.org/gems/pax-cli) | 1.0.0 | Kuzey Bilgin | MIT | Pax is a Go command-line tool for building and converting software packages. |
-| 2026-12-04 04:04:21 | [pax-cli](https://rubygems.org/gems/pax-cli) | 1.0.0 | Kuzey Bilgin | MIT | Pax is a Go command-line tool for building and converting software packages. |
-| 2026-12-04 04:04:21 | [pax-cli](https://rubygems.org/gems/pax-cli) | 1.0.0 | Kuzey Bilgin | MIT | Pax is a Go command-line tool for building and converting software packages. |
-| 2026-12-04 04:04:21 | [pax-cli](https://rubygems.org/gems/pax-cli) | 1.0.0 | Kuzey Bilgin | MIT | Pax is a Go command-line tool for building and converting software packages. |
-| 2026-12-04 04:04:21 | [pax-cli](https://rubygems.org/gems/pax-cli) | 1.0.0 | Kuzey Bilgin | MIT | Pax is a Go command-line tool for building and converting software packages. |
+| 2026-12-04 05:01:17 | [desearch](https://rubygems.org/gems/desearch) | 0.1.0 | Desearch | MIT | Run web searches and read structured results from the Desearch Search API. |
+| 2026-12-04 05:11:31 | [boto-rb-management-ui](https://rubygems.org/gems/boto-rb-management-ui) | 0.31.0 | Evo Tech Builder | MIT | The Boto management UI: the panel of a solution's services and the monitor, on… |
 
 ## Data source
 

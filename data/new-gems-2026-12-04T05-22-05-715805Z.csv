@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T05:01:17.24Z,desearch,0.1.0,35,Desearch,MIT,Run web searches and read structured results from the Desearch Search API.
+2026-12-04T05:11:31.245Z,boto-rb-management-ui,0.31.0,11,Evo Tech Builder,MIT,"The Boto management UI: the panel of a solution's services and the monitor, on its own port."
