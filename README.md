@@ -9,18 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 15:22 UTC
+## Latest list — 2026-12-04 16:19 UTC
 
-New gems created between 2026-12-04 14:21 UTC and 2026-12-04 15:22 UTC.
+New gems created between 2026-12-04 15:22 UTC and 2026-12-04 16:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T15-22-02-533823Z.csv)
+[Full CSV](data/new-gems-2026-12-04T16-19-55-946736Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 14:42:41 | [queryclerk](https://rubygems.org/gems/queryclerk) | 0.1.0 | Jijo Bose | MIT | Queryclerk converts natural language into validated, schema-aware and tenant-sa… |
-| 2026-12-04 14:52:57 | [fedipub-frontend](https://rubygems.org/gems/fedipub-frontend) | 0.12.0 | Manuel Tancoigne, James Smith | MIT | Simple Rails frontend controllers and views for use with Fedipub |
-| 2026-12-04 15:10:09 | [e621_openapi](https://rubygems.org/gems/e621_openapi) | 1.0.385 | Donovan_DMC | MIT | RBS types and a client for the e621.net API, generated from the E621OpenAPI spe… |
-| 2026-12-04 15:19:12 | [argos-sdk](https://rubygems.org/gems/argos-sdk) | 1.0.0 | Mohamed Salahy | MIT | A production-grade Ruby SDK for real-time threat detection and fraud prevention… |
+| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 15:22:10 | [moonproof](https://rubygems.org/gems/moonproof) | 0.2.2 | Salama Ashoush | MIT | Generated host-language bindings — IR-driven contract executor, RuntimeValue ma… |
+| 2026-12-04 15:47:32 | [scribe-rails](https://rubygems.org/gems/scribe-rails) | 1.0.0 | Joe Gaudet | MIT | Scribe for Rails: the command server, the command log with undo, the search end… |
+| 2026-12-04 15:53:48 | [e621_openapi](https://rubygems.org/gems/e621_openapi) | 1.0.391 | Donovan_DMC | MIT | RBS types and a client for the e621.net API, generated from the E621OpenAPI spe… |
+| 2026-12-04 16:01:05 | [tv_mount_planner](https://rubygems.org/gems/tv_mount_planner) | 0.1.0 | Santa Clarita TV Mounting | MIT | Small dependency-free Ruby library and command-line tool that turns a TV diagon… |
 
 ## Data source
 

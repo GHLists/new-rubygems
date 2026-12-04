@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T15:22:10.433Z,moonproof,0.2.2,36,Salama Ashoush,MIT,"Generated host-language bindings — IR-driven contract executor, RuntimeValue marshaling, ContractStateHandle ledger readers."
+2026-12-04T15:22:10.433Z,moonproof,0.2.2,36,Salama Ashoush,MIT,"Generated host-language bindings — IR-driven contract executor, RuntimeValue marshaling, ContractStateHandle ledger readers."
+2026-12-04T15:22:10.433Z,moonproof,0.2.2,36,Salama Ashoush,MIT,"Generated host-language bindings — IR-driven contract executor, RuntimeValue marshaling, ContractStateHandle ledger readers."
+2026-12-04T15:22:10.433Z,moonproof,0.2.2,36,Salama Ashoush,MIT,"Generated host-language bindings — IR-driven contract executor, RuntimeValue marshaling, ContractStateHandle ledger readers."
+2026-12-04T15:22:10.433Z,moonproof,0.2.2,36,Salama Ashoush,MIT,"Generated host-language bindings — IR-driven contract executor, RuntimeValue marshaling, ContractStateHandle ledger readers."
+2026-12-04T15:47:32.207Z,scribe-rails,1.0.0,51,Joe Gaudet,MIT,"Scribe for Rails: the command server, the command log with undo, the search endpoint, scoped search keys and indexers."
+2026-12-04T15:53:48.89Z,e621_openapi,1.0.391,61,Donovan_DMC,MIT,"RBS types and a client for the e621.net API, generated from the E621OpenAPI spec."
+2026-12-04T16:01:05.454Z,tv_mount_planner,0.1.0,36,Santa Clarita TV Mounting,MIT,"Small dependency-free Ruby library and command-line tool that turns a TV diagonal, seated eye height and seat distance into screen width/height, the screen-center height, the vertical viewing angle and a bracket-rating target (1.5x the TV weight). Reference ranges follow the guides of Santa Clarita…"
