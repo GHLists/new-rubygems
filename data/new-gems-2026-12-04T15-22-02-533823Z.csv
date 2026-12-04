@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-04T14:42:41.232Z,queryclerk,0.1.0,53,Jijo Bose,MIT,"Queryclerk converts natural language into validated, schema-aware and tenant-safe ActiveRecord queries via an AI-generated JSON DSL."
+2026-12-04T14:52:57.052Z,fedipub-frontend,0.12.0,49,"Manuel Tancoigne, James Smith",MIT,Simple Rails frontend controllers and views for use with Fedipub
+2026-12-04T15:10:09.377Z,e621_openapi,1.0.385,11,Donovan_DMC,MIT,"RBS types and a client for the e621.net API, generated from the E621OpenAPI spec."
+2026-12-04T15:19:12.203Z,argos-sdk,1.0.0,0,Mohamed Salahy,MIT,A production-grade Ruby SDK for real-time threat detection and fraud prevention through the Argos API.

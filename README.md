@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 14:21 UTC
+## Latest list — 2026-12-04 15:22 UTC
 
-New gems created between 2026-12-04 13:21 UTC and 2026-12-04 14:21 UTC.
+New gems created between 2026-12-04 14:21 UTC and 2026-12-04 15:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T14-21-31-633003Z.csv)
+[Full CSV](data/new-gems-2026-12-04T15-22-02-533823Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 13:36:18 | [story_player](https://rubygems.org/gems/story_player) | 0.1.1 | Andrei Makarov | MIT | Play browser tests as interactive stories, annotate pages, and review recorded… |
-| 2026-12-04 13:57:57 | [lattice-grid](https://rubygems.org/gems/lattice-grid) | 0.1.0 | Joe Gaudet | MIT | The Lattice grid wire protocol for Rails and ActiveRecord. |
-| 2026-12-04 14:18:08 | [roda-gen](https://rubygems.org/gems/roda-gen) | 1.0.0 | Marcel Asio | MIT | Generates a fully wired Roda project: Sequel/PG, Redis sessions, Tailwind v4 +… |
+| 2026-12-04 14:42:41 | [queryclerk](https://rubygems.org/gems/queryclerk) | 0.1.0 | Jijo Bose | MIT | Queryclerk converts natural language into validated, schema-aware and tenant-sa… |
+| 2026-12-04 14:52:57 | [fedipub-frontend](https://rubygems.org/gems/fedipub-frontend) | 0.12.0 | Manuel Tancoigne, James Smith | MIT | Simple Rails frontend controllers and views for use with Fedipub |
+| 2026-12-04 15:10:09 | [e621_openapi](https://rubygems.org/gems/e621_openapi) | 1.0.385 | Donovan_DMC | MIT | RBS types and a client for the e621.net API, generated from the E621OpenAPI spe… |
+| 2026-12-04 15:19:12 | [argos-sdk](https://rubygems.org/gems/argos-sdk) | 1.0.0 | Mohamed Salahy | MIT | A production-grade Ruby SDK for real-time threat detection and fraud prevention… |
 
 ## Data source
 
