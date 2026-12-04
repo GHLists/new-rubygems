@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 09:21 UTC
+## Latest list — 2026-12-04 10:19 UTC
 
-New gems created between 2026-12-04 08:20 UTC and 2026-12-04 09:21 UTC.
+New gems created between 2026-12-04 09:21 UTC and 2026-12-04 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T09-21-22-655832Z.csv)
+[Full CSV](data/new-gems-2026-12-04T10-19-04-599194Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 08:36:14 | [jamsrpay](https://rubygems.org/gems/jamsrpay) | 0.1.0 | JamsrPay | MIT | Official zero-dependency Ruby SDK for the JamsrPay cryptocurrency payment gatew… |
-| 2026-12-04 08:56:39 | [lexxy_math_symbols](https://rubygems.org/gems/lexxy_math_symbols) | 0.1.1 | Michał Krzysteczko | MIT | Click a symbol and it goes into the formula: every symbol KaTeX can draw, in ta… |
+| 2026-12-04 09:42:04 | [vectali](https://rubygems.org/gems/vectali) | 0.4.1 | Vectali | Apache-2.0 | Vectali API client for image vectorization and vector downloads |
 
 ## Data source
 
