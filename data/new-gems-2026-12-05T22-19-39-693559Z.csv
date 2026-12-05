@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T21:55:50.56Z,boto-rb-web,0.35.0,63,Evo Tech Builder,MIT,Stateful views and components for Boto: server-rendered pages that react in the browser.
+2026-12-05T22:01:21.209Z,active_record-async_connection_pool,0.1.0,41,Minty Fresh,MIT,"Attaches physical database connections to ActiveRecord fibers only while they run queries, so many fibers can share a small pool of raw connections."
+2026-12-05T22:10:52.092Z,public-ai-install,0.0.94,3,CodyTVWeber,MIT,Download the public AI pack into a consumer repository
