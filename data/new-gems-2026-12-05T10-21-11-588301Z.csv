@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T09:56:20.876Z,pico2wave-ruby,0.3.0,59,Maxime Désécot,MIT,pico2wave-ruby is a small Ruby wrapper around the ‘pico2wave’ TTS engine to create Text-To-Speech wav files
+2026-12-05T10:07:21.674Z,onlinewebdirectory-site,1.0.1,62,Online Web Directory,MIT,"See whether AI agents can get into your site, confirm your free directory listing, and count the AI agents that request your pages. Rack middleware and a command line. No dependencies."
