@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 16:22 UTC
+## Latest list — 2026-12-05 17:21 UTC
 
-New gems created between 2026-12-05 15:22 UTC and 2026-12-05 16:22 UTC.
+New gems created between 2026-12-05 16:22 UTC and 2026-12-05 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T16-22-29-826235Z.csv)
+[Full CSV](data/new-gems-2026-12-05T17-21-11-461697Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 15:32:02 | [superslice](https://rubygems.org/gems/superslice) | 1.1.0 | Superslice | MIT | Slice 3D models on the real Bambu Studio, Creality Print, ElegooSlicer and Prus… |
-| 2026-12-05 16:07:39 | [schema_splint](https://rubygems.org/gems/schema_splint) | 0.1.0 | meganemura | MIT | Lay an OpenAPI document over existing Ruby code as RBS, so Steep holds the code… |
+| 2026-12-05 16:33:42 | [paysafe-tz](https://rubygems.org/gems/paysafe-tz) | 0.1.0 | PaySafe | MIT | Mobile-money payments in Tanzania, refunds, control numbers, payment links, tra… |
 
 ## Data source
 
