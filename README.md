@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 03:18 UTC
+## Latest list — 2026-12-05 04:20 UTC
 
-New gems created between 2026-12-05 02:22 UTC and 2026-12-05 03:18 UTC.
+New gems created between 2026-12-05 03:18 UTC and 2026-12-05 04:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T03-18-51-788137Z.csv)
+[Full CSV](data/new-gems-2026-12-05T04-20-44-079617Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 03:17:20 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.2.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
+| 2026-12-05 03:37:04 | [ringwillow](https://rubygems.org/gems/ringwillow) | 1.1.0 | O2A2 LLC | MIT | Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks. |
+| 2026-12-05 04:00:36 | [serversmtp](https://rubygems.org/gems/serversmtp) | 0.1.0 | THINK AI SRL | MIT | Official Ruby SDK for ServerSMTP.ro (Transactional Email, Batch, Scheduled & SM… |
 
 ## Data source
 

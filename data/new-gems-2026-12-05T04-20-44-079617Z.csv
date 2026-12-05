@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T03:37:04.921Z,ringwillow,1.1.0,77,O2A2 LLC,MIT,"Phone numbers, call flows, AI voice, texting (A2P 10DLC) and signed webhooks."
+2026-12-05T04:00:36.547Z,serversmtp,0.1.0,34,THINK AI SRL,MIT,"Official Ruby SDK for ServerSMTP.ro (Transactional Email, Batch, Scheduled & SMS)"
