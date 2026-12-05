@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T04:33:32.655Z,visualci-gallery,0.2.1,71,DocSpring,Apache-2.0,"Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs, light and dark, desktop and phone, a full-size view) as the markup the visualci-gallery JS library hydrates. Includes a Rails helper and the library's script and stylesheet for the asset pipeline."
+2026-12-05T04:49:24.216Z,apvoxa_apkcheck,0.1.0,64,Apvoxa Guides,MIT,Command-line helper that prints an APK's file SHA-256 and v1 signing certificate fingerprint and compares them with a published value. See https://apvoxa.com/en/articles/published-signing-fingerprints for how to find publisher fingerprints.
+2026-12-05T04:56:06.611Z,yiffspace-ratelimiter,0.0.1,52,Donovan_DMC,MIT,"A client for envoyproxy/ratelimit, to check whether a request can go out yet"
