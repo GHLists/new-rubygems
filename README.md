@@ -9,17 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 20:19 UTC
+## Latest list — 2026-12-05 21:19 UTC
 
-New gems created between 2026-12-05 19:19 UTC and 2026-12-05 20:19 UTC.
+New gems created between 2026-12-05 20:19 UTC and 2026-12-05 21:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T20-19-33-07541Z.csv)
+[Full CSV](data/new-gems-2026-12-05T21-19-36-748442Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 19:30:50 | [pinga](https://rubygems.org/gems/pinga) | 0.0.0 | Pinga | MIT | SDK oficial do Pinga. Em desenvolvimento. Documentação: https://docs.pinga.api.… |
-| 2026-12-05 19:51:40 | [toolfile](https://rubygems.org/gems/toolfile) | 0.5.0 | Mihai Bojin | Apache-2.0 | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
-| 2026-12-05 19:54:36 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.87 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
+| 2026-12-05 20:49:34 | [redel](https://rubygems.org/gems/redel) | 3.1.3 | Juergen eTM Mangler | GPL-3.0-or-later | Base for grammars that consist of nested patterns with a start and an end, and… |
+| 2026-12-05 20:50:51 | [cewebs-aman](https://rubygems.org/gems/cewebs-aman) | 2.0.3 | Juergen eTM Mangler | GPL-3.0-or-later | Subscribing to services, and configuration of services and the engine. |
+| 2026-12-05 20:51:50 | [cewebs-servicesbase](https://rubygems.org/gems/cewebs-servicesbase) | 3.0.2 | Juergen eTM Mangler | GPL-3.0-or-later | Contracts (riddl) and code that is used by all services of CEWebS. Scaffolds ne… |
+| 2026-12-05 20:54:10 | [cewebs-transformationengine](https://rubygems.org/gems/cewebs-transformationengine) | 3.0.3 | Juergen eTM Mangler | GPL-3.0-or-later | A static page that loads everything with Ajax, and the engine that asks the ser… |
+| 2026-12-05 20:57:33 | [cewebs-rman](https://rubygems.org/gems/cewebs-rman) | 2.0.2 | Juergen eTM Mangler | GPL-3.0-or-later | Shows the reports of services. Uses the data of the administration manager (cew… |
+| 2026-12-05 21:07:48 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.6.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
+| 2026-12-05 21:18:01 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.90 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
 
 ## Data source
 
