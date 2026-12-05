@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T12:32:18.864Z,nodecode,0.1.0,76,Foresight Labs,MIT,"Zero-dependency Ruby client for the Nodecode inference API (Cyber v1, Decide v1, Image v1) and Streamable HTTP Model Context Protocol (MCP) endpoint. Built directly on Ruby's standard Net::HTTP and JSON libraries with OpenAI-compatible chat completions, SSE streaming, Anthropic Messages support, Op…"
+2026-12-05T13:00:15.573Z,davixlabs-h2i,1.2.1,31,Davix Labs,Nonstandard,"Official Ruby SDK for the Davix H2I API: images, PDFs, documents, data and AI tools."
+2026-12-05T13:08:37.697Z,pricebell,0.1.0,0,PriceBell,MIT,"Track Google Shopping prices in 33 countries with a scheduled watchlist, price history, sellers, cross-country comparison and alerts."
+2026-12-05T13:08:40.288Z,ohspotted,0.1.0,0,OhSpotted,MIT,"Follow public LinkedIn profiles, company pages and jobs, and read what changed on them as signals, checked once a day."

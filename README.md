@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 12:18 UTC
+## Latest list — 2026-12-05 13:20 UTC
 
-New gems created between 2026-12-05 11:21 UTC and 2026-12-05 12:18 UTC.
+New gems created between 2026-12-05 12:18 UTC and 2026-12-05 13:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T12-18-41-366196Z.csv)
+[Full CSV](data/new-gems-2026-12-05T13-20-28-559294Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 11:47:57 | [airdun](https://rubygems.org/gems/airdun) | 0.1.0 | Airdun | MIT | Identify contacts and track events from your Ruby backend. Direct sending, auto… |
+| 2026-12-05 12:32:18 | [nodecode](https://rubygems.org/gems/nodecode) | 0.1.0 | Foresight Labs | MIT | Zero-dependency Ruby client for the Nodecode inference API (Cyber v1, Decide v1… |
+| 2026-12-05 13:00:15 | [davixlabs-h2i](https://rubygems.org/gems/davixlabs-h2i) | 1.2.1 | Davix Labs | Nonstandard | Official Ruby SDK for the Davix H2I API: images, PDFs, documents, data and AI t… |
+| 2026-12-05 13:08:37 | [pricebell](https://rubygems.org/gems/pricebell) | 0.1.0 | PriceBell | MIT | Track Google Shopping prices in 33 countries with a scheduled watchlist, price… |
+| 2026-12-05 13:08:40 | [ohspotted](https://rubygems.org/gems/ohspotted) | 0.1.0 | OhSpotted | MIT | Follow public LinkedIn profiles, company pages and jobs, and read what changed… |
 
 ## Data source
 
