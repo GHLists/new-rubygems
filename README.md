@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 07:19 UTC
+## Latest list — 2026-12-05 08:20 UTC
 
-New gems created between 2026-12-05 06:21 UTC and 2026-12-05 07:19 UTC.
+New gems created between 2026-12-05 07:19 UTC and 2026-12-05 08:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T07-19-56-883208Z.csv)
+[Full CSV](data/new-gems-2026-12-05T08-20-04-49839Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 06:31:20 | [boto-rb-web](https://rubygems.org/gems/boto-rb-web) | 0.34.1 | Evo Tech Builder | MIT | Stateful views and components for Boto: server-rendered pages that react in the… |
-| 2026-12-05 06:42:21 | [ottertrail](https://rubygems.org/gems/ottertrail) | 0.1.0 | The Ottertrail authors | MIT | Signs the IDs of signed-in users with a project's secret key, so that Ottertrai… |
-| 2026-12-05 06:59:18 | [yiffspace-ratelimiter](https://rubygems.org/gems/yiffspace-ratelimiter) | 0.1.0 | Donovan_DMC | MIT | A client for envoyproxy/ratelimit, to check whether a request can go out yet |
+| 2026-12-05 07:59:00 | [e621](https://rubygems.org/gems/e621) | 0.0.0 | Donovan_DMC | MIT | A Ruby client for the e621.net API, with models and convenience methods, built… |
+| 2026-12-05 08:01:04 | [onlinewebdirectory-site](https://rubygems.org/gems/onlinewebdirectory-site) | 1.0.0 | Online Web Directory | MIT | See whether AI agents can get into your site, confirm your free directory listi… |
+| 2026-12-05 08:16:27 | [dopic_passport_specs](https://rubygems.org/gems/dopic_passport_specs) | 1.0.0 | Dopic Studio | MIT | Official passport, visa, and ID photo specifications for 121 countries (dimensi… |
 
 ## Data source
 

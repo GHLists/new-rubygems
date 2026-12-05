@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T07:59:00.047Z,e621,0.0.0,48,Donovan_DMC,MIT,"A Ruby client for the e621.net API, with models and convenience methods, built on e621_openapi."
+2026-12-05T08:01:04.95Z,onlinewebdirectory-site,1.0.0,42,Online Web Directory,MIT,"See whether AI agents can get into your site, confirm your free directory listing, and count the AI agents that request your pages. Rack middleware and a command line. No dependencies."
+2026-12-05T08:16:27.624Z,dopic_passport_specs,1.0.0,0,Dopic Studio,MIT,"Official passport, visa, and ID photo specifications for 121 countries (dimensions in mm/px, DPI, head ratio, and background hex) maintained by Dopic.app."
