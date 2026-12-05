@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T14:23:10.278Z,india_pii_guard,0.2.0,81,Bhushan Naidu,MIT,"Mask Indian PII (PAN, Aadhaar, ...) before text reaches an LLM, and restore it after."
+2026-12-05T14:36:03.357Z,superslice,0.1.0,71,Superslice,MIT,"Slice 3D models on the real Bambu Studio, Creality Print, ElegooSlicer and PrusaSlicer engines and get print time, filament use and a price back."
+2026-12-05T14:37:37.79Z,pricebell,0.3.0,74,PriceBell,MIT,"Track Google Shopping prices in 33 countries with a scheduled watchlist, price history, sellers, cross-country comparison and alerts."
+2026-12-05T14:37:39.973Z,ohspotted,0.3.0,89,OhSpotted,MIT,"Follow public LinkedIn profiles, company pages and jobs, and read what changed on them as signals, checked once a day."
+2026-12-05T15:15:22.088Z,railsgauge,0.2.0,16,"Paulo Fidalgo, Ethos Link",MIT,"Opinionated Prometheus telemetry for Rails 8 applications running Puma behind a reverse proxy. Handles multi-worker DirectFileStore initialization before Rails boots, bounded yabeda-rails labels, Active Record SQL and connection pool metrics, unified ActiveJob/GoodJob/Solid Queue gauges, and a WEBr…"
