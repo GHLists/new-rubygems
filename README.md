@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 11:21 UTC
+## Latest list — 2026-12-05 12:18 UTC
 
-New gems created between 2026-12-05 10:21 UTC and 2026-12-05 11:21 UTC.
+New gems created between 2026-12-05 11:21 UTC and 2026-12-05 12:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T11-21-27-601545Z.csv)
+[Full CSV](data/new-gems-2026-12-05T12-18-41-366196Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 10:28:27 | [dalben-cli](https://rubygems.org/gems/dalben-cli) | 0.2.0 | Gerrit Heiko Schimpf | MIT | Create apps, deploy Docker images, add Postgres and Redis, set config vars and… |
+| 2026-12-05 11:47:57 | [airdun](https://rubygems.org/gems/airdun) | 0.1.0 | Airdun | MIT | Identify contacts and track events from your Ruby backend. Direct sending, auto… |
 
 ## Data source
 

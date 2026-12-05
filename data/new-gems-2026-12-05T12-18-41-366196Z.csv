@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T11:47:57.201Z,airdun,0.1.0,60,Airdun,MIT,"Identify contacts and track events from your Ruby backend. Direct sending, automatic idempotency keys, retries on network errors, timeouts, 429 and 5xx. No runtime dependency."
