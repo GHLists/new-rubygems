@@ -9,17 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 22:19 UTC
+## Latest list — 2026-12-05 23:21 UTC
 
-New gems created between 2026-12-05 21:19 UTC and 2026-12-05 22:19 UTC.
+New gems created between 2026-12-05 22:19 UTC and 2026-12-05 23:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T22-19-39-693559Z.csv)
+[Full CSV](data/new-gems-2026-12-05T23-21-13-836505Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 21:55:50 | [boto-rb-web](https://rubygems.org/gems/boto-rb-web) | 0.35.0 | Evo Tech Builder | MIT | Stateful views and components for Boto: server-rendered pages that react in the… |
-| 2026-12-05 22:01:21 | [active_record-async_connection_pool](https://rubygems.org/gems/active_record-async_connection_pool) | 0.1.0 | Minty Fresh | MIT | Attaches physical database connections to ActiveRecord fibers only while they r… |
-| 2026-12-05 22:10:52 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.94 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
+| 2026-12-05 22:20:16 | [good_job-async_executor](https://rubygems.org/gems/good_job-async_executor) | 0.1.0 | Minty Fresh | MIT | Lets GoodJob run selected queue groups as many fibers on a few reactor threads,… |
+| 2026-12-05 22:24:29 | [cewebs-rman](https://rubygems.org/gems/cewebs-rman) | 2.0.3 | Juergen eTM Mangler | GPL-3.0-or-later | Shows the reports of services. Uses the data of the administration manager (cew… |
+| 2026-12-05 22:26:10 | [plancaliber_cad](https://rubygems.org/gems/plancaliber_cad) | 1.0.0 | Clara Sutton | MIT | US imperial 1/4-inch scale blueprint geometry, IRC R802 roof rafter length math… |
+| 2026-12-05 22:27:21 | [cewebs-didaktiki](https://rubygems.org/gems/cewebs-didaktiki) | 3.0.3 | Juergen eTM Mangler | GPL-3.0-or-later | Pages that can be edited by everybody, with discussions and attached files. |
+| 2026-12-05 22:57:20 | [rubocop-munra](https://rubygems.org/gems/rubocop-munra) | 0.1.0 | ramonsantos | MIT | RuboCop cops for Rails application conventions (Munra department). |
 
 ## Data source
 
