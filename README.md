@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 13:20 UTC
+## Latest list — 2026-12-05 14:19 UTC
 
-New gems created between 2026-12-05 12:18 UTC and 2026-12-05 13:20 UTC.
+New gems created between 2026-12-05 13:20 UTC and 2026-12-05 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T13-20-28-559294Z.csv)
+[Full CSV](data/new-gems-2026-12-05T14-19-46-803515Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 12:32:18 | [nodecode](https://rubygems.org/gems/nodecode) | 0.1.0 | Foresight Labs | MIT | Zero-dependency Ruby client for the Nodecode inference API (Cyber v1, Decide v1… |
-| 2026-12-05 13:00:15 | [davixlabs-h2i](https://rubygems.org/gems/davixlabs-h2i) | 1.2.1 | Davix Labs | Nonstandard | Official Ruby SDK for the Davix H2I API: images, PDFs, documents, data and AI t… |
-| 2026-12-05 13:08:37 | [pricebell](https://rubygems.org/gems/pricebell) | 0.1.0 | PriceBell | MIT | Track Google Shopping prices in 33 countries with a scheduled watchlist, price… |
-| 2026-12-05 13:08:40 | [ohspotted](https://rubygems.org/gems/ohspotted) | 0.1.0 | OhSpotted | MIT | Follow public LinkedIn profiles, company pages and jobs, and read what changed… |
+| 2026-12-05 13:41:51 | [integrationspruefung_oesterreich](https://rubygems.org/gems/integrationspruefung_oesterreich) | 1.0.0 | Nesra Vomigarbi | CC-BY-4.0 | Statistik Austria naturalisation tables 1946-2026, OeIF integration exam A2/B1… |
+| 2026-12-05 13:43:47 | [cewebs-didaktiki](https://rubygems.org/gems/cewebs-didaktiki) | 3.0.2 | Juergen eTM Mangler | GPL-3.0-or-later | Pages that can be edited by everybody, with discussions and attached files. |
+| 2026-12-05 13:44:36 | [cewebs-transformationengine](https://rubygems.org/gems/cewebs-transformationengine) | 3.0.2 | Juergen eTM Mangler | GPL-3.0-or-later | A static page that loads everything with Ajax, and the engine that asks the ser… |
+| 2026-12-05 14:10:13 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.4.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
+| 2026-12-05 14:17:23 | [railsgauge](https://rubygems.org/gems/railsgauge) | 0.1.1 | Paulo Fidalgo, Ethos Link | MIT | Opinionated Prometheus telemetry for Rails 8 applications running Puma behind a… |
 
 ## Data source
 
