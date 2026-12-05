@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 17:21 UTC
+## Latest list — 2026-12-05 18:22 UTC
 
-New gems created between 2026-12-05 16:22 UTC and 2026-12-05 17:21 UTC.
+New gems created between 2026-12-05 17:21 UTC and 2026-12-05 18:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T17-21-11-461697Z.csv)
+[Full CSV](data/new-gems-2026-12-05T18-22-32-294081Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 16:33:42 | [paysafe-tz](https://rubygems.org/gems/paysafe-tz) | 0.1.0 | PaySafe | MIT | Mobile-money payments in Tanzania, refunds, control numbers, payment links, tra… |
+| 2026-12-05 17:54:05 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.4.1 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
+| 2026-12-05 18:02:24 | [vdptest9k7](https://rubygems.org/gems/vdptest9k7) | 0.0.1 | Hiroshi SHIBATA, Eric Hodel,… | MIT | Rake is a Make-like program implemented in Ruby. Tasks and dependencies are spe… |
 
 ## Data source
 
