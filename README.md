@@ -9,16 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 18:22 UTC
+## Latest list — 2026-12-05 19:19 UTC
 
-New gems created between 2026-12-05 17:21 UTC and 2026-12-05 18:22 UTC.
+New gems created between 2026-12-05 18:22 UTC and 2026-12-05 19:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T18-22-32-294081Z.csv)
+[Full CSV](data/new-gems-2026-12-05T19-19-12-162444Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 17:54:05 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.4.1 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
-| 2026-12-05 18:02:24 | [vdptest9k7](https://rubygems.org/gems/vdptest9k7) | 0.0.1 | Hiroshi SHIBATA, Eric Hodel,… | MIT | Rake is a Make-like program implemented in Ruby. Tasks and dependencies are spe… |
+| 2026-12-05 18:24:46 | [toolfile](https://rubygems.org/gems/toolfile) | 0.4.0 | Mihai Bojin | Apache-2.0 | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
+| 2026-12-05 18:44:28 | [jdogo](https://rubygems.org/gems/jdogo) | 3.0.0 | JDogo contributors | Apache-2.0 | Reads and writes JDogo (spec 2.3.1): compact, readable and typed documents, byt… |
+| 2026-12-05 19:03:55 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.5.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
+| 2026-12-05 19:07:54 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.86 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
 
 ## Data source
 

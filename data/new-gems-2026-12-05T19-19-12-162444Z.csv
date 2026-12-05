@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T18:24:46.975Z,toolfile,0.4.0,73,Mihai Bojin,Apache-2.0,"Reads the .toolfile settings for a directory, merged so that the nearest file wins."
+2026-12-05T18:44:28.443Z,jdogo,3.0.0,64,JDogo contributors,Apache-2.0,"Reads and writes JDogo (spec 2.3.1): compact, readable and typed documents, byte for byte the same as the Java, Python, TypeScript, Go, Dart, Swift, Rust, C# and PHP SDKs."
+2026-12-05T19:03:55.158Z,visualci-gallery,0.5.0,15,DocSpring,Apache-2.0,"Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs, light and dark, desktop and phone, a full-size view) as the markup the visualci-gallery JS library hydrates. Includes a Rails helper and the library's script and stylesheet for the asset pipeline."
+2026-12-05T19:07:54.459Z,public-ai-install,0.0.86,0,CodyTVWeber,MIT,Download the public AI pack into a consumer repository
