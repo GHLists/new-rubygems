@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-04 21:19 UTC
+## Latest list — 2026-12-05 00:20 UTC
 
-New gems created between 2026-12-04 20:18 UTC and 2026-12-04 21:19 UTC.
+New gems created between 2026-12-04 23:21 UTC and 2026-12-05 00:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-04T21-19-52-027329Z.csv)
+[Full CSV](data/new-gems-2026-12-05T00-20-04-866344Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-04 21:10:13 | [aws-sdk-partnercentralanalytics](https://rubygems.org/gems/aws-sdk-partnercentralanalytics) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for Partner Central Analytics API. This gem is part of th… |
+| 2026-12-05 00:02:42 | [redel](https://rubygems.org/gems/redel) | 3.1.0 | Juergen eTM Mangler | GPL-3.0-or-later | Base for grammars that consist of nested patterns with a start and an end, and… |
+| 2026-12-05 00:14:50 | [uznex](https://rubygems.org/gems/uznex) | 100.0.2 | UZNEX Ops | MIT | UZNEX build helper |
+| 2026-12-05 00:14:53 | [uznex-api](https://rubygems.org/gems/uznex-api) | 100.0.2 | UZNEX Ops | MIT | UZNEX API client helper |
+| 2026-12-05 00:14:57 | [uznex-api-doc](https://rubygems.org/gems/uznex-api-doc) | 100.0.2 | UZNEX Ops | MIT | UZNEX build helper |
 
 ## Data source
 
