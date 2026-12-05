@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T01:26:38.989Z,cewebs-aman,2.0.1,76,Juergen eTM Mangler,GPL-3.0-or-later,"Subscribing to services, and configuration of services and the engine."
+2026-12-05T01:27:01.271Z,cewebs-rman,2.0.1,71,Juergen eTM Mangler,GPL-3.0-or-later,Shows the reports of services. Uses the data of the administration manager (cewebs-aman).
+2026-12-05T01:28:10.777Z,cewebs-servicesbase,3.0.1,87,Juergen eTM Mangler,GPL-3.0-or-later,Contracts (riddl) and code that is used by all services of CEWebS. Scaffolds new services.
+2026-12-05T01:28:45.217Z,cewebs-transformationengine,3.0.1,75,Juergen eTM Mangler,GPL-3.0-or-later,"A static page that loads everything with Ajax, and the engine that asks the services."
+2026-12-05T01:30:07.158Z,cewebs-didaktiki,3.0.1,71,Juergen eTM Mangler,GPL-3.0-or-later,"Pages that can be edited by everybody, with discussions and attached files."
+2026-12-05T02:10:37.667Z,emailreputationapi,1.0.0,9,WJ Gilmore,MIT,"Ruby and Rails client for EmailReputationAPI: check email addresses, validate signups with `validates :email, reputable: true`, and report bots back to the network."
