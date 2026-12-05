@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 19:19 UTC
+## Latest list — 2026-12-05 20:19 UTC
 
-New gems created between 2026-12-05 18:22 UTC and 2026-12-05 19:19 UTC.
+New gems created between 2026-12-05 19:19 UTC and 2026-12-05 20:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T19-19-12-162444Z.csv)
+[Full CSV](data/new-gems-2026-12-05T20-19-33-07541Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 18:24:46 | [toolfile](https://rubygems.org/gems/toolfile) | 0.4.0 | Mihai Bojin | Apache-2.0 | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
-| 2026-12-05 18:44:28 | [jdogo](https://rubygems.org/gems/jdogo) | 3.0.0 | JDogo contributors | Apache-2.0 | Reads and writes JDogo (spec 2.3.1): compact, readable and typed documents, byt… |
-| 2026-12-05 19:03:55 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.5.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
-| 2026-12-05 19:07:54 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.86 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
+| 2026-12-05 19:30:50 | [pinga](https://rubygems.org/gems/pinga) | 0.0.0 | Pinga | MIT | SDK oficial do Pinga. Em desenvolvimento. Documentação: https://docs.pinga.api.… |
+| 2026-12-05 19:51:40 | [toolfile](https://rubygems.org/gems/toolfile) | 0.5.0 | Mihai Bojin | Apache-2.0 | Reads the .toolfile settings for a directory, merged so that the nearest file w… |
+| 2026-12-05 19:54:36 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.87 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
 
 ## Data source
 
