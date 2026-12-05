@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 10:21 UTC
+## Latest list — 2026-12-05 11:21 UTC
 
-New gems created between 2026-12-05 09:20 UTC and 2026-12-05 10:21 UTC.
+New gems created between 2026-12-05 10:21 UTC and 2026-12-05 11:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T10-21-11-588301Z.csv)
+[Full CSV](data/new-gems-2026-12-05T11-21-27-601545Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 09:56:20 | [pico2wave-ruby](https://rubygems.org/gems/pico2wave-ruby) | 0.3.0 | Maxime Désécot | MIT | pico2wave-ruby is a small Ruby wrapper around the ‘pico2wave’ TTS engine to cre… |
-| 2026-12-05 10:07:21 | [onlinewebdirectory-site](https://rubygems.org/gems/onlinewebdirectory-site) | 1.0.1 | Online Web Directory | MIT | See whether AI agents can get into your site, confirm your free directory listi… |
+| 2026-12-05 10:28:27 | [dalben-cli](https://rubygems.org/gems/dalben-cli) | 0.2.0 | Gerrit Heiko Schimpf | MIT | Create apps, deploy Docker images, add Postgres and Redis, set config vars and… |
 
 ## Data source
 

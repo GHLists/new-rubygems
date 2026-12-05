@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T10:28:27.91Z,dalben-cli,0.2.0,81,Gerrit Heiko Schimpf,MIT,"Create apps, deploy Docker images, add Postgres and Redis, set config vars and domains on Dalben (https://dalben.cloud) from the terminal or an AI agent."
