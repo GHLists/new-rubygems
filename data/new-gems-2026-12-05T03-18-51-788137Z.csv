@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-05T03:17:20.388Z,visualci-gallery,0.2.0,0,DocSpring,Apache-2.0,"Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs, light and dark, desktop and phone, a full-size view) as the markup the visualci-gallery JS library hydrates. Includes a Rails helper and the library's script and stylesheet for the asset pipeline."
