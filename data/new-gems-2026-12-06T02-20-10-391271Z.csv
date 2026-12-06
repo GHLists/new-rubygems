@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-06T01:27:44.763Z,visualci-gallery,0.7.1,90,DocSpring,Apache-2.0,"Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs, light and dark, desktop and phone, a full-size view) as the markup the visualci-gallery JS library hydrates. Includes a Rails helper and the library's script and stylesheet for the asset pipeline."
+2026-12-06T02:06:34.386Z,public-ai-install,0.0.110,21,CodyTVWeber,MIT,Download the public AI pack into a consumer repository
