@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 14:20 UTC
+## Latest list — 2026-12-06 15:19 UTC
 
-New gems created between 2026-12-06 13:21 UTC and 2026-12-06 14:20 UTC.
+New gems created between 2026-12-06 14:20 UTC and 2026-12-06 15:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T14-20-39-378558Z.csv)
+[Full CSV](data/new-gems-2026-12-06T15-19-43-421628Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 14:03:00 | [eth-native](https://rubygems.org/gems/eth-native) | 0.1.0 | ShiningRay | Apache-2.0 | Optional Rust native extension that accelerates whole-payload RLP and ABI encod… |
-| 2026-12-06 14:16:15 | [rubyte](https://rubygems.org/gems/rubyte) | 1.0.0 | Maxime Désécot | MIT | Compiles a Ruby project into YARV bytecode packages and loads them back, so the… |
-| 2026-12-06 14:17:00 | [yorha](https://rubygems.org/gems/yorha) | 1.11.6 | AstralCloud_SZA | MIT | An unofficial fan-made Ruby toolkit providing terminal palettes, renderers, ban… |
-| 2026-12-06 14:17:19 | [unraid](https://rubygems.org/gems/unraid) | 0.1.1 | Josh Frye | MIT | A small, dependency-free client for the GraphQL API built into Unraid OS 7.2+:… |
+| 2026-12-06 14:21:00 | [bdgtr-cli](https://rubygems.org/gems/bdgtr-cli) | 0.1.0 | Antonio Molinari | MIT | bdgtr-cli installs ~/.bdgtr/config.yml and an empty ledger, and runs the bdgtr… |
+| 2026-12-06 14:39:51 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.0 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | # rusmorph для Ruby Библиотека для морфологического анализа русского языка. Нах… |
+| 2026-12-06 14:39:51 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.0 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | # rusmorph для Ruby Библиотека для морфологического анализа русского языка. Нах… |
+| 2026-12-06 14:39:51 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.0 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | # rusmorph для Ruby Библиотека для морфологического анализа русского языка. Нах… |
+| 2026-12-06 14:39:51 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.0 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | # rusmorph для Ruby Библиотека для морфологического анализа русского языка. Нах… |
 
 ## Data source
 
