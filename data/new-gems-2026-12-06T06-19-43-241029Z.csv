@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-06T05:23:56.108Z,sigmold,0.1.0,87,meganemura,MIT,"Shape a Ruby class in RBS and tests first, and find where the shape does not yet decide the code"
