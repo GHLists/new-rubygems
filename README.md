@@ -9,24 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 13:21 UTC
+## Latest list — 2026-12-06 14:20 UTC
 
-New gems created between 2026-12-06 12:20 UTC and 2026-12-06 13:21 UTC.
+New gems created between 2026-12-06 13:21 UTC and 2026-12-06 14:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T13-21-37-34427Z.csv)
+[Full CSV](data/new-gems-2026-12-06T14-20-39-378558Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
-| 2026-12-06 13:14:29 | [mcnos_motion_studio](https://rubygems.org/gems/mcnos_motion_studio) | 0.1.0 | Tengda Studio | MIT | Lightweight Ruby MOTION.md beat and spring-physics preset validator for MCNOS O… |
-| 2026-12-06 13:14:30 | [videochat_im](https://rubygems.org/gems/videochat_im) | 0.1.0 | Tengda Studio | MIT | Lightweight Ruby directory filter helper for VideoChat.im (https://videochat.im… |
+| 2026-12-06 14:03:00 | [eth-native](https://rubygems.org/gems/eth-native) | 0.1.0 | ShiningRay | Apache-2.0 | Optional Rust native extension that accelerates whole-payload RLP and ABI encod… |
+| 2026-12-06 14:16:15 | [rubyte](https://rubygems.org/gems/rubyte) | 1.0.0 | Maxime Désécot | MIT | Compiles a Ruby project into YARV bytecode packages and loads them back, so the… |
+| 2026-12-06 14:17:00 | [yorha](https://rubygems.org/gems/yorha) | 1.11.6 | AstralCloud_SZA | MIT | An unofficial fan-made Ruby toolkit providing terminal palettes, renderers, ban… |
+| 2026-12-06 14:17:19 | [unraid](https://rubygems.org/gems/unraid) | 0.1.1 | Josh Frye | MIT | A small, dependency-free client for the GraphQL API built into Unraid OS 7.2+:… |
 
 ## Data source
 
