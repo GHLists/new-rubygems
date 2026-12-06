@@ -9,17 +9,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 00:19 UTC
+## Latest list — 2026-12-06 01:20 UTC
 
-New gems created between 2026-12-05 23:21 UTC and 2026-12-06 00:19 UTC.
+New gems created between 2026-12-06 00:19 UTC and 2026-12-06 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T00-19-44-505107Z.csv)
+[Full CSV](data/new-gems-2026-12-06T01-20-06-869733Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 23:51:56 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.7.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
-| 2026-12-05 23:55:48 | [superslice](https://rubygems.org/gems/superslice) | 1.1.1 | Superslice | MIT | Slice 3D models on the real Bambu Studio, Creality Print, ElegooSlicer and Prus… |
-| 2026-12-06 00:04:53 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.96 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
+| 2026-12-06 00:22:56 | [rubocop-munra](https://rubygems.org/gems/rubocop-munra) | 0.2.0 | ramonsantos | MIT | RuboCop cops for Rails application conventions (Munra department). |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 00:53:42 | [oxcel](https://rubygems.org/gems/oxcel) | 0.1.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 01:09:38 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.99 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
+| 2026-12-06 01:12:01 | [jdogo](https://rubygems.org/gems/jdogo) | 3.0.1 | JDogo contributors | Apache-2.0 | Reads and writes JDogo (spec 2.3.1): compact, readable and typed documents, byt… |
 
 ## Data source
 
