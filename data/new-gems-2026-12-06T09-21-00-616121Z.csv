@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-06T08:27:18.377Z,public-ai-install,0.0.111,233,CodyTVWeber,MIT,Download the public AI pack into a consumer repository
+2026-12-06T08:44:10.876Z,mailcatchr,1.0.0,63,mailcatchr,MIT,Client for the mailcatchr API: catchall test inboxes for automated email testing.
+2026-12-06T09:03:37.696Z,saxson,0.0.0,35,Matt Wilson,BSD-3-Clause,"SAX-like, streaming, event-driven JSON parser, for Ruby. saxson.Ruby is the Ruby implementation of the saxson family of parsers. This is the 0.0.0 stake-out: it has no parsing API yet."
+2026-12-06T09:19:35.184Z,inburgering_examen_nederland,1.0.0,0,Nesra Vomigarbi,CC-BY-4.0,"CBS acquisitions of Dutch nationality 1985-2025, IND naturalisation figures 2021-2026, inburgeringsexamen and Staatsexamen NT2 pass rates, DUO Wi2013/Wi2021 progress data and naturalisation rules, bundled as CSV. From inburgering-examen.nl."
