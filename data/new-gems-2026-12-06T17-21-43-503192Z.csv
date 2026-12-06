@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-06T16:50:22.81Z,eth-native,0.1.1,122,ShiningRay,Apache-2.0,Optional Rust native extension that accelerates whole-payload RLP and ABI encoding and decoding for eth.rb on CRuby 4.0.
+2026-12-06T16:50:22.81Z,eth-native,0.1.1,122,ShiningRay,Apache-2.0,Optional Rust native extension that accelerates whole-payload RLP and ABI encoding and decoding for eth.rb on CRuby 4.0.
