@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-05 23:21 UTC
+## Latest list — 2026-12-06 00:19 UTC
 
-New gems created between 2026-12-05 22:19 UTC and 2026-12-05 23:21 UTC.
+New gems created between 2026-12-05 23:21 UTC and 2026-12-06 00:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-05T23-21-13-836505Z.csv)
+[Full CSV](data/new-gems-2026-12-06T00-19-44-505107Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-05 22:20:16 | [good_job-async_executor](https://rubygems.org/gems/good_job-async_executor) | 0.1.0 | Minty Fresh | MIT | Lets GoodJob run selected queue groups as many fibers on a few reactor threads,… |
-| 2026-12-05 22:24:29 | [cewebs-rman](https://rubygems.org/gems/cewebs-rman) | 2.0.3 | Juergen eTM Mangler | GPL-3.0-or-later | Shows the reports of services. Uses the data of the administration manager (cew… |
-| 2026-12-05 22:26:10 | [plancaliber_cad](https://rubygems.org/gems/plancaliber_cad) | 1.0.0 | Clara Sutton | MIT | US imperial 1/4-inch scale blueprint geometry, IRC R802 roof rafter length math… |
-| 2026-12-05 22:27:21 | [cewebs-didaktiki](https://rubygems.org/gems/cewebs-didaktiki) | 3.0.3 | Juergen eTM Mangler | GPL-3.0-or-later | Pages that can be edited by everybody, with discussions and attached files. |
-| 2026-12-05 22:57:20 | [rubocop-munra](https://rubygems.org/gems/rubocop-munra) | 0.1.0 | ramonsantos | MIT | RuboCop cops for Rails application conventions (Munra department). |
+| 2026-12-05 23:51:56 | [visualci-gallery](https://rubygems.org/gems/visualci-gallery) | 0.7.0 | DocSpring | Apache-2.0 | Fetches a VisualCI public gallery manifest and renders a screenshots page (tabs… |
+| 2026-12-05 23:55:48 | [superslice](https://rubygems.org/gems/superslice) | 1.1.1 | Superslice | MIT | Slice 3D models on the real Bambu Studio, Creality Print, ElegooSlicer and Prus… |
+| 2026-12-06 00:04:53 | [public-ai-install](https://rubygems.org/gems/public-ai-install) | 0.0.96 | CodyTVWeber | MIT | Download the public AI pack into a consumer repository |
 
 ## Data source
 
