@@ -9,16 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 12:20 UTC
+## Latest list — 2026-12-06 13:21 UTC
 
-New gems created between 2026-12-06 11:20 UTC and 2026-12-06 12:20 UTC.
+New gems created between 2026-12-06 12:20 UTC and 2026-12-06 13:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T12-20-22-304735Z.csv)
+[Full CSV](data/new-gems-2026-12-06T13-21-37-34427Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 11:21:36 | [typesafe-system-one](https://rubygems.org/gems/typesafe-system-one) | 0.1.0 | NichiyaOba | MIT | An unofficial community Ruby client for the TypeSafe AI System One API (choice,… |
-| 2026-12-06 12:04:28 | [xzc_study_abroad_audit](https://rubygems.org/gems/xzc_study_abroad_audit) | 1.0.0 | XZC Academic Research Group | MIT | Zero-dependency Ruby implementation of the 10-clause China study-abroad agency… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:10:39 | [oxcel](https://rubygems.org/gems/oxcel) | 0.2.0 | ken3ypa | MIT | Unified Rust-backed spreadsheet gem combining calamine (streaming reader) and r… |
+| 2026-12-06 13:14:29 | [mcnos_motion_studio](https://rubygems.org/gems/mcnos_motion_studio) | 0.1.0 | Tengda Studio | MIT | Lightweight Ruby MOTION.md beat and spring-physics preset validator for MCNOS O… |
+| 2026-12-06 13:14:30 | [videochat_im](https://rubygems.org/gems/videochat_im) | 0.1.0 | Tengda Studio | MIT | Lightweight Ruby directory filter helper for VideoChat.im (https://videochat.im… |
 
 ## Data source
 
