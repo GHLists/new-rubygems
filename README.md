@@ -9,19 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 18:19 UTC
+## Latest list — 2026-12-06 20:20 UTC
 
-New gems created between 2026-12-06 17:21 UTC and 2026-12-06 18:19 UTC.
+New gems created between 2026-12-06 19:21 UTC and 2026-12-06 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T18-19-59-460459Z.csv)
+[Full CSV](data/new-gems-2026-12-06T20-20-18-132112Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 18:11:04 | [rumblestrip](https://rubygems.org/gems/rumblestrip) | 0.1.0 | Chris Chandler | MIT | Write Strips in a Rumblefile that inspect what changed on your branch and warn… |
-| 2026-12-06 18:15:56 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.1 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | Библиотека для морфологического анализа русского языка. Находит начальные формы… |
-| 2026-12-06 18:15:56 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.1 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | Библиотека для морфологического анализа русского языка. Находит начальные формы… |
-| 2026-12-06 18:15:56 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.1 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | Библиотека для морфологического анализа русского языка. Находит начальные формы… |
-| 2026-12-06 18:15:56 | [rusmorph](https://rubygems.org/gems/rusmorph) | 0.1.1 | Dmitry Slyusarev | MIT; CC-BY-SA-3.0; CC-BY-SA-4… | Библиотека для морфологического анализа русского языка. Находит начальные формы… |
+| 2026-12-06 20:14:45 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.3 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
+| 2026-12-06 20:14:45 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.3 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
+| 2026-12-06 20:14:45 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.3 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
+| 2026-12-06 20:14:45 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.3 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
+| 2026-12-06 20:14:45 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.3 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
 
 ## Data source
 
