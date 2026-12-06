@@ -9,24 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 22:21 UTC
+## Latest list — 2026-12-06 23:19 UTC
 
-New gems created between 2026-12-06 21:19 UTC and 2026-12-06 22:21 UTC.
+New gems created between 2026-12-06 22:21 UTC and 2026-12-06 23:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T22-21-06-995651Z.csv)
+[Full CSV](data/new-gems-2026-12-06T23-19-18-360172Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 21:37:42 | [ferroq](https://rubygems.org/gems/ferroq) | 0.1.0 | Ferroq Contributors | MIT | High-performance, GVL-free Rust core background job engine with pluggable stora… |
-| 2026-12-06 21:51:30 | [flay-rs](https://rubygems.org/gems/flay-rs) | 0.1.0 | Eric Burns | MIT | FlayRs reproduces Flay 2.14.5's structural hashes, masses, identical checks and… |
-| 2026-12-06 21:54:05 | [flog-rs](https://rubygems.org/gems/flog-rs) | 0.1.0 | Eric Burns | MIT | FlogRs reproduces Flog 4.10.0's method labels, scores, totals and method locati… |
-| 2026-12-06 21:54:40 | [reek-rs](https://rubygems.org/gems/reek-rs) | 0.1.0 | Eric Burns | MIT | ReekRs reproduces Reek 6.5.0's smells (type, context, lines, message, source an… |
-| 2026-12-06 21:58:05 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.4 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-06 21:58:05 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.4 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-06 21:58:05 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.4 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-06 21:58:05 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.4 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-06 21:58:05 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.4 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Rails & Ruby integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-06 22:01:33 | [rubycritic-rs](https://rubygems.org/gems/rubycritic-rs) | 0.1.0 | Eric Burns | MIT | A port of RubyCritic to Rust: the rubycritic command and the rubycritic-lsp lan… |
+| 2026-12-06 22:26:26 | [runtime_analysis-sidekiq](https://rubygems.org/gems/runtime_analysis-sidekiq) | 1.0.0 | Runtime Analysis | LicenseRef-PolyForm-Shield-1.… | A Sidekiq server middleware for runtime_analysis's errors-only recording: a job… |
+| 2026-12-06 22:34:22 | [htm-cli](https://rubygems.org/gems/htm-cli) | 0.2.0 | Dewayne VanHoozer | MIT | The htm command: database setup and maintenance, file loading, tag, entity and… |
+| 2026-12-06 22:35:44 | [dovetail](https://rubygems.org/gems/dovetail) | 1.0.0 | Joe Gaudet | MIT | Real-time and offline sync for Ruby: the Dovetail protocol, rooms and the store… |
+| 2026-12-06 22:35:47 | [dovetail-rails](https://rubygems.org/gems/dovetail-rails) | 1.0.0 | Joe Gaudet | MIT | Dovetail for Rails: an ActionCable channel, model broadcast, the auth hook and… |
+| 2026-12-06 23:10:42 | [dotted_line](https://rubygems.org/gems/dotted_line) | 0.0.1 | Windrush Labs | MIT | MIT-licensed mountable Rails Engine providing reusable templates, multi-mode si… |
 
 ## Data source
 
