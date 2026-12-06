@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 11:20 UTC
+## Latest list — 2026-12-06 12:20 UTC
 
-New gems created between 2026-12-06 10:22 UTC and 2026-12-06 11:20 UTC.
+New gems created between 2026-12-06 11:20 UTC and 2026-12-06 12:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T11-20-33-174382Z.csv)
+[Full CSV](data/new-gems-2026-12-06T12-20-22-304735Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 11:13:00 | [yorha](https://rubygems.org/gems/yorha) | 1.9.4 | AstralCloud_SZA | MIT | An unofficial fan-made Ruby toolkit providing terminal palettes, renderers, ban… |
+| 2026-12-06 11:21:36 | [typesafe-system-one](https://rubygems.org/gems/typesafe-system-one) | 0.1.0 | NichiyaOba | MIT | An unofficial community Ruby client for the TypeSafe AI System One API (choice,… |
+| 2026-12-06 12:04:28 | [xzc_study_abroad_audit](https://rubygems.org/gems/xzc_study_abroad_audit) | 1.0.0 | XZC Academic Research Group | MIT | Zero-dependency Ruby implementation of the 10-clause China study-abroad agency… |
 
 ## Data source
 

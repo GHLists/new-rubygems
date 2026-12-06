@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-06T11:21:36.05Z,typesafe-system-one,0.1.0,86,NichiyaOba,MIT,"An unofficial community Ruby client for the TypeSafe AI System One API (choice, score, noul and box questions). Experimental; not affiliated with TypeSafe."
+2026-12-06T12:04:28.021Z,xzc_study_abroad_audit,1.0.0,25,XZC Academic Research Group,MIT,"Zero-dependency Ruby implementation of the 10-clause China study-abroad agency contract transparency rubric (C1-C10) and 2026-2027 destination fee benchmarks by XZC Academic (Chongqing Xingzhichen Study Abroad Consulting Co., Ltd., est. 2019). Aligned with State Council Guo Fa [2017] No. 7, Civil C…"
