@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-06 10:22 UTC
+## Latest list — 2026-12-06 11:20 UTC
 
-New gems created between 2026-12-06 09:21 UTC and 2026-12-06 10:22 UTC.
+New gems created between 2026-12-06 10:22 UTC and 2026-12-06 11:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-06T10-22-22-453887Z.csv)
+[Full CSV](data/new-gems-2026-12-06T11-20-33-174382Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-06 09:51:53 | [mailcatchr](https://rubygems.org/gems/mailcatchr) | 1.0.1 | mailcatchr | MIT | Client for the mailcatchr API: catchall test inboxes for automated email testin… |
+| 2026-12-06 11:13:00 | [yorha](https://rubygems.org/gems/yorha) | 1.9.4 | AstralCloud_SZA | MIT | An unofficial fan-made Ruby toolkit providing terminal palettes, renderers, ban… |
 
 ## Data source
 
