@@ -9,17 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 21:21 UTC
+## Latest list — 2026-12-07 22:19 UTC
 
-New gems created between 2026-12-07 20:20 UTC and 2026-12-07 21:21 UTC.
+New gems created between 2026-12-07 21:21 UTC and 2026-12-07 22:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T21-21-46-339112Z.csv)
+[Full CSV](data/new-gems-2026-12-07T22-19-31-324459Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 20:48:29 | [commerce_reports](https://rubygems.org/gems/commerce_reports) | 0.1.6 | Thayssa1509 |  | Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento,… |
-| 2026-12-07 21:11:01 | [oxiscope](https://rubygems.org/gems/oxiscope) | 0.5.1 | Oxiscope Contributors | Apache-2.0 | Framework-free Ruby telemetry enricher that plugs into OpenTelemetry or Sentry… |
-| 2026-12-07 21:11:17 | [oxiscope-rails](https://rubygems.org/gems/oxiscope-rails) | 0.5.1 | Oxiscope Contributors | Apache-2.0 | Plugs into existing OpenTelemetry or Sentry SDKs in Rails apps to emit canonica… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
 
 ## Data source
 
