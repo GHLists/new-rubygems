@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 15:19 UTC
+## Latest list — 2026-12-07 16:22 UTC
 
-New gems created between 2026-12-07 14:19 UTC and 2026-12-07 15:19 UTC.
+New gems created between 2026-12-07 15:19 UTC and 2026-12-07 16:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T15-19-36-35293Z.csv)
+[Full CSV](data/new-gems-2026-12-07T16-22-01-104667Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 14:41:41 | [formwright-idempotency](https://rubygems.org/gems/formwright-idempotency) | 0.1.0 | Joe Gaudet | MIT | A Rack middleware and a Rails Railtie that run each POST and PATCH with an Idem… |
+| 2026-12-07 15:52:43 | [doublecrawl](https://rubygems.org/gems/doublecrawl) | 0.1.0 | DoubleData | MIT | Ruby client for the DoubleCrawl fetch and Billing APIs. Standard library only. |
+| 2026-12-07 15:53:54 | [aethorify](https://rubygems.org/gems/aethorify) | 0.1.0 | Aethor Framework | Apache-2.0 | A Rails wrapper for API microservices. `aethorify new` runs `rails new` for an… |
 
 ## Data source
 

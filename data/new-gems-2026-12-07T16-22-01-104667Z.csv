@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T15:52:43.195Z,doublecrawl,0.1.0,35,DoubleData,MIT,Ruby client for the DoubleCrawl fetch and Billing APIs. Standard library only.
+2026-12-07T15:53:54.098Z,aethorify,0.1.0,41,Aethor Framework,Apache-2.0,"A Rails wrapper for API microservices. `aethorify new` runs `rails new` for an API service with PostgreSQL, and `aethorify init` adds the conventions to an existing Rails app: containers, RSpec with FactoryBot, quality hooks, JSON:API with Blueprinter and Dry::Validation, dry-operation, OpenAPI doc…"
