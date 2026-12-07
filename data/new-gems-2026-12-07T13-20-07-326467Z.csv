@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T12:52:56.331Z,tab.rb,0.0.0,47,thoran,MIT,"Get a day's race meetings, and each race's runners, finishing positions, fixed odds, tote dividends and pools, from TAB's (tab.com.au) historical results API."
+2026-12-07T13:10:32.824Z,cq,0.1.0,0,Yuya.Nishida.,,"cq lists, shows and searches conversation histories of Claude Code across projects. It shows a session in Markdown and searches utterances with a regular expression."
+2026-12-07T13:12:52.404Z,commerce_reports,0.1.2,0,Thayssa1509,,"Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento, pedidos, ticket médio, produtos mais vendidos, desempenho por período e outras métricas da loja. Lê as tabelas da loja por adapters (Solidus/Spree ou tabelas próprias)."
