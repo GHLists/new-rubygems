@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 18:20 UTC
+## Latest list — 2026-12-07 21:21 UTC
 
-New gems created between 2026-12-07 17:21 UTC and 2026-12-07 18:20 UTC.
+New gems created between 2026-12-07 20:20 UTC and 2026-12-07 21:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T18-20-39-781106Z.csv)
+[Full CSV](data/new-gems-2026-12-07T21-21-46-339112Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 18:08:25 | [yard-galtzo](https://rubygems.org/gems/yard-galtzo) | 0.1.0 | Peter H. Boling | MIT | 💎 A YARD plugin that applies the shared Galtzo header, compact flappy-board gem… |
-| 2026-12-07 18:19:31 | [oxiscope](https://rubygems.org/gems/oxiscope) | 0.5.0 | Oxiscope Contributors | Apache-2.0 | Framework-free Ruby telemetry enricher that plugs into OpenTelemetry or Sentry… |
-| 2026-12-07 18:19:40 | [oxiscope-rails](https://rubygems.org/gems/oxiscope-rails) | 0.5.0 | Oxiscope Contributors | Apache-2.0 | Plugs into existing OpenTelemetry or Sentry SDKs in Rails apps to emit canonica… |
+| 2026-12-07 20:48:29 | [commerce_reports](https://rubygems.org/gems/commerce_reports) | 0.1.6 | Thayssa1509 |  | Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento,… |
+| 2026-12-07 21:11:01 | [oxiscope](https://rubygems.org/gems/oxiscope) | 0.5.1 | Oxiscope Contributors | Apache-2.0 | Framework-free Ruby telemetry enricher that plugs into OpenTelemetry or Sentry… |
+| 2026-12-07 21:11:17 | [oxiscope-rails](https://rubygems.org/gems/oxiscope-rails) | 0.5.1 | Oxiscope Contributors | Apache-2.0 | Plugs into existing OpenTelemetry or Sentry SDKs in Rails apps to emit canonica… |
 
 ## Data source
 
