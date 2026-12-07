@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 10:20 UTC
+## Latest list — 2026-12-07 11:19 UTC
 
-New gems created between 2026-12-07 09:19 UTC and 2026-12-07 10:20 UTC.
+New gems created between 2026-12-07 10:20 UTC and 2026-12-07 11:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T10-20-35-095196Z.csv)
+[Full CSV](data/new-gems-2026-12-07T11-19-10-631871Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 10:07:02 | [massar-moyenne](https://rubygems.org/gems/massar-moyenne) | 1.0.0 | Waliye Massar | MIT | Subject and weighted averages out of 20, the bac average (50% national, 25% reg… |
+| 2026-12-07 11:16:02 | [git-hooks-ext-rb](https://rubygems.org/gems/git-hooks-ext-rb) | 0.6.0 | git-hooks-ext contributors | GPL-2.0-only | Extended Git hook events |
+| 2026-12-07 11:16:53 | [eskystudio](https://rubygems.org/gems/eskystudio) | 1.0.0 | Esky Studio | MIT | Studio overview, pages, blog search, case studies, company info and health from… |
 
 ## Data source
 
