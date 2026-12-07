@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 13:20 UTC
+## Latest list — 2026-12-07 14:19 UTC
 
-New gems created between 2026-12-07 12:21 UTC and 2026-12-07 13:20 UTC.
+New gems created between 2026-12-07 13:20 UTC and 2026-12-07 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T13-20-07-326467Z.csv)
+[Full CSV](data/new-gems-2026-12-07T14-19-10-166465Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 12:52:56 | [tab.rb](https://rubygems.org/gems/tab.rb) | 0.0.0 | thoran | MIT | Get a day's race meetings, and each race's runners, finishing positions, fixed… |
-| 2026-12-07 13:10:32 | [cq](https://rubygems.org/gems/cq) | 0.1.0 | Yuya.Nishida. |  | cq lists, shows and searches conversation histories of Claude Code across proje… |
-| 2026-12-07 13:12:52 | [commerce_reports](https://rubygems.org/gems/commerce_reports) | 0.1.2 | Thayssa1509 |  | Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento,… |
+| 2026-12-07 13:28:08 | [onlineproxy](https://rubygems.org/gems/onlineproxy) | 1.0.0 | s00d | Apache-2.0 | Zero-dependency Ruby client for the OnlineProxy API (Net::HTTP + JSON from the… |
+| 2026-12-07 13:39:17 | [commerce_reports](https://rubygems.org/gems/commerce_reports) | 0.1.3 | Thayssa1509 |  | Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento,… |
 
 ## Data source
 
