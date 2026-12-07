@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 09:19 UTC
+## Latest list — 2026-12-07 10:20 UTC
 
-New gems created between 2026-12-07 08:18 UTC and 2026-12-07 09:19 UTC.
+New gems created between 2026-12-07 09:19 UTC and 2026-12-07 10:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T09-19-16-116099Z.csv)
+[Full CSV](data/new-gems-2026-12-07T10-20-35-095196Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 09:01:55 | [teste_de_cidadania_portugal](https://rubygems.org/gems/teste_de_cidadania_portugal) | 1.0.0 | Nesra Vomigarbi | CC-BY-4.0 | INE acquisitions of Portuguese nationality 2008-2025 by legal ground, Eurostat… |
+| 2026-12-07 10:07:02 | [massar-moyenne](https://rubygems.org/gems/massar-moyenne) | 1.0.0 | Waliye Massar | MIT | Subject and weighted averages out of 20, the bac average (50% national, 25% reg… |
 
 ## Data source
 
