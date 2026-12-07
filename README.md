@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 14:19 UTC
+## Latest list — 2026-12-07 15:19 UTC
 
-New gems created between 2026-12-07 13:20 UTC and 2026-12-07 14:19 UTC.
+New gems created between 2026-12-07 14:19 UTC and 2026-12-07 15:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T14-19-10-166465Z.csv)
+[Full CSV](data/new-gems-2026-12-07T15-19-36-35293Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 13:28:08 | [onlineproxy](https://rubygems.org/gems/onlineproxy) | 1.0.0 | s00d | Apache-2.0 | Zero-dependency Ruby client for the OnlineProxy API (Net::HTTP + JSON from the… |
-| 2026-12-07 13:39:17 | [commerce_reports](https://rubygems.org/gems/commerce_reports) | 0.1.3 | Thayssa1509 |  | Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento,… |
+| 2026-12-07 14:41:41 | [formwright-idempotency](https://rubygems.org/gems/formwright-idempotency) | 0.1.0 | Joe Gaudet | MIT | A Rack middleware and a Rails Railtie that run each POST and PATCH with an Idem… |
 
 ## Data source
 

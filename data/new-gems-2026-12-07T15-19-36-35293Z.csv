@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T14:41:41.336Z,formwright-idempotency,0.1.0,60,Joe Gaudet,MIT,"A Rack middleware and a Rails Railtie that run each POST and PATCH with an Idempotency-Key one time, and replay the saved response for a retry. It follows draft-ietf-httpapi-idempotency-key-header-09 and the Formwright Idempotency Protocol. Stores: memory, Redis and ActiveRecord."
