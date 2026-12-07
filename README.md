@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 06:19 UTC
+## Latest list — 2026-12-07 07:21 UTC
 
-New gems created between 2026-12-07 05:19 UTC and 2026-12-07 06:19 UTC.
+New gems created between 2026-12-07 06:19 UTC and 2026-12-07 07:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T06-19-48-197652Z.csv)
+[Full CSV](data/new-gems-2026-12-07T07-21-14-534241Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 06:04:50 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.12 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Ruby & Rails integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-07 06:04:50 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.12 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Ruby & Rails integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-07 06:04:50 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.12 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Ruby & Rails integration for LiteBucket: bundles liblitebucket… |
-| 2026-12-07 06:16:19 | [oxiscope](https://rubygems.org/gems/oxiscope) | 0.3.0 | Oxiscope Contributors | Apache-2.0 | Framework-free Ruby telemetry enricher that plugs into OpenTelemetry or Sentry… |
-| 2026-12-07 06:16:34 | [oxiscope-rails](https://rubygems.org/gems/oxiscope-rails) | 0.3.0 | Oxiscope Contributors | Apache-2.0 | Plugs into existing OpenTelemetry or Sentry SDKs in Rails apps to emit canonica… |
+| 2026-12-07 06:30:21 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.13 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Ruby & Rails integration for LiteBucket: bundles liblitebucket… |
+| 2026-12-07 06:30:21 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.13 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Ruby & Rails integration for LiteBucket: bundles liblitebucket… |
+| 2026-12-07 06:30:21 | [litebucket](https://rubygems.org/gems/litebucket) | 0.2.13 | Cole Robertson, LiteBucket Co… | MIT | Zero-Dockerfile Ruby & Rails integration for LiteBucket: bundles liblitebucket… |
 
 ## Data source
 
