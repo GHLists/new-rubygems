@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T03:43:55.553Z,qsql,0.1.0,59,"Sam Saffron, Jarvis",MIT,"Named SQL statements, checked against the schema and compiled once into prepared statements and generated row classes."
+2026-12-07T03:56:55.526Z,till-rails,0.1.0,45,Joe Gaudet,MIT,"A Railtie that loads config/till.rb before the initializers, stops the boot when a key is missing or invalid, and a view helper for the browser config of Ember inject mode."
