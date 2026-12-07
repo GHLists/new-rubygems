@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T00:16:47.075Z,oxiscope,0.1.0,0,Oxiscope Contributors,Apache-2.0,Framework-free Ruby telemetry enricher that plugs into OpenTelemetry or Sentry SDKs to emit canonical Oxiscope semantic attributes without vendor lock-in.
+2026-12-07T00:17:03.26Z,oxiscope-rails,0.1.0,0,Oxiscope Contributors,Apache-2.0,Plugs into existing OpenTelemetry or Sentry SDKs in Rails apps to emit canonical Oxiscope semantic attributes without vendor lock-in.
