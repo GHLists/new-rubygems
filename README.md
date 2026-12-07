@@ -9,22 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 22:19 UTC
+## Latest list — 2026-12-07 23:18 UTC
 
-New gems created between 2026-12-07 21:21 UTC and 2026-12-07 22:19 UTC.
+New gems created between 2026-12-07 22:19 UTC and 2026-12-07 23:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T22-19-31-324459Z.csv)
+[Full CSV](data/new-gems-2026-12-07T23-18-46-579109Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
-| 2026-12-07 21:37:16 | [net-ssh-ext](https://rubygems.org/gems/net-ssh-ext) | 0.2.0 | Miklós Fazekas | MIT | Native code that net-ssh uses when installed: ML-KEM-768 for the mlkem768x25519… |
+| 2026-12-07 23:07:08 | [mini_capybara_driver](https://rubygems.org/gems/mini_capybara_driver) | 0.1.3 | Discourse | MIT | Capybara driver for Chromium, Edge, Firefox, Safari, and WebKitGTK |
 
 ## Data source
 
