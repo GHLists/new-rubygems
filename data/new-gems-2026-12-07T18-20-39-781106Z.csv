@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T18:08:25.274Z,yard-galtzo,0.1.0,14,Peter H. Boling,MIT,"💎 A YARD plugin that applies the shared Galtzo header, compact flappy-board gem stats, and system/light/dark theming across generated YARD documentation and navigation frames."
+2026-12-07T18:19:31.189Z,oxiscope,0.5.0,0,Oxiscope Contributors,Apache-2.0,Framework-free Ruby telemetry enricher that plugs into OpenTelemetry or Sentry SDKs to emit canonical Oxiscope semantic attributes without vendor lock-in.
+2026-12-07T18:19:40.92Z,oxiscope-rails,0.5.0,0,Oxiscope Contributors,Apache-2.0,Plugs into existing OpenTelemetry or Sentry SDKs in Rails apps to emit canonical Oxiscope semantic attributes without vendor lock-in.
