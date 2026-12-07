@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 16:22 UTC
+## Latest list — 2026-12-07 17:21 UTC
 
-New gems created between 2026-12-07 15:19 UTC and 2026-12-07 16:22 UTC.
+New gems created between 2026-12-07 16:22 UTC and 2026-12-07 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T16-22-01-104667Z.csv)
+[Full CSV](data/new-gems-2026-12-07T17-21-34-89227Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 15:52:43 | [doublecrawl](https://rubygems.org/gems/doublecrawl) | 0.1.0 | DoubleData | MIT | Ruby client for the DoubleCrawl fetch and Billing APIs. Standard library only. |
-| 2026-12-07 15:53:54 | [aethorify](https://rubygems.org/gems/aethorify) | 0.1.0 | Aethor Framework | Apache-2.0 | A Rails wrapper for API microservices. `aethorify new` runs `rails new` for an… |
+| 2026-12-07 16:23:25 | [flakegate](https://rubygems.org/gems/flakegate) | 0.4.0 | Gourav Gupta | MIT | flakegate finds the RSpec and Minitest tests a branch affects, runs them many t… |
+| 2026-12-07 16:36:35 | [compressor-app](https://rubygems.org/gems/compressor-app) | 0.1.0 | Compressor | MIT | Compress, convert and resize images, video, audio and documents with the Compre… |
 
 ## Data source
 

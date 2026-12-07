@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T16:23:25.561Z,flakegate,0.4.0,185,Gourav Gupta,MIT,"flakegate finds the RSpec and Minitest tests a branch affects, runs them many times within a time budget, and reports which ones are flaky, with a likely cause."
+2026-12-07T16:36:35.432Z,compressor-app,0.1.0,69,Compressor,MIT,"Compress, convert and resize images, video, audio and documents with the Compressor API. Includes a Rails integration for Active Storage attachments, Active Job and webhooks."
