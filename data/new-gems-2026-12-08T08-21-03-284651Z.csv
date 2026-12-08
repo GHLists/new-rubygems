@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T07:49:02.952Z,camp_boil,0.1.0,57,Camp Kitchen,MIT,"Small, dependency-free planning helpers for camp cooking: the boiling point of water at altitude (standard atmosphere + Antoine equation) and how many grams of butane it takes to heat a given volume of water at an assumed stove efficiency."

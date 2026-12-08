@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 07:19 UTC
+## Latest list — 2026-12-08 08:21 UTC
 
-New gems created between 2026-12-08 06:20 UTC and 2026-12-08 07:19 UTC.
+New gems created between 2026-12-08 07:19 UTC and 2026-12-08 08:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T07-19-18-164522Z.csv)
+[Full CSV](data/new-gems-2026-12-08T08-21-03-284651Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 06:25:58 | [sky_loom](https://rubygems.org/gems/sky_loom) | 0.2.1 | SkyLoom Contributors | MPL-2.0 | CRuby 4.0+ (YJIT), Falcon, Roda, Sequel + PostgreSQL 15+, Phlex 2 + Datastar, Q… |
-| 2026-12-08 06:26:56 | [espaco-invisivel](https://rubygems.org/gems/espaco-invisivel) | 1.0.0 | Fonte de Letra | MIT | Gere Hangul Filler, espaço de largura zero, braille vazio e outros caracteres i… |
+| 2026-12-08 07:49:02 | [camp_boil](https://rubygems.org/gems/camp_boil) | 0.1.0 | Camp Kitchen | MIT | Small, dependency-free planning helpers for camp cooking: the boiling point of… |
 
 ## Data source
 
