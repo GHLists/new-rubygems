@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 08:21 UTC
+## Latest list — 2026-12-08 09:18 UTC
 
-New gems created between 2026-12-08 07:19 UTC and 2026-12-08 08:21 UTC.
+New gems created between 2026-12-08 08:21 UTC and 2026-12-08 09:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T08-21-03-284651Z.csv)
+[Full CSV](data/new-gems-2026-12-08T09-18-45-287772Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 07:49:02 | [camp_boil](https://rubygems.org/gems/camp_boil) | 0.1.0 | Camp Kitchen | MIT | Small, dependency-free planning helpers for camp cooking: the boiling point of… |
+| 2026-12-08 08:52:42 | [colostrum_math](https://rubygems.org/gems/colostrum_math) | 1.0.0 | BIOMIXA | MIT | Ruby port of the colostrum-math npm package from BIOMIXA. Turns the numbers pri… |
+| 2026-12-08 08:58:13 | [yuno-watch](https://rubygems.org/gems/yuno-watch) | 0.1.0 | Sebastian Alsen | MIT | yuno-watch runs on its own each day on a Linux server with systemd. It keeps a… |
 
 ## Data source
 
