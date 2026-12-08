@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T16:03:16.309Z,cq,0.2.0,49,Yuya.Nishida.,,"cq lists, shows and searches conversation histories of Claude Code across projects. It shows a session in Markdown and searches utterances with a regular expression."
+2026-12-08T16:04:45.923Z,freeimagetovideo-mcp,0.1.0,24,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Provides a zero-dependency Ruby HTTP client for POST /api/ai/generate and GET /api/ai/query plus hosted Remote MCP config helpers for https://freeimagetovideo.ai/api/mcp."
+2026-12-08T16:10:16.372Z,mms,0.1.0,19,thoran,MIT,"Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table."
+2026-12-08T16:10:17.831Z,mms.rb,0.1.0,20,thoran,MIT,"Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table."

@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 15:21 UTC
+## Latest list — 2026-12-08 16:22 UTC
 
-New gems created between 2026-12-08 14:21 UTC and 2026-12-08 15:21 UTC.
+New gems created between 2026-12-08 15:21 UTC and 2026-12-08 16:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T15-21-31-323091Z.csv)
+[Full CSV](data/new-gems-2026-12-08T16-22-38-248551Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 14:48:25 | [nene_ui_animation](https://rubygems.org/gems/nene_ui_animation) | 0.1.0 | Nene Video Studio | MIT | Turn static app or web screenshots into animated 1080p MP4 product demos with z… |
-| 2026-12-08 14:48:30 | [nene_nano_banana](https://rubygems.org/gems/nene_nano_banana) | 0.1.0 | Nene Video Studio | MIT | Track Nano Banana 3 launch updates and run 1 free AI image generation with Nano… |
-| 2026-12-08 14:48:34 | [nene_motion_transfer](https://rubygems.org/gems/nene_motion_transfer) | 0.1.0 | Nene Video Studio | MIT | Animate a portrait photo into 8-second 480p or 720p clips with Grok Imagine Vid… |
+| 2026-12-08 16:03:16 | [cq](https://rubygems.org/gems/cq) | 0.2.0 | Yuya.Nishida. |  | cq lists, shows and searches conversation histories of Claude Code across proje… |
+| 2026-12-08 16:04:45 | [freeimagetovideo-mcp](https://rubygems.org/gems/freeimagetovideo-mcp) | 0.1.0 | Free Image to Video | MIT | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
+| 2026-12-08 16:10:16 | [mms](https://rubygems.org/gems/mms) | 0.1.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table. |
+| 2026-12-08 16:10:17 | [mms.rb](https://rubygems.org/gems/mms.rb) | 0.1.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table. |
 
 ## Data source
 
