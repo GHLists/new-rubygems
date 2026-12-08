@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-07 23:18 UTC
+## Latest list — 2026-12-08 00:21 UTC
 
-New gems created between 2026-12-07 22:19 UTC and 2026-12-07 23:18 UTC.
+New gems created between 2026-12-07 23:18 UTC and 2026-12-08 00:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-07T23-18-46-579109Z.csv)
+[Full CSV](data/new-gems-2026-12-08T00-21-54-584222Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 23:07:08 | [mini_capybara_driver](https://rubygems.org/gems/mini_capybara_driver) | 0.1.3 | Discourse | MIT | Capybara driver for Chromium, Edge, Firefox, Safari, and WebKitGTK |
+| 2026-12-07 23:53:39 | [mini_capybara_driver](https://rubygems.org/gems/mini_capybara_driver) | 0.1.4 | Discourse | MIT | Capybara driver for Chromium, Edge, Firefox, Safari, and WebKitGTK |
 
 ## Data source
 

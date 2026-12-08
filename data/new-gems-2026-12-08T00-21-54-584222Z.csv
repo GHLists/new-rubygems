@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-07T23:53:39.873Z,mini_capybara_driver,0.1.4,78,Discourse,MIT,"Capybara driver for Chromium, Edge, Firefox, Safari, and WebKitGTK"
