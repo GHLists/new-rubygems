@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T20:30:26.008Z,cdd-ruby,0.3.0,84,CDD Ruby contributors,MIT,Explainable intrinsic complexity analysis for Ruby
+2026-12-08T20:30:27.029Z,rubocop-cdd,0.3.0,92,CDD Ruby contributors,MIT,RuboCop integration for Cognitive-Driven Development

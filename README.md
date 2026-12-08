@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 20:21 UTC
+## Latest list — 2026-12-08 21:21 UTC
 
-New gems created between 2026-12-08 19:20 UTC and 2026-12-08 20:21 UTC.
+New gems created between 2026-12-08 20:21 UTC and 2026-12-08 21:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T20-21-31-519739Z.csv)
+[Full CSV](data/new-gems-2026-12-08T21-21-05-930373Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 19:45:16 | [train_horn_planner](https://rubygems.org/gems/train_horn_planner) | 0.1.0 | BossHorn | Apache-2.0 | train_horn_planner is a small dependency-free library for planning with loud si… |
-| 2026-12-08 19:52:40 | [cdd-ruby](https://rubygems.org/gems/cdd-ruby) | 0.2.0 | CDD Ruby contributors | MIT | Explainable intrinsic complexity analysis for Ruby |
-| 2026-12-08 19:52:41 | [rubocop-cdd](https://rubygems.org/gems/rubocop-cdd) | 0.2.0 | CDD Ruby contributors | MIT | RuboCop integration for Cognitive-Driven Development |
-| 2026-12-08 20:17:25 | [aws-sdk-startups](https://rubygems.org/gems/aws-sdk-startups) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for Startups. This gem is part of the AWS SDK for Ruby. |
+| 2026-12-08 20:30:26 | [cdd-ruby](https://rubygems.org/gems/cdd-ruby) | 0.3.0 | CDD Ruby contributors | MIT | Explainable intrinsic complexity analysis for Ruby |
+| 2026-12-08 20:30:27 | [rubocop-cdd](https://rubygems.org/gems/rubocop-cdd) | 0.3.0 | CDD Ruby contributors | MIT | RuboCop integration for Cognitive-Driven Development |
 
 ## Data source
 
