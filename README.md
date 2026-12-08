@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 11:18 UTC
+## Latest list — 2026-12-08 13:21 UTC
 
-New gems created between 2026-12-08 10:20 UTC and 2026-12-08 11:18 UTC.
+New gems created between 2026-12-08 12:18 UTC and 2026-12-08 13:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T11-18-59-522777Z.csv)
+[Full CSV](data/new-gems-2026-12-08T13-21-40-493154Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 10:30:01 | [sheetkit](https://rubygems.org/gems/sheetkit) | 0.1.0 | The sheetkit contributors | MIT | Reads spreadsheets safely and lazily, keeping every value as stored next to a t… |
+| 2026-12-08 13:12:11 | [mms](https://rubygems.org/gems/mms) | 0.0.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table. |
+| 2026-12-08 13:12:13 | [mms.rb](https://rubygems.org/gems/mms.rb) | 0.0.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table. |
 
 ## Data source
 
