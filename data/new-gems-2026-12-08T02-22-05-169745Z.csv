@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T01:26:43.736Z,grokvideo_happywan,0.1.0,76,GrokVideo Studio,MIT,"Lightweight Ruby helper for HappyWan on GrokVideo (https://grokvideo.app/happywan). Try 1 free 4s AI video with sound online, upgrade to 45s HD pay-as-you-go with never-expiring credits, no forced subscription, and auto-refunds on failed jobs."
+2026-12-08T01:33:01.383Z,marketcanopy,0.1.1,72,Market Canopy,MIT,"Ruby client for the Market Canopy API, generated with Kiota."
+2026-12-08T02:12:16.883Z,nene_happywan,0.1.0,6,Nene Video Studio,MIT,"Try HappyWan AI video free on Nene Video: generate 1 free 4s AI video with sound online, and upgrade to 45s HD pay-as-you-go with never-expiring credits, no forced subscription, and auto-refunds on failed jobs."
