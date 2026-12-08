@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 10:20 UTC
+## Latest list — 2026-12-08 11:18 UTC
 
-New gems created between 2026-12-08 09:18 UTC and 2026-12-08 10:20 UTC.
+New gems created between 2026-12-08 10:20 UTC and 2026-12-08 11:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T10-20-33-66912Z.csv)
+[Full CSV](data/new-gems-2026-12-08T11-18-59-522777Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 10:13:19 | [qrdx](https://rubygems.org/gems/qrdx) | 0.0.1 | Ritesh Bucha and QRdx contrib… | MIT | The QRdx REST API (https://api.qrdx.dev/v1) from Ruby: create and edit dynamic… |
+| 2026-12-08 10:30:01 | [sheetkit](https://rubygems.org/gems/sheetkit) | 0.1.0 | The sheetkit contributors | MIT | Reads spreadsheets safely and lazily, keeping every value as stored next to a t… |
 
 ## Data source
 

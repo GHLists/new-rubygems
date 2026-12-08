@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T10:30:01.123Z,sheetkit,0.1.0,72,The sheetkit contributors,MIT,"Reads spreadsheets safely and lazily, keeping every value as stored next to a typed value, with times kept to the second and macros, external links and formulas never run."
