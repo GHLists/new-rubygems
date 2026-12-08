@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T10:13:19.654Z,qrdx,0.0.1,0,Ritesh Bucha and QRdx contributors,MIT,"The QRdx REST API (https://api.qrdx.dev/v1) from Ruby: create and edit dynamic QR codes, read their scans, render QR codes and barcodes as images, and check the signatures of QRdx webhooks. Standard library only."

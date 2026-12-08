@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 09:18 UTC
+## Latest list — 2026-12-08 10:20 UTC
 
-New gems created between 2026-12-08 08:21 UTC and 2026-12-08 09:18 UTC.
+New gems created between 2026-12-08 09:18 UTC and 2026-12-08 10:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T09-18-45-287772Z.csv)
+[Full CSV](data/new-gems-2026-12-08T10-20-33-66912Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 08:52:42 | [colostrum_math](https://rubygems.org/gems/colostrum_math) | 1.0.0 | BIOMIXA | MIT | Ruby port of the colostrum-math npm package from BIOMIXA. Turns the numbers pri… |
-| 2026-12-08 08:58:13 | [yuno-watch](https://rubygems.org/gems/yuno-watch) | 0.1.0 | Sebastian Alsen | MIT | yuno-watch runs on its own each day on a Linux server with systemd. It keeps a… |
+| 2026-12-08 10:13:19 | [qrdx](https://rubygems.org/gems/qrdx) | 0.0.1 | Ritesh Bucha and QRdx contrib… | MIT | The QRdx REST API (https://api.qrdx.dev/v1) from Ruby: create and edit dynamic… |
 
 ## Data source
 
