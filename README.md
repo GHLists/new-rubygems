@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 17:21 UTC
+## Latest list — 2026-12-08 19:20 UTC
 
-New gems created between 2026-12-08 16:22 UTC and 2026-12-08 17:21 UTC.
+New gems created between 2026-12-08 18:21 UTC and 2026-12-08 19:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T17-21-31-409462Z.csv)
+[Full CSV](data/new-gems-2026-12-08T19-20-02-73423Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 16:25:31 | [rails-freeimagetovideo](https://rubygems.org/gems/rails-freeimagetovideo) | 0.1.0 | Free Image to Video | MIT | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
-| 2026-12-08 16:32:30 | [strelton](https://rubygems.org/gems/strelton) | 0.0.1 | Strelton | MIT | Error tracking and application monitoring. |
+| 2026-12-08 19:00:09 | [cdd-ruby](https://rubygems.org/gems/cdd-ruby) | 0.1.0 | CDD Ruby contributors | MIT | Explainable intrinsic complexity analysis for Ruby |
+| 2026-12-08 19:00:10 | [rubocop-cdd](https://rubygems.org/gems/rubocop-cdd) | 0.1.0 | CDD Ruby contributors | MIT | RuboCop integration for Cognitive-Driven Development |
+| 2026-12-08 19:03:37 | [sheetkit](https://rubygems.org/gems/sheetkit) | 0.2.0 | The sheetkit contributors | MIT | Reads spreadsheets safely and lazily, keeping every value as stored next to a t… |
 
 ## Data source
 
