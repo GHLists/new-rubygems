@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T01:11:23.429Z,woods-map,0.1.0,0,Leah Armstrong,MIT,"Woods Map is a Rails Engine that turns a published Woods index into a code-comprehension explorer mounted inside the application: read each unit as Rails runs it, follow references and data passages, see lifecycles, relationship graphs, schema and history, and share change-impact reports."

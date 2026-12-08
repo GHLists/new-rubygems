@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 00:21 UTC
+## Latest list — 2026-12-08 01:20 UTC
 
-New gems created between 2026-12-07 23:18 UTC and 2026-12-08 00:21 UTC.
+New gems created between 2026-12-08 00:21 UTC and 2026-12-08 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T00-21-54-584222Z.csv)
+[Full CSV](data/new-gems-2026-12-08T01-20-07-473518Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-07 23:53:39 | [mini_capybara_driver](https://rubygems.org/gems/mini_capybara_driver) | 0.1.4 | Discourse | MIT | Capybara driver for Chromium, Edge, Firefox, Safari, and WebKitGTK |
+| 2026-12-08 01:11:23 | [woods-map](https://rubygems.org/gems/woods-map) | 0.1.0 | Leah Armstrong | MIT | Woods Map is a Rails Engine that turns a published Woods index into a code-comp… |
 
 ## Data source
 
