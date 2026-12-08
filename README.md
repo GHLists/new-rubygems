@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 03:20 UTC
+## Latest list — 2026-12-08 04:20 UTC
 
-New gems created between 2026-12-08 02:22 UTC and 2026-12-08 03:20 UTC.
+New gems created between 2026-12-08 03:20 UTC and 2026-12-08 04:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T03-20-24-78295Z.csv)
+[Full CSV](data/new-gems-2026-12-08T04-20-08-188721Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 03:17:48 | [inertiaui_modal](https://rubygems.org/gems/inertiaui_modal) | 0.1.1 | Cole Robertson | MIT | Lightweight Rails integration for InertiaUI Modal v4 (@inertiaui/modal-react an… |
+| 2026-12-08 03:49:36 | [mini_capybara_driver](https://rubygems.org/gems/mini_capybara_driver) | 0.1.5 | Discourse | MIT | Capybara driver for Chromium, Edge, Firefox, Safari, and WebKitGTK |
+| 2026-12-08 04:02:11 | [runapi-happywan](https://rubygems.org/gems/runapi-happywan) | 0.2.0 | RunAPI | Apache-2.0 | Generate, edit, and extend videos with synchronized audio using Alibaba HappyWa… |
+| 2026-12-08 04:03:19 | [quokkaberry-dbc-g-o7k1zo](https://rubygems.org/gems/quokkaberry-dbc-g-o7k1zo) | 3 | lab | MIT | lab test gem |
+| 2026-12-08 04:06:07 | [sky_loom](https://rubygems.org/gems/sky_loom) | 0.2.0 | SkyLoom Contributors | MPL-2.0 | CRuby 3.4+ (YJIT), Falcon, Roda, Sequel + PostgreSQL 15+, Phlex 2 + Datastar, Q… |
 
 ## Data source
 
