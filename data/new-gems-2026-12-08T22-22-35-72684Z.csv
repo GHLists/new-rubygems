@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T21:48:22.844Z,minitest-crystalball,0.1.0,68,Jonas Porto,MIT,"Records what each test executes, renders, looks up and reads during a full run, then selects the test files a git diff can affect. Whatever the map cannot explain selects more tests, never fewer. Inspired by Crystalball (RSpec)."

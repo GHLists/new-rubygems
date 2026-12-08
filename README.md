@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 21:21 UTC
+## Latest list — 2026-12-08 22:22 UTC
 
-New gems created between 2026-12-08 20:21 UTC and 2026-12-08 21:21 UTC.
+New gems created between 2026-12-08 21:21 UTC and 2026-12-08 22:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T21-21-05-930373Z.csv)
+[Full CSV](data/new-gems-2026-12-08T22-22-35-72684Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 20:30:26 | [cdd-ruby](https://rubygems.org/gems/cdd-ruby) | 0.3.0 | CDD Ruby contributors | MIT | Explainable intrinsic complexity analysis for Ruby |
-| 2026-12-08 20:30:27 | [rubocop-cdd](https://rubygems.org/gems/rubocop-cdd) | 0.3.0 | CDD Ruby contributors | MIT | RuboCop integration for Cognitive-Driven Development |
+| 2026-12-08 21:48:22 | [minitest-crystalball](https://rubygems.org/gems/minitest-crystalball) | 0.1.0 | Jonas Porto | MIT | Records what each test executes, renders, looks up and reads during a full run,… |
 
 ## Data source
 
