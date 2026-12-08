@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T03:17:48.488Z,inertiaui_modal,0.1.1,0,Cole Robertson,MIT,"Lightweight Rails integration for InertiaUI Modal v4 (@inertiaui/modal-react and @inertiaui/modal-vue 4.x). Adds the `render inertia_modal:` renderer, `close_modal` flash helper, same-origin base URL resolution, `HTTP_REFERER` rewriting for `redirect_back`, `request.inertia_modal?` detection, and R…"

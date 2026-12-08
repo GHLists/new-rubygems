@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 02:22 UTC
+## Latest list — 2026-12-08 03:20 UTC
 
-New gems created between 2026-12-08 01:20 UTC and 2026-12-08 02:22 UTC.
+New gems created between 2026-12-08 02:22 UTC and 2026-12-08 03:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T02-22-05-169745Z.csv)
+[Full CSV](data/new-gems-2026-12-08T03-20-24-78295Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 01:26:43 | [grokvideo_happywan](https://rubygems.org/gems/grokvideo_happywan) | 0.1.0 | GrokVideo Studio | MIT | Lightweight Ruby helper for HappyWan on GrokVideo (https://grokvideo.app/happyw… |
-| 2026-12-08 01:33:01 | [marketcanopy](https://rubygems.org/gems/marketcanopy) | 0.1.1 | Market Canopy | MIT | Ruby client for the Market Canopy API, generated with Kiota. |
-| 2026-12-08 02:12:16 | [nene_happywan](https://rubygems.org/gems/nene_happywan) | 0.1.0 | Nene Video Studio | MIT | Try HappyWan AI video free on Nene Video: generate 1 free 4s AI video with soun… |
+| 2026-12-08 03:17:48 | [inertiaui_modal](https://rubygems.org/gems/inertiaui_modal) | 0.1.1 | Cole Robertson | MIT | Lightweight Rails integration for InertiaUI Modal v4 (@inertiaui/modal-react an… |
 
 ## Data source
 
