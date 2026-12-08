@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T13:22:32.991Z,commerce_reports,0.1.7,129,Thayssa1509,,"Engine Rails que adiciona dashboards e relatórios para e-commerce: faturamento, pedidos, ticket médio, produtos mais vendidos, desempenho por período e outras métricas da loja. Lê as tabelas da loja por adapters (Solidus/Spree ou tabelas próprias)."
+2026-12-08T14:04:20.264Z,leopard-protobuf,0.1.0,25,bougyman,MIT,"Rack-style Protobuf codec middleware for Rubyists::Leopard servers and clients, resolving schemas via Leopard-Proto-Type headers and DescriptorPool with subject-map fallback."
