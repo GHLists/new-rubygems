@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-08T06:25:58.165Z,sky_loom,0.2.1,83,SkyLoom Contributors,MPL-2.0,"CRuby 4.0+ (YJIT), Falcon, Roda, Sequel + PostgreSQL 15+, Phlex 2 + Datastar, Que, OIDC."
+2026-12-08T06:26:56.467Z,espaco-invisivel,1.0.0,70,Fonte de Letra,MIT,"Gere Hangul Filler, espaço de largura zero, braille vazio e outros caracteres invisíveis para nicks e bios, e encontre ou remova invisíveis escondidos em textos. Sem dependências."
