@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T06:21:22.419Z,agent_markdown,0.1.1,110,Anton Kopylov,MIT,"Negotiate and advertise an explicitly supplied Markdown representation of a public page, without adding routes, middleware, or global Rails configuration."
+2026-12-09T06:56:21.733Z,cold_plunge_calc,1.0.0,44,DIVELUX,MIT,"Ruby port of the free DIVELUX Wellness cold plunge calculators. Works out how much bagged ice cools N gallons (or liters) from one temperature to another with an honest energy balance, how much water to pour into a round, rectangular or oval tub so it reaches your shoulders once you sit in it (and…"
+2026-12-09T07:06:47.508Z,grape-freeimagetovideo,0.1.0,23,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Zero-dependency Ruby client, Grape API helper module, and MCP CLI for POST /api/ai/generate, POST /api/ai/query, and https://freeimagetovideo.ai/api/mcp."
+2026-12-09T07:18:32.717Z,nene_kling_motion_cli,0.1.0,0,Tengda Creative Tools,MIT,Transfer camera trajectories and subject motion from reference clips into AI video renders on Nene Video.
