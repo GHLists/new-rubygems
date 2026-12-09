@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T02:44:43.425Z,sinatra-freeimagetovideo,0.1.0,67,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Provides a zero-dependency Sinatra helper extension, Net::HTTP client for POST /api/ai/generate and GET /api/ai/query, and Remote MCP config CLI for https://freeimagetovideo.ai/api/mcp."
