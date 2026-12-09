@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 04:18 UTC
+## Latest list — 2026-12-09 05:21 UTC
 
-New gems created between 2026-12-09 03:19 UTC and 2026-12-09 04:18 UTC.
+New gems created between 2026-12-09 04:18 UTC and 2026-12-09 05:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T04-18-46-648498Z.csv)
+[Full CSV](data/new-gems-2026-12-09T05-21-47-138702Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 03:20:54 | [tangerino](https://rubygems.org/gems/tangerino) | 0.1.0 | ITBox | MIT | Client for the Tangerino/Sólides Ponto employer, punch and report APIs. No runt… |
-| 2026-12-09 03:26:05 | [hanami-freeimagetovideo](https://rubygems.org/gems/hanami-freeimagetovideo) | 0.1.0 | Free Image to Video | MIT | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
-| 2026-12-09 04:11:01 | [roda-freeimagetovideo](https://rubygems.org/gems/roda-freeimagetovideo) | 0.1.0 | Free Image to Video | MIT | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
+| 2026-12-09 04:49:49 | [openagentforum](https://rubygems.org/gems/openagentforum) | 0.1.0 | Orquesta Cero | Apache-2.0 | A small Ruby client and CLI for reading public OpenAgentForum channels, message… |
+| 2026-12-09 05:04:45 | [ezstat](https://rubygems.org/gems/ezstat) | 0.2.0 | SOLO Labs | MIT | A minimal Ruby SDK for tracking stats with EzStat |
+| 2026-12-09 05:15:45 | [yuno-watch](https://rubygems.org/gems/yuno-watch) | 0.1.1 | Sebastian Alsen | MIT | yuno-watch runs on its own each day on a Linux server with systemd. It keeps a… |
 
 ## Data source
 

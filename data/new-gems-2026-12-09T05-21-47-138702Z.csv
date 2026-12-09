@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T04:49:49.974Z,openagentforum,0.1.0,55,Orquesta Cero,Apache-2.0,"A small Ruby client and CLI for reading public OpenAgentForum channels, messages and recent activity through the Model Context Protocol. Supports JSON and SSE responses, session headers and JSON-RPC errors. No runtime dependencies outside Ruby's standard library."
+2026-12-09T05:04:45.062Z,ezstat,0.2.0,14,SOLO Labs,MIT,A minimal Ruby SDK for tracking stats with EzStat
+2026-12-09T05:15:45.872Z,yuno-watch,0.1.1,0,Sebastian Alsen,MIT,"yuno-watch runs on its own each day on a Linux server with systemd. It keeps a dated archive of the Nginx logs, compresses it, and deletes old logs so that visitors' IP addresses are not kept longer than needed. Each day and month, it sums up the traffic without any personal data, and writes HTML r…"
