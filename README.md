@@ -9,22 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 10:20 UTC
+## Latest list — 2026-12-09 11:20 UTC
 
-New gems created between 2026-12-09 09:19 UTC and 2026-12-09 10:20 UTC.
+New gems created between 2026-12-09 10:20 UTC and 2026-12-09 11:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T10-20-21-951349Z.csv)
+[Full CSV](data/new-gems-2026-12-09T11-20-08-608325Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 09:20:49 | [aivideochat_polybuzz_alt](https://rubygems.org/gems/aivideochat_polybuzz_alt) | 0.1.0 | AIVideoChat Tools | MIT | Lightweight Ruby CLI and feature-comparison helper for browser-native live voic… |
-| 2026-12-09 09:20:54 | [aivideochat_crushon_alt](https://rubygems.org/gems/aivideochat_crushon_alt) | 0.1.0 | AIVideoChat Tools | MIT | Lightweight Ruby CLI and readiness checker for browser-based live video and voi… |
-| 2026-12-09 09:32:41 | [remove_ai_content_label](https://rubygems.org/gems/remove_ai_content_label) | 0.1.0 | Remove AI Content Label | MIT | A local Ruby tool for scanning files for C2PA, XMP and common AI provenance mar… |
-| 2026-12-09 09:41:17 | [nene_autoclip_alt](https://rubygems.org/gems/nene_autoclip_alt) | 0.1.0 | Nene Video Tools | MIT | Lightweight Ruby workflow checker for turning long videos into 9:16 social high… |
-| 2026-12-09 09:41:22 | [nene_video_extender](https://rubygems.org/gems/nene_video_extender) | 0.1.0 | Nene Video Tools | MIT | Lightweight Ruby workflow checker for browser-based AI video extension and seam… |
-| 2026-12-09 09:41:27 | [nene_upscaler_alt](https://rubygems.org/gems/nene_upscaler_alt) | 0.1.0 | Nene Video Tools | MIT | Lightweight Ruby CLI checker for cloud 4K 60fps video upscaling on Mac and mobi… |
-| 2026-12-09 09:47:30 | [aiads_happywan_vs_seedance](https://rubygems.org/gems/aiads_happywan_vs_seedance) | 0.1.0 | AIADS Team | MIT | Lightweight Ruby benchmark checker comparing browser DTC video ad workflows wit… |
-| 2026-12-09 10:02:51 | [wasmoffice](https://rubygems.org/gems/wasmoffice) | 0.0.0 | Elliot | Apache-2.0 | Placeholder for wasmoffice, a browser Office SDK for DOCX, XLSX, PPTX, and PDF.… |
+| 2026-12-09 10:20:40 | [vibeaha_boom_clap](https://rubygems.org/gems/vibeaha_boom_clap) | 0.1.0 | VibeAha Studio | MIT | Lightweight Ruby endpoint checker and preset helper for creating rhythmic Boom… |
+| 2026-12-09 10:20:46 | [vibeaha_headshot](https://rubygems.org/gems/vibeaha_headshot) | 0.1.0 | VibeAha Studio | MIT | Browser-based AI headshot workflow utility for studio lighting, LinkedIn portra… |
+| 2026-12-09 10:20:51 | [vibeaha_photo_prompts](https://rubygems.org/gems/vibeaha_photo_prompts) | 0.1.0 | VibeAha Studio | MIT | Structured prompt preset validator and endpoint monitor for AI photo editing wo… |
+| 2026-12-09 10:20:56 | [vibeaha_nano_banana_2](https://rubygems.org/gems/vibeaha_nano_banana_2) | 0.1.0 | VibeAha Studio | MIT | Lightweight Ruby workflow checker for high-resolution character-consistent imag… |
+| 2026-12-09 10:21:00 | [vibeaha_explainer_video](https://rubygems.org/gems/vibeaha_explainer_video) | 0.1.0 | VibeAha Studio | MIT | Browser-native AI explainer video workflow helper supporting storyboard scenes,… |
+| 2026-12-09 10:21:05 | [vibeaha_voice_clone](https://rubygems.org/gems/vibeaha_voice_clone) | 0.1.0 | VibeAha Studio | MIT | Zero-subscription browser AI voice cloning and narration workflow checker with… |
+| 2026-12-09 10:21:10 | [vibeaha_seedance_25_flash](https://rubygems.org/gems/vibeaha_seedance_25_flash) | 0.1.0 | VibeAha Studio | MIT | Fast browser image-to-video and motion choreography workflow utility with pay-a… |
+| 2026-12-09 10:21:15 | [vibeaha_kling_40_flash](https://rubygems.org/gems/vibeaha_kling_40_flash) | 0.1.0 | VibeAha Studio | MIT | Lightweight Ruby latency checker for 5s to 15s AI video generation with referen… |
+| 2026-12-09 10:56:19 | [sheetkit](https://rubygems.org/gems/sheetkit) | 0.3.0 | The sheetkit contributors | MIT | Reads spreadsheets safely and lazily, keeping every value as stored next to a t… |
 
 ## Data source
 

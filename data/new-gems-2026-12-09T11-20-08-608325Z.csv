@@ -1,0 +1,10 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T10:20:40.958Z,vibeaha_boom_clap,0.1.0,81,VibeAha Studio,MIT,Lightweight Ruby endpoint checker and preset helper for creating rhythmic Boom Clap Trend AI videos in the browser.
+2026-12-09T10:20:46.075Z,vibeaha_headshot,0.1.0,78,VibeAha Studio,MIT,"Browser-based AI headshot workflow utility for studio lighting, LinkedIn portraits, and pay-as-you-go image packs."
+2026-12-09T10:20:51.29Z,vibeaha_photo_prompts,0.1.0,76,VibeAha Studio,MIT,Structured prompt preset validator and endpoint monitor for AI photo editing workflows with never-expiring credits.
+2026-12-09T10:20:56.095Z,vibeaha_nano_banana_2,0.1.0,78,VibeAha Studio,MIT,Lightweight Ruby workflow checker for high-resolution character-consistent image generation with pay-as-you-go credits.
+2026-12-09T10:21:00.914Z,vibeaha_explainer_video,0.1.0,84,VibeAha Studio,MIT,"Browser-native AI explainer video workflow helper supporting storyboard scenes, voiceover sync, and auto-refunds."
+2026-12-09T10:21:05.852Z,vibeaha_voice_clone,0.1.0,79,VibeAha Studio,MIT,Zero-subscription browser AI voice cloning and narration workflow checker with never-expiring credit packs.
+2026-12-09T10:21:10.79Z,vibeaha_seedance_25_flash,0.1.0,81,VibeAha Studio,MIT,Fast browser image-to-video and motion choreography workflow utility with pay-as-you-go credits and auto-refunds.
+2026-12-09T10:21:15.884Z,vibeaha_kling_40_flash,0.1.0,76,VibeAha Studio,MIT,Lightweight Ruby latency checker for 5s to 15s AI video generation with reference framing and auto-refund protection.
+2026-12-09T10:56:19.781Z,sheetkit,0.3.0,72,The sheetkit contributors,MIT,"Reads spreadsheets safely and lazily, keeping every value as stored next to a typed value, with times kept to the second and macros, external links and formulas never run."
