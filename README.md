@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 08:19 UTC
+## Latest list — 2026-12-09 09:19 UTC
 
-New gems created between 2026-12-09 07:21 UTC and 2026-12-09 08:19 UTC.
+New gems created between 2026-12-09 08:19 UTC and 2026-12-09 09:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T08-19-05-192815Z.csv)
+[Full CSV](data/new-gems-2026-12-09T09-19-03-437306Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 07:37:54 | [mcnos_seo_agent_cli](https://rubygems.org/gems/mcnos_seo_agent_cli) | 0.1.0 | MCNOS Team | MIT | Browser-based SEO agent producing comparison HTML pages, topic clusters, and sc… |
+| 2026-12-09 08:19:11 | [mms](https://rubygems.org/gems/mms) | 0.4.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into re… |
+| 2026-12-09 08:19:13 | [mms.rb](https://rubygems.org/gems/mms.rb) | 0.4.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into re… |
 
 ## Data source
 

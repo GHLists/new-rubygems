@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T08:19:11.733Z,mms,0.4.0,80,thoran,MIT,"Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into records by table."
+2026-12-09T08:19:13.088Z,mms.rb,0.4.0,80,thoran,MIT,"Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into records by table."
