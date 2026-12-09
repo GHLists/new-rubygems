@@ -9,15 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-08 22:22 UTC
+## Latest list — 2026-12-09 00:19 UTC
 
-New gems created between 2026-12-08 21:21 UTC and 2026-12-08 22:22 UTC.
+New gems created between 2026-12-08 23:22 UTC and 2026-12-09 00:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-08T22-22-35-72684Z.csv)
+[Full CSV](data/new-gems-2026-12-09T00-19-23-41056Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-08 21:48:22 | [minitest-crystalball](https://rubygems.org/gems/minitest-crystalball) | 0.1.0 | Jonas Porto | MIT | Records what each test executes, renders, looks up and reads during a full run,… |
+| 2026-12-08 23:38:08 | [ggen](https://rubygems.org/gems/ggen) | 0.1.5 | shiwano | MIT | Generate images, video and audio with ggen from Ruby |
+| 2026-12-08 23:41:44 | [mms](https://rubygems.org/gems/mms) | 0.2.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table. |
+| 2026-12-08 23:41:45 | [mms.rb](https://rubygems.org/gems/mms.rb) | 0.2.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, into records by table. |
 
 ## Data source
 
