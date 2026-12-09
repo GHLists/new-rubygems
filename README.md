@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 07:21 UTC
+## Latest list — 2026-12-09 08:19 UTC
 
-New gems created between 2026-12-09 06:20 UTC and 2026-12-09 07:21 UTC.
+New gems created between 2026-12-09 07:21 UTC and 2026-12-09 08:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T07-21-27-834578Z.csv)
+[Full CSV](data/new-gems-2026-12-09T08-19-05-192815Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 06:21:22 | [agent_markdown](https://rubygems.org/gems/agent_markdown) | 0.1.1 | Anton Kopylov | MIT | Negotiate and advertise an explicitly supplied Markdown representation of a pub… |
-| 2026-12-09 06:56:21 | [cold_plunge_calc](https://rubygems.org/gems/cold_plunge_calc) | 1.0.0 | DIVELUX | MIT | Ruby port of the free DIVELUX Wellness cold plunge calculators. Works out how m… |
-| 2026-12-09 07:06:47 | [grape-freeimagetovideo](https://rubygems.org/gems/grape-freeimagetovideo) | 0.1.0 | Free Image to Video | MIT | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
-| 2026-12-09 07:18:32 | [nene_kling_motion_cli](https://rubygems.org/gems/nene_kling_motion_cli) | 0.1.0 | Tengda Creative Tools | MIT | Transfer camera trajectories and subject motion from reference clips into AI vi… |
+| 2026-12-09 07:37:54 | [mcnos_seo_agent_cli](https://rubygems.org/gems/mcnos_seo_agent_cli) | 0.1.0 | MCNOS Team | MIT | Browser-based SEO agent producing comparison HTML pages, topic clusters, and sc… |
 
 ## Data source
 
