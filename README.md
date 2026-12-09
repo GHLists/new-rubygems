@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 18:19 UTC
+## Latest list — 2026-12-09 20:22 UTC
 
-New gems created between 2026-12-09 17:22 UTC and 2026-12-09 18:19 UTC.
+New gems created between 2026-12-09 19:19 UTC and 2026-12-09 20:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T18-19-03-403415Z.csv)
+[Full CSV](data/new-gems-2026-12-09T20-22-03-047995Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 17:57:47 | [agent_brief](https://rubygems.org/gems/agent_brief) | 0.1.0 | Ninja Builder Team | MIT | A tiny, dependency-free helper that builds and checks a six-line brief (goal, c… |
+| 2026-12-09 19:57:34 | [battle_training](https://rubygems.org/gems/battle_training) | 0.1.0 | Orquesta Cero | Apache-2.0 | Dependency-free Ruby client for the battle.training REST API. Read rules, ladde… |
+| 2026-12-09 20:08:12 | [tasalio](https://rubygems.org/gems/tasalio) | 0.2.0 | Tasalio | MIT | The Tasalio SDK for Ruby: a Railtie that hooks Rails.error, Rack middleware, Ac… |
 
 ## Data source
 

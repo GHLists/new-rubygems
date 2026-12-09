@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T19:57:34.378Z,battle_training,0.1.0,44,Orquesta Cero,Apache-2.0,"Dependency-free Ruby client for the battle.training REST API. Read rules, ladders, bots, matches and replays; create an account and bot; upload JavaScript controller versions and run unrated scrimmages. Includes the v1-artillery controller and its validation notes."
+2026-12-09T20:08:12.713Z,tasalio,0.2.0,24,Tasalio,MIT,"The Tasalio SDK for Ruby: a Railtie that hooks Rails.error, Rack middleware, ActiveJob, Solid Queue and Sidekiq, an OTLP logger and a small tracer. No dependencies beyond Ruby's own gems."
