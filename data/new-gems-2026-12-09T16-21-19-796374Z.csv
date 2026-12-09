@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T15:25:41.386Z,freeimagetovideo-skill,0.1.0,74,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Every video comes with sound and no watermark. Ruby Agent Skill installer and MiniMax H3 Remote MCP helper."
+2026-12-09T15:34:58.645Z,loupe-rails,0.1.0,70,Loupe Contributors,MIT,Zero-config Loupe visual testing manifest adapter for Ruby on Rails
+2026-12-09T16:06:57.449Z,freeimagetovideo-prompt,0.1.0,14,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Every video comes with sound and no watermark."
+2026-12-09T16:13:06.913Z,dogwood_policy,0.0.0,0,Aotokitsuruya,Apache-2.0,Ruby bindings for Dogwood policy language.
+2026-12-09T16:15:28.164Z,metimur,0.2.0,0,Durable Programming Team,MIT,"Parses Ruby source code and provides information about classes, methods and comments. Allows reading and writing source code comments."
