@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T22:50:05.964Z,cortad,1.0.0,53,Cortad,Nonstandard,"Watches the HTTP traffic of a Ruby app: each request it serves, every model call made while answering, who asked and what they received. Nothing is changed in the app."
+2026-12-09T22:59:24.463Z,decidim-ephemeral_participation,0.0.11,27,Ivan Vergés,,A decidim module that allows users to participate without registration.
