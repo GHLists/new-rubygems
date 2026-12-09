@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T16:31:08.786Z,bura,0.1.0,69,Marko Zabcic,MIT,"Bura deploys Podman Quadlet workloads over SSH using systemd, Podman, nginx and sshkit."
+2026-12-09T16:57:03.809Z,tabby-cli,1.0.0,34,Patrick Crowley,MIT,"Tabby exports macOS Safari tab groups to CSV and HTML, including tab groups from every Safari profile, in their current order. Installs a `tabby` command."
+2026-12-09T17:00:18.418Z,gfm2pdf,1.1.0,30,Laurent Martin,Apache-2.0,"The same Markdown file renders on GitHub, and as a PDF report with a cover page, a table of contents, numbered chapters, admonition boxes, tables and code that fit the page, and Mermaid and draw.io diagrams. The PDF engine is LuaLaTeX or Typst. Includes make rules (pandoc.mak, drawio.mak), themes,…"
+2026-12-09T17:13:43.116Z,loupe-rails,0.2.0,5,Loupe Contributors,MIT,Zero-config Loupe visual testing manifest adapter for Ruby on Rails
+2026-12-09T17:15:12.91Z,sqlql,0.1.1,4,Shinta Koyanagi,MIT,"SQLQL uses SQL itself as an AST-validated, CTE-sandboxed API query language with stored-procedure CQRS, PostgreSQL CDC (EMIT CHANGES), and AI agent MCP/audit support."
+2026-12-09T17:21:18.021Z,h1-owners-probe-a,0.0.1,0,HackerOne peperunas,MIT,A throwaway gem pushed to test the owners endpoint.
