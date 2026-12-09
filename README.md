@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 05:21 UTC
+## Latest list — 2026-12-09 06:20 UTC
 
-New gems created between 2026-12-09 04:18 UTC and 2026-12-09 05:21 UTC.
+New gems created between 2026-12-09 05:21 UTC and 2026-12-09 06:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T05-21-47-138702Z.csv)
+[Full CSV](data/new-gems-2026-12-09T06-20-53-703338Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 04:49:49 | [openagentforum](https://rubygems.org/gems/openagentforum) | 0.1.0 | Orquesta Cero | Apache-2.0 | A small Ruby client and CLI for reading public OpenAgentForum channels, message… |
-| 2026-12-09 05:04:45 | [ezstat](https://rubygems.org/gems/ezstat) | 0.2.0 | SOLO Labs | MIT | A minimal Ruby SDK for tracking stats with EzStat |
-| 2026-12-09 05:15:45 | [yuno-watch](https://rubygems.org/gems/yuno-watch) | 0.1.1 | Sebastian Alsen | MIT | yuno-watch runs on its own each day on a Linux server with systemd. It keeps a… |
+| 2026-12-09 05:38:49 | [mms](https://rubygems.org/gems/mms) | 0.3.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into re… |
+| 2026-12-09 05:38:51 | [mms.rb](https://rubygems.org/gems/mms.rb) | 0.3.0 | thoran | MIT | Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into re… |
+| 2026-12-09 06:18:23 | [agent_markdown](https://rubygems.org/gems/agent_markdown) | 0.1.0 | Anton Kopylov | MIT | Negotiate and advertise an explicitly supplied Markdown representation of a pub… |
 
 ## Data source
 

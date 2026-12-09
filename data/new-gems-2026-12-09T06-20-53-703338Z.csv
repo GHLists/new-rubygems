@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T05:38:49.723Z,mms,0.3.0,83,thoran,MIT,"Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into records by table."
+2026-12-09T05:38:51.237Z,mms.rb,0.3.0,84,thoran,MIT,"Read AEMO's MMS C/I/D CSV files, as published on NEMWEB, zipped or not, into records by table."
+2026-12-09T06:18:23.89Z,agent_markdown,0.1.0,0,Anton Kopylov,MIT,"Negotiate and advertise an explicitly supplied Markdown representation of a public page, without adding routes, middleware, or global Rails configuration."
