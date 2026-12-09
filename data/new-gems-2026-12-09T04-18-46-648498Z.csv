@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T03:20:54.346Z,tangerino,0.1.0,85,ITBox,MIT,"Client for the Tangerino/Sólides Ponto employer, punch and report APIs. No runtime dependencies; optional Railtie and install generator for Rails apps."
+2026-12-09T03:26:05.429Z,hanami-freeimagetovideo,0.1.0,78,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Provides a zero-dependency Hanami service client for POST /api/ai/generate and GET /api/ai/query plus Remote MCP config CLI for https://freeimagetovideo.ai/api/mcp."
+2026-12-09T04:11:01.821Z,roda-freeimagetovideo,0.1.0,1,Free Image to Video,MIT,"Free image to video AI with no daily cap: start with no sign-up, keep going on a free account. Zero-dependency Roda plugin, Net::HTTP client, and Remote MCP helper for https://freeimagetovideo.ai/."
