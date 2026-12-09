@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T09:20:49.08Z,aivideochat_polybuzz_alt,0.1.0,92,AIVideoChat Tools,MIT,"Lightweight Ruby CLI and feature-comparison helper for browser-native live voice and video AI chat without app downloads, supporting pay-as-you-go credits."
+2026-12-09T09:20:54.658Z,aivideochat_crushon_alt,0.1.0,81,AIVideoChat Tools,MIT,Lightweight Ruby CLI and readiness checker for browser-based live video and voice AI conversations with instant 12s previews and pay-as-you-go credits.
+2026-12-09T09:32:41.322Z,remove_ai_content_label,0.1.0,79,Remove AI Content Label,MIT,"A local Ruby tool for scanning files for C2PA, XMP and common AI provenance markers. Files are processed locally."
+2026-12-09T09:41:17.723Z,nene_autoclip_alt,0.1.0,71,Nene Video Tools,MIT,Lightweight Ruby workflow checker for turning long videos into 9:16 social highlights with auto-captions and pay-as-you-go credits.
+2026-12-09T09:41:22.41Z,nene_video_extender,0.1.0,70,Nene Video Tools,MIT,Lightweight Ruby workflow checker for browser-based AI video extension and seamless scene continuation with pay-as-you-go credits.
+2026-12-09T09:41:27.309Z,nene_upscaler_alt,0.1.0,71,Nene Video Tools,MIT,Lightweight Ruby CLI checker for cloud 4K 60fps video upscaling on Mac and mobile browsers with pay-as-you-go credits.
+2026-12-09T09:47:30.152Z,aiads_happywan_vs_seedance,0.1.0,65,AIADS Team,MIT,Lightweight Ruby benchmark checker comparing browser DTC video ad workflows with pay-as-you-go credits and auto-refunds.
+2026-12-09T10:02:51.96Z,wasmoffice,0.0.0,26,Elliot,Apache-2.0,"Placeholder for wasmoffice, a browser Office SDK for DOCX, XLSX, PPTX, and PDF. No Ruby SDK has been released; this gem reserves the name."
