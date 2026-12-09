@@ -9,20 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 17:22 UTC
+## Latest list — 2026-12-09 18:19 UTC
 
-New gems created between 2026-12-09 16:21 UTC and 2026-12-09 17:22 UTC.
+New gems created between 2026-12-09 17:22 UTC and 2026-12-09 18:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T17-22-49-217609Z.csv)
+[Full CSV](data/new-gems-2026-12-09T18-19-03-403415Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 16:31:08 | [bura](https://rubygems.org/gems/bura) | 0.1.0 | Marko Zabcic | MIT | Bura deploys Podman Quadlet workloads over SSH using systemd, Podman, nginx and… |
-| 2026-12-09 16:57:03 | [tabby-cli](https://rubygems.org/gems/tabby-cli) | 1.0.0 | Patrick Crowley | MIT | Tabby exports macOS Safari tab groups to CSV and HTML, including tab groups fro… |
-| 2026-12-09 17:00:18 | [gfm2pdf](https://rubygems.org/gems/gfm2pdf) | 1.1.0 | Laurent Martin | Apache-2.0 | The same Markdown file renders on GitHub, and as a PDF report with a cover page… |
-| 2026-12-09 17:13:43 | [loupe-rails](https://rubygems.org/gems/loupe-rails) | 0.2.0 | Loupe Contributors | MIT | Zero-config Loupe visual testing manifest adapter for Ruby on Rails |
-| 2026-12-09 17:15:12 | [sqlql](https://rubygems.org/gems/sqlql) | 0.1.1 | Shinta Koyanagi | MIT | SQLQL uses SQL itself as an AST-validated, CTE-sandboxed API query language wit… |
-| 2026-12-09 17:21:18 | [h1-owners-probe-a](https://rubygems.org/gems/h1-owners-probe-a) | 0.0.1 | HackerOne peperunas | MIT | A throwaway gem pushed to test the owners endpoint. |
+| 2026-12-09 17:57:47 | [agent_brief](https://rubygems.org/gems/agent_brief) | 0.1.0 | Ninja Builder Team | MIT | A tiny, dependency-free helper that builds and checks a six-line brief (goal, c… |
 
 ## Data source
 
