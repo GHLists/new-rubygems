@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T01:23:39.67Z,nene_char_swap_cli,0.1.0,85,Tengda Creative Tools,MIT,"Single-photo AI character swap workflow with pay-as-you-go credits, never-expiring packs, and auto-refund on failed jobs."
+2026-12-09T01:23:44.402Z,grokvideo_imagine_cli,0.1.0,86,Tengda Creative Tools,MIT,Pay-as-you-go short AI video workflow with never-expiring credit packs and automatic refunds on failed jobs.
+2026-12-09T01:23:48.824Z,aivideochat_live_cli,0.1.0,89,Tengda Creative Tools,MIT,Real-time browser AI video chat for language practice and interview coaching with pay-as-you-go credits.
+2026-12-09T01:23:53.193Z,videochat_wrapped_cli,0.1.0,81,Tengda Creative Tools,MIT,Create shareable Friend Wrapped 2026 cards and real-time browser AI video sessions with pay-as-you-go credits.
+2026-12-09T01:23:57.524Z,vibeaha_omni_cli,0.1.0,84,Tengda Creative Tools,MIT,"4K browser AI video generation with reference framing control, pay-as-you-go credits, and auto-refunds."
+2026-12-09T01:24:02.215Z,aiads_ugc_cli,0.1.0,87,Tengda Creative Tools,MIT,Generate multi-angle AI UGC video ad hooks and product creatives with never-expiring credit packs.
+2026-12-09T01:30:30.517Z,sky_loom,0.3.0,88,SkyLoom Contributors,MPL-2.0,"CRuby 4.0+ (YJIT), Falcon, Roda, Sequel + PostgreSQL 15+, Phlex 2 + Datastar, Que, OIDC."
