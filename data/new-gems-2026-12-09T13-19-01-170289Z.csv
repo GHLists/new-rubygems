@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-09T12:24:57.022Z,aiads_video_ad_generator,0.1.0,86,AIADS Studio,MIT,"Lightweight Ruby health-check helper for AI video ad hook generation across TikTok, Reels, Shorts, and X with never-expiring pay-as-you-go credits."
+2026-12-09T12:25:02.592Z,aivideochat_zhtw_video_call,0.1.0,88,AI Video Chat Studio,MIT,Lightweight Ruby endpoint monitor for Traditional Chinese 1-on-1 AI voice preview warmup and pay-as-you-go live video calls.
+2026-12-09T12:43:14.539Z,yuuhi,0.1.0,57,Uchio Kondo,MIT,Create virtual HID devices in Ruby using Linux UHID
+2026-12-09T12:50:46.301Z,blacktestscreen,0.1.0,56,Abdullah Mangi,MIT,"A tiny Ruby reference companion for BlackTestScreen (https://blacktestscreen.com/), a free browser-based monitor test. The gem lists the five full-screen test colours (white, black, red, green, blue), what each colour reveals (dead pixels, stuck pixels, backlight bleed, uniformity problems), and a…"
