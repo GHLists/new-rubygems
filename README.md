@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 08:21 UTC
+## Latest list — 2026-12-10 09:22 UTC
 
-New gems created between 2026-12-10 07:20 UTC and 2026-12-10 08:21 UTC.
+New gems created between 2026-12-10 08:21 UTC and 2026-12-10 09:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T08-21-15-055598Z.csv)
+[Full CSV](data/new-gems-2026-12-10T09-22-18-384729Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 07:50:20 | [luroa-skill](https://rubygems.org/gems/luroa-skill) | 0.1.0 | Luroa Studio Contributors | MIT | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
-| 2026-12-10 08:00:11 | [decidim-friendly_captcha](https://rubygems.org/gems/decidim-friendly_captcha) | 0.1.2 | Alexandru Emil Lupu | AGPL-3.0-or-later | Friendly Captcha integration with Decidim. |
-| 2026-12-10 08:04:05 | [luroa-mcp](https://rubygems.org/gems/luroa-mcp) | 0.1.0 | Luroa Studio Contributors | MIT | Unlimited AI video & image generator on paid plans: print-sharp pictures and vi… |
-| 2026-12-10 08:15:19 | [fastlane-plugin-nodecode](https://rubygems.org/gems/fastlane-plugin-nodecode) | 1.0.0 | Foresight Labs | MIT | Fastlane plugin for the Nodecode inference API (Cyber v1, Decide v1) by Foresig… |
-| 2026-12-10 08:15:59 | [freeimagetovideo-shot](https://rubygems.org/gems/freeimagetovideo-shot) | 0.1.0 | Free Image to Video | MIT | Free image to video AI with no daily cap: start with no sign-up, keep going on… |
+| 2026-12-10 08:25:45 | [pbt-sorbet](https://rubygems.org/gems/pbt-sorbet) | 0.1.0 | pbt-sorbet contributors | MIT | Compile Sorbet types into pbt arbitraries. |
+| 2026-12-10 08:30:26 | [battle_training](https://rubygems.org/gems/battle_training) | 0.3.0 | Orquesta Cero | Apache-2.0 | Dependency-free Ruby client for the battle.training REST API. Read rules, ladde… |
+| 2026-12-10 08:43:02 | [zzz](https://rubygems.org/gems/zzz) | 0.0.0 | John Hawthorn | MIT | placeholder |
 
 ## Data source
 

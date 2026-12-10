@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T08:25:45.207Z,pbt-sorbet,0.1.0,90,pbt-sorbet contributors,MIT,Compile Sorbet types into pbt arbitraries.
+2026-12-10T08:30:26.302Z,battle_training,0.3.0,84,Orquesta Cero,Apache-2.0,"Dependency-free Ruby client for the battle.training REST API. Read rules, ladders, bots, matches and replays; create an account and bot; upload JavaScript controller versions and run unrated scrimmages. Includes the v6-fast controller, the historical v5-replay-informed and v1-artillery controllers,…"
+2026-12-10T08:43:02.045Z,zzz,0.0.0,68,John Hawthorn,MIT,placeholder
