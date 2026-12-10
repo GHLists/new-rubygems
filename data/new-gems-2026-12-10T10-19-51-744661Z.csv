@@ -1,0 +1,18 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T09:23:01.544Z,luroa-ffmpeg,0.1.0,89,Luroa Studio,MIT,"Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work."
+2026-12-10T09:23:02.643Z,luroa-pricing,0.1.0,87,Luroa Studio,MIT,"Unlimited AI video & image generator on paid plans: print-sharp pictures and videos that come back with their own sound, and no counter ticking while you work."
+2026-12-10T09:52:39.805Z,tasalio,0.2.1,76,Tasalio,MIT,"The Tasalio SDK for Ruby: a Railtie that hooks Rails.error, Rack middleware, ActiveJob, Solid Queue and Sidekiq, an OTLP logger and a small tracer. No dependencies beyond Ruby's own gems."
+2026-12-10T09:53:52.591Z,floosh,0.1.0,58,Floosh,MIT,"Floosh API client: Meta and TikTok ads through one key, every write through Floosh's write guard."
+2026-12-10T10:06:39.93Z,nene_swap_studio_cli,0.1.0,25,NENE Video,MIT,Lightweight Ruby probe for browser-native AI character swap video workflows.
+2026-12-10T10:06:45.548Z,nene_extender_probe,0.1.0,27,NENE Video,MIT,Lightweight Ruby endpoint check for seamless AI video clip extension.
+2026-12-10T10:06:51.639Z,nene_upscaler_probe,0.1.0,27,NENE Video,MIT,Lightweight Ruby check for browser-native AI video upscaling workflows.
+2026-12-10T10:06:57.37Z,grokvideo_imagine_probe,0.1.0,21,GrokVideo,MIT,Lightweight Ruby readiness check for Grok Imagine browser video studio.
+2026-12-10T10:07:03.947Z,grokvideo_i2v_cli,0.1.0,27,GrokVideo,MIT,Lightweight Ruby probe for browser-native image-to-video synthesis.
+2026-12-10T10:07:09.244Z,grokvideo_motion_probe,0.1.0,30,GrokVideo,MIT,Lightweight Ruby probe for browser AI motion graphics generation.
+2026-12-10T10:07:14.27Z,aivideochat_home_probe,0.1.0,21,AI Video Chat,MIT,Lightweight Ruby latency probe for SFW 1-on-1 browser AI video chat.
+2026-12-10T10:07:18.89Z,aivideochat_polybuzz_probe,0.1.0,29,AI Video Chat,MIT,Lightweight Ruby endpoint check for SFW AI video chat alternative guide.
+2026-12-10T10:07:23.572Z,aivideochat_crushon_probe,0.1.0,27,AI Video Chat,MIT,Lightweight Ruby endpoint check for SFW pay-as-you-go AI video chat.
+2026-12-10T10:07:28.315Z,vibeaha_avatar_probe,0.1.0,20,VibeAha,MIT,Lightweight Ruby probe for browser-native talking avatar video generation.
+2026-12-10T10:07:33.18Z,vibeaha_dance_probe,0.1.0,19,VibeAha,MIT,Lightweight Ruby endpoint probe for browser-native AI dance video templates.
+2026-12-10T10:07:37.98Z,aiads_arcads_alt_probe,0.1.0,26,AIADS,MIT,Lightweight Ruby probe for pay-as-you-go AI UGC video ad production.
+2026-12-10T10:15:38.318Z,mailsfit,0.1.0,0,mails.fit,MIT,"Ruby client for the mails.fit email verification API. Verify email addresses in real time or clean email lists in bulk with SMTP mailbox checks and catch-all, disposable and role-account detection; find email addresses with the email finder and domain search; run DNS, SPF, DKIM, DMARC and blacklist…"
