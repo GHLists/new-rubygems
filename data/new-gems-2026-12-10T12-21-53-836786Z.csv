@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T11:35:47.707Z,aiads_zeely_alt_probe,0.1.0,79,AIADS,MIT,Lightweight Ruby endpoint check for pay-as-you-go AI video ad creation.
+2026-12-10T11:35:53.313Z,nene_ltx_alt_probe,0.1.0,89,NENE Video,MIT,Lightweight Ruby endpoint check for browser-native AI storyboard and video studio.
+2026-12-10T11:51:08.504Z,nene_pictory_alt_probe,0.1.0,61,NENE Video,MIT,Lightweight Ruby endpoint check for pay-as-you-go AI video creation without subscriptions.
+2026-12-10T11:51:37.535Z,ElasticEmailInbox,1.0.0,69,ElasticEmail,MIT,"The Ruby library for the Elastic Email Inbox API: read and send conversations, manage inboxes, tags, domains and webhooks, and stream events."
+2026-12-10T11:55:33.151Z,aiads_synthesia_alt_probe,0.1.0,58,AIADS,MIT,Lightweight Ruby endpoint check for pay-as-you-go AI presenter and video ad creation.
+2026-12-10T11:55:38.215Z,aiads_invideo_alt_probe,0.1.0,66,AIADS,MIT,Lightweight Ruby endpoint check for browser-native AI video ad generation.
+2026-12-10T12:09:34.296Z,reactiv-cli,1.16.0,18,Captive Studio,MIT,"Logs, console, one-off, bases de données et état des apps déployées sur la plateforme Reactiv."
