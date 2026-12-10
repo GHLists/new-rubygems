@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T00:33:10.721Z,db2rclone,0.1.0,118,Maikel Linke,MIT,"A spiritual successor to db2fog. Dumps MySQL/MariaDB or PostgreSQL databases and ships the compressed dump to any rclone-supported storage backend (S3, Swift/Rackspace, B2, GCS, ...). No runtime gem dependencies — only the rclone binary. Ships rake tasks for backup, list, prune (retention policy),…"
+2026-12-10T00:49:15.531Z,17track,2.4.0,55,17TRACK,MIT,"Official 17TRACK API SDK covering Tracking API v2.4 (3,645+ carriers) and Air Cargo API 2.0 (IATA AWB)."
