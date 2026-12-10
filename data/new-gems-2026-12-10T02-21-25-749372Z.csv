@@ -1,0 +1,14 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T01:41:20.984Z,ErisRubyBackend,1.0.0,51,theflumphlord,AGPL-3.0-or-later,"a backend for my project eris. it is a chat platform like discord, open source and mainly based in picotron"
+2026-12-10T02:04:43.733Z,mcnos_ai_seo_tools,0.1.0,3,MCNOS,MIT,Lightweight Ruby endpoint & schema probe for the 14 AI SEO tools 2026 comparison guide.
+2026-12-10T02:04:48.643Z,mcnos_seo_vs_agency,0.1.0,5,MCNOS,MIT,Lightweight Ruby readiness probe for the 2026 SEO agent vs SEO agency cost and turnaround benchmark.
+2026-12-10T02:04:53.6Z,mcnos_seo_agent_cost,0.1.0,7,MCNOS,MIT,"Lightweight Ruby probe for 2026 SEO agent per-page cost math across BYOK, subscriptions, and credit packs."
+2026-12-10T02:04:58.349Z,mcnos_what_is_seo_agent,0.1.0,8,MCNOS,MIT,Lightweight Ruby endpoint check for the 7-step AI SEO agent execution workflow guide.
+2026-12-10T02:07:02.166Z,nene_saas_video_cli,0.1.0,0,NENE Video,MIT,Lightweight Ruby endpoint probe for browser-native 60fps SaaS launch videos and motion graphics.
+2026-12-10T02:07:06.693Z,grokvideo_viggle_remake,0.1.0,0,GrokVideo,MIT,Lightweight Ruby probe for browser-native character motion remake and transfer workflows.
+2026-12-10T02:07:11.279Z,grokvideo_demo_maker,0.1.0,0,GrokVideo,MIT,Lightweight Ruby health check for browser-native AI product demo video creation.
+2026-12-10T02:07:15.723Z,grokvideo_kling_flash,0.1.0,0,GrokVideo,MIT,Lightweight Ruby endpoint check for fast image-to-video generation with native audio.
+2026-12-10T02:07:20.124Z,videochat_live_probe,0.1.0,0,VideoChat,MIT,Lightweight Ruby TLS/HTTP probe for real-time interactive browser AI video chat.
+2026-12-10T02:07:24.544Z,videochat_pricing_cli,0.1.0,0,VideoChat,MIT,Lightweight Ruby helper for checking transparent pay-as-you-go video chat credit packs.
+2026-12-10T02:07:28.961Z,aiads_benchmarks_cli,0.1.0,0,AIADS,MIT,Lightweight Ruby endpoint monitor for browser-native AI video ad creative benchmarks.
+2026-12-10T02:07:33.321Z,aivideochat_call_probe,0.1.0,0,AI Video Chat,MIT,Lightweight Ruby probe for real-time 1-on-1 browser AI video calls.
