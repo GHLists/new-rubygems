@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-09 23:19 UTC
+## Latest list — 2026-12-10 00:20 UTC
 
-New gems created between 2026-12-09 22:19 UTC and 2026-12-09 23:19 UTC.
+New gems created between 2026-12-09 23:19 UTC and 2026-12-10 00:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-09T23-19-29-051784Z.csv)
+[Full CSV](data/new-gems-2026-12-10T00-20-09-194195Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-09 22:50:05 | [cortad](https://rubygems.org/gems/cortad) | 1.0.0 | Cortad | Nonstandard | Watches the HTTP traffic of a Ruby app: each request it serves, every model cal… |
-| 2026-12-09 22:59:24 | [decidim-ephemeral_participation](https://rubygems.org/gems/decidim-ephemeral_participation) | 0.0.11 | Ivan Vergés |  | A decidim module that allows users to participate without registration. |
+| 2026-12-09 23:25:32 | [mt-console](https://rubygems.org/gems/mt-console) | 0.0.0 | Modern Treasury | Nonstandard | Placeholder gem reserving the mt-console name for Modern Treasury. This gem int… |
 
 ## Data source
 
