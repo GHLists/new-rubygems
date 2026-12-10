@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 14:22 UTC
+## Latest list — 2026-12-10 15:20 UTC
 
-New gems created between 2026-12-10 13:20 UTC and 2026-12-10 14:22 UTC.
+New gems created between 2026-12-10 14:22 UTC and 2026-12-10 15:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T14-22-08-008213Z.csv)
+[Full CSV](data/new-gems-2026-12-10T15-20-24-824984Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 13:26:31 | [reactiv-cli](https://rubygems.org/gems/reactiv-cli) | 1.16.1 | Captive Studio | MIT | Logs, console, one-off, bases de données et état des apps déployées sur la plat… |
-| 2026-12-10 13:27:54 | [hellostake_com](https://rubygems.org/gems/hellostake_com) | 0.5.0 | thoran | MIT | Retrieve Stake's API session token by logging into its web trading platform wit… |
-| 2026-12-10 14:18:56 | [sudovm](https://rubygems.org/gems/sudovm) | 0.0.1 | sudovm | Apache-2.0 | This name is reserved for the sudovm Ruby SDK. The first real release is coming… |
+| 2026-12-10 14:55:25 | [webtranslateit-sdk](https://rubygems.org/gems/webtranslateit-sdk) | 0.2.0 | WebTranslateIt | MIT | Client for the WebTranslateIt REST API v2, generated from its OpenAPI contract,… |
+| 2026-12-10 14:57:47 | [Vexora](https://rubygems.org/gems/Vexora) | 0.1.0 | 哪吒网络安全的钟智强 | MIT | Vexora is a modular reconnaissance console and Model Context Protocol (MCP) ser… |
 
 ## Data source
 
