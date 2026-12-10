@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T16:34:41.067Z,withheld,0.0.1,63,Windrush Labs,MIT,"Withheld is a mountable Rails engine for redacting PDFs. An agent or a person marks what to remove, a person reviews it, and Withheld rebuilds the document from page images with the redactions painted into the pixels."
+2026-12-10T16:46:35.351Z,amber.rb,0.3.0,53,thoran,MIT,"A Ruby client for Amber's API: a customer's sites, with their channels, and the current prices at a site, as objects."
+2026-12-10T17:09:36.592Z,gitlab-database-upgrade_estimate,0.0.0,6,GitLab,MIT,This version only reserves the name. Requiring it raises an error.
