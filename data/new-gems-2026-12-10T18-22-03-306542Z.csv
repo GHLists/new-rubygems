@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T17:30:07.943Z,amber.rb,0.3.1,126,thoran,MIT,"A Ruby client for Amber's API: a customer's sites, with their channels, and the current prices at a site, as objects."
+2026-12-10T18:02:15.349Z,hellostake_com,0.6.0,61,thoran,MIT,"Retrieve Stake's API session token by logging into its web trading platform with an email address, password and OTP, via Selenium WebDriver."
