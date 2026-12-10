@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T22:36:38.806Z,solidus_numeral,0.1.0,71,Numeral,MIT,"Official Numeral (numeralhq.com) extension for Solidus. Provides live tax calculation at checkout via Numeral's tax engine, records completed orders to Numeral's transaction ledger for filing, and reports refunds and cancellations."
+2026-12-10T22:37:09.72Z,espinel,0.1.0,66,Yuhei Okazaki,MIT,"The espinel command creates a project (a main.rb), builds it into firmware in the espinel Docker image (ESP-IDF plus the Spinel AOT compiler), runs it under QEMU, and writes it to a board over USB from the host."
+2026-12-10T22:44:38.492Z,manteq,0.1.0,57,Wareed,MIT,Official Ruby SDK for Manteq by Wareed
+2026-12-10T22:46:38.666Z,skir-rpc,0.1.0,57,Gepheum,MIT,Standalone HTTP/2 + HTTP/1.1 RpcServer and multiplexed HTTP/2 StreamingRpcClient for Skir.
