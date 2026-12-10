@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T03:33:43.928Z,db2rclone,0.2.0,81,Maikel Linke,MIT,"A spiritual successor to db2fog. Dumps MySQL/MariaDB or PostgreSQL databases and ships the compressed dump to any rclone-supported storage backend (S3, Swift/Rackspace, B2, GCS, ...). No runtime gem dependencies — only the rclone binary. Ships rake tasks for backup, list, prune (retention policy),…"

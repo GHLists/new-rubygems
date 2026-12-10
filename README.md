@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 03:21 UTC
+## Latest list — 2026-12-10 04:18 UTC
 
-New gems created between 2026-12-10 02:21 UTC and 2026-12-10 03:21 UTC.
+New gems created between 2026-12-10 03:21 UTC and 2026-12-10 04:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T03-21-22-410639Z.csv)
+[Full CSV](data/new-gems-2026-12-10T04-18-45-657031Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 02:58:04 | [battle_training](https://rubygems.org/gems/battle_training) | 0.2.0 | Orquesta Cero | Apache-2.0 | Dependency-free Ruby client for the battle.training REST API. Read rules, ladde… |
+| 2026-12-10 03:33:43 | [db2rclone](https://rubygems.org/gems/db2rclone) | 0.2.0 | Maikel Linke | MIT | A spiritual successor to db2fog. Dumps MySQL/MariaDB or PostgreSQL databases an… |
 
 ## Data source
 
