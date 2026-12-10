@@ -9,21 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 12:21 UTC
+## Latest list — 2026-12-10 13:20 UTC
 
-New gems created between 2026-12-10 11:19 UTC and 2026-12-10 12:21 UTC.
+New gems created between 2026-12-10 12:21 UTC and 2026-12-10 13:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T12-21-53-836786Z.csv)
+[Full CSV](data/new-gems-2026-12-10T13-20-39-237429Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 11:35:47 | [aiads_zeely_alt_probe](https://rubygems.org/gems/aiads_zeely_alt_probe) | 0.1.0 | AIADS | MIT | Lightweight Ruby endpoint check for pay-as-you-go AI video ad creation. |
-| 2026-12-10 11:35:53 | [nene_ltx_alt_probe](https://rubygems.org/gems/nene_ltx_alt_probe) | 0.1.0 | NENE Video | MIT | Lightweight Ruby endpoint check for browser-native AI storyboard and video stud… |
-| 2026-12-10 11:51:08 | [nene_pictory_alt_probe](https://rubygems.org/gems/nene_pictory_alt_probe) | 0.1.0 | NENE Video | MIT | Lightweight Ruby endpoint check for pay-as-you-go AI video creation without sub… |
-| 2026-12-10 11:51:37 | [ElasticEmailInbox](https://rubygems.org/gems/ElasticEmailInbox) | 1.0.0 | ElasticEmail | MIT | The Ruby library for the Elastic Email Inbox API: read and send conversations,… |
-| 2026-12-10 11:55:33 | [aiads_synthesia_alt_probe](https://rubygems.org/gems/aiads_synthesia_alt_probe) | 0.1.0 | AIADS | MIT | Lightweight Ruby endpoint check for pay-as-you-go AI presenter and video ad cre… |
-| 2026-12-10 11:55:38 | [aiads_invideo_alt_probe](https://rubygems.org/gems/aiads_invideo_alt_probe) | 0.1.0 | AIADS | MIT | Lightweight Ruby endpoint check for browser-native AI video ad generation. |
-| 2026-12-10 12:09:34 | [reactiv-cli](https://rubygems.org/gems/reactiv-cli) | 1.16.0 | Captive Studio | MIT | Logs, console, one-off, bases de données et état des apps déployées sur la plat… |
+| 2026-12-10 13:18:03 | [hellostake_com](https://rubygems.org/gems/hellostake_com) | 0.4.0 | thoran | MIT | Retrieve Stake's API session token by logging into its web trading platform wit… |
+| 2026-12-10 13:20:31 | [rails_credentials_web](https://rubygems.org/gems/rails_credentials_web) | 0.1.1 | Deepak Mahakale | MIT | Mountable Rails engine that lists, reveals, adds and edits secrets in config/cr… |
 
 ## Data source
 
