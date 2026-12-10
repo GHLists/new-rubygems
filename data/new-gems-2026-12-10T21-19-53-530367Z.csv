@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T20:22:01.025Z,vagrant-openvox,0.1.0,78,Joaquin Menchaca,MIT,"Provisions Vagrant machines with OpenVox, the community fork of Puppet. Offers openvox_apply and openvox_agent provisioners that mirror Vagrant's built-in puppet and puppet_server provisioners, and installs OpenVox on the guest from the Vox Pupuli package repositories when it is missing."
+2026-12-10T21:00:03.344Z,words-data-oewn,2025.1.0,38,Roja Buck,CC-BY-4.0; WordNet,"The WordNet 2025 edition's data files, ready to read, with the sense tag counts Princeton WordNet 3.0 holds for its senses carried across by sense key. Installing it beside the words gem means no download and no zip reader."
+2026-12-10T21:15:45.956Z,workos-workload-identity-aws,0.1.0,0,WorkOS,MIT,"Fetches an AWS identity token from STS (GetWebIdentityToken) for the WorkOS SDK to exchange, so a workload on AWS can call the WorkOS API without a stored API key."
