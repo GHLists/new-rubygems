@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T05:41:24.667Z,cortad,1.1.0,76,Cortad,Nonstandard,"Watches the HTTP traffic of a Ruby app: each request it serves, every model call made while answering, who asked and what they received. Nothing is changed in the app."
+2026-12-10T05:53:32.55Z,foreman-harness,0.1.0,18,Joe Gaudet,MIT,"The Ruby core of Foreman: the protocol, the JSON:API resources and the Dovetail bridge, for Rack."
+2026-12-10T05:53:37.051Z,foreman-rails,0.1.0,14,Joe Gaudet,MIT,"The Rails engine of Foreman: the JSON:API on ActiveRecord, the session events over ActionCable through Dovetail, and a Pundit-style policy hook."
