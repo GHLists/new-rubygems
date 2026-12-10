@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 19:20 UTC
+## Latest list — 2026-12-10 20:20 UTC
 
-New gems created between 2026-12-10 18:22 UTC and 2026-12-10 19:20 UTC.
+New gems created between 2026-12-10 19:20 UTC and 2026-12-10 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T19-20-57-631251Z.csv)
+[Full CSV](data/new-gems-2026-12-10T20-20-35-072942Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 18:37:58 | [inertia_table](https://rubygems.org/gems/inertia_table) | 0.1.1 | Cole Robertson | MIT | Server-driven data tables for Rails and Inertia.js (pairs with inertia-table-re… |
-| 2026-12-10 19:09:22 | [ca_vehicle_sales_tax](https://rubygems.org/gems/ca_vehicle_sales_tax) | 0.1.0 | Irvine Used Cars | MIT | Look up the combined sales or use tax rate for a vehicle registered anywhere in… |
+| 2026-12-10 19:37:34 | [bard-cli](https://rubygems.org/gems/bard-cli) | 0.0.1 | Micah Geisel | MIT | Reserved name. This gem is empty, and the real bard-cli isn't published here. |
 
 ## Data source
 
