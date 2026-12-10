@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 04:18 UTC
+## Latest list — 2026-12-10 05:21 UTC
 
-New gems created between 2026-12-10 03:21 UTC and 2026-12-10 04:18 UTC.
+New gems created between 2026-12-10 04:18 UTC and 2026-12-10 05:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T04-18-45-657031Z.csv)
+[Full CSV](data/new-gems-2026-12-10T05-21-46-721364Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 03:33:43 | [db2rclone](https://rubygems.org/gems/db2rclone) | 0.2.0 | Maikel Linke | MIT | A spiritual successor to db2fog. Dumps MySQL/MariaDB or PostgreSQL databases an… |
+| 2026-12-10 04:59:19 | [ErisRubyBackend](https://rubygems.org/gems/ErisRubyBackend) | 1.0.1 | theflumphlord | AGPL-3.0-or-later | a backend for my project eris. it is a chat platform like discord, open source… |
 
 ## Data source
 
