@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T21:27:42.599Z,freecad-rb,0.1.0,82,Yuhei Okazaki,MIT,"Solid modeling on OpenCASCADE (the kernel FreeCAD uses) from Ruby: primitives, booleans, STL export, and .FCStd documents that FreeCAD opens, without FreeCAD itself."

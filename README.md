@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 21:19 UTC
+## Latest list — 2026-12-10 22:20 UTC
 
-New gems created between 2026-12-10 20:20 UTC and 2026-12-10 21:19 UTC.
+New gems created between 2026-12-10 21:19 UTC and 2026-12-10 22:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T21-19-53-530367Z.csv)
+[Full CSV](data/new-gems-2026-12-10T22-20-10-799094Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 20:22:01 | [vagrant-openvox](https://rubygems.org/gems/vagrant-openvox) | 0.1.0 | Joaquin Menchaca | MIT | Provisions Vagrant machines with OpenVox, the community fork of Puppet. Offers… |
-| 2026-12-10 21:00:03 | [words-data-oewn](https://rubygems.org/gems/words-data-oewn) | 2025.1.0 | Roja Buck | CC-BY-4.0; WordNet | The WordNet 2025 edition's data files, ready to read, with the sense tag counts… |
-| 2026-12-10 21:15:45 | [workos-workload-identity-aws](https://rubygems.org/gems/workos-workload-identity-aws) | 0.1.0 | WorkOS | MIT | Fetches an AWS identity token from STS (GetWebIdentityToken) for the WorkOS SDK… |
+| 2026-12-10 21:27:42 | [freecad-rb](https://rubygems.org/gems/freecad-rb) | 0.1.0 | Yuhei Okazaki | MIT | Solid modeling on OpenCASCADE (the kernel FreeCAD uses) from Ruby: primitives,… |
 
 ## Data source
 
