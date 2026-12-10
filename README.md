@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 06:19 UTC
+## Latest list — 2026-12-10 07:20 UTC
 
-New gems created between 2026-12-10 05:21 UTC and 2026-12-10 06:19 UTC.
+New gems created between 2026-12-10 06:19 UTC and 2026-12-10 07:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T06-19-53-358825Z.csv)
+[Full CSV](data/new-gems-2026-12-10T07-20-57-539278Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 05:41:24 | [cortad](https://rubygems.org/gems/cortad) | 1.1.0 | Cortad | Nonstandard | Watches the HTTP traffic of a Ruby app: each request it serves, every model cal… |
-| 2026-12-10 05:53:32 | [foreman-harness](https://rubygems.org/gems/foreman-harness) | 0.1.0 | Joe Gaudet | MIT | The Ruby core of Foreman: the protocol, the JSON:API resources and the Dovetail… |
-| 2026-12-10 05:53:37 | [foreman-rails](https://rubygems.org/gems/foreman-rails) | 0.1.0 | Joe Gaudet | MIT | The Rails engine of Foreman: the JSON:API on ActiveRecord, the session events o… |
+| 2026-12-10 06:48:35 | [inertia_table](https://rubygems.org/gems/inertia_table) | 0.1.0 | Cole Robertson | MIT | Server-driven data tables for Rails and Inertia.js (pairs with inertia-table-re… |
 
 ## Data source
 

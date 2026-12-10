@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T06:48:35.856Z,inertia_table,0.1.0,54,Cole Robertson,MIT,"Server-driven data tables for Rails and Inertia.js (pairs with inertia-table-react). Includes ActiveRecord query builder, relationship sorting/filtering, power search syntax, multi-column sorting, inline editing, row & bulk actions with forms, expandable rows, footer aggregates, CSV/XLSX/PDF export…"
