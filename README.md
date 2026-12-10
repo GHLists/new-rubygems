@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 18:22 UTC
+## Latest list — 2026-12-10 19:20 UTC
 
-New gems created between 2026-12-10 17:21 UTC and 2026-12-10 18:22 UTC.
+New gems created between 2026-12-10 18:22 UTC and 2026-12-10 19:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T18-22-03-306542Z.csv)
+[Full CSV](data/new-gems-2026-12-10T19-20-57-631251Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 17:30:07 | [amber.rb](https://rubygems.org/gems/amber.rb) | 0.3.1 | thoran | MIT | A Ruby client for Amber's API: a customer's sites, with their channels, and the… |
-| 2026-12-10 18:02:15 | [hellostake_com](https://rubygems.org/gems/hellostake_com) | 0.6.0 | thoran | MIT | Retrieve Stake's API session token by logging into its web trading platform wit… |
+| 2026-12-10 18:37:58 | [inertia_table](https://rubygems.org/gems/inertia_table) | 0.1.1 | Cole Robertson | MIT | Server-driven data tables for Rails and Inertia.js (pairs with inertia-table-re… |
+| 2026-12-10 19:09:22 | [ca_vehicle_sales_tax](https://rubygems.org/gems/ca_vehicle_sales_tax) | 0.1.0 | Irvine Used Cars | MIT | Look up the combined sales or use tax rate for a vehicle registered anywhere in… |
 
 ## Data source
 
