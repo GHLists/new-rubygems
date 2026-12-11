@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T06:07:40.831Z,ravasta,0.1.0,6,Ravasta,MIT,"Send email, read events and usage, manage domains and webhooks, and verify webhook signatures with the Ravasta developer API. Standard library only."
