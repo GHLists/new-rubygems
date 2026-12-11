@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 02:19 UTC
+## Latest list — 2026-12-11 04:21 UTC
 
-New gems created between 2026-12-11 01:20 UTC and 2026-12-11 02:19 UTC.
+New gems created between 2026-12-11 03:21 UTC and 2026-12-11 04:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T02-19-16-600073Z.csv)
+[Full CSV](data/new-gems-2026-12-11T04-21-30-114601Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 01:48:08 | [aauth](https://rubygems.org/gems/aauth) | 0.1.0 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access verifier for bodyless HTTPS GET… |
+| 2026-12-11 03:58:58 | [ferrox](https://rubygems.org/gems/ferrox) | 0.1.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 web server powered by Rust (mio + ht… |
 
 ## Data source
 

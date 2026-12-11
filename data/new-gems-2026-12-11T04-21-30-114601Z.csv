@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T03:58:58.452Z,ferrox,0.1.0,64,Lawrence Lin,MIT,"Ferrox is a Ruby 4.0+ Ractor-native Rack 3 web server powered by Rust (mio + httparse + rustls + mimalloc), featuring a built-in per-Ractor Fiber Scheduler, incremental chunked response streaming, Unix domain sockets, native TLS termination, bounded queue/timeout hardening, CLI/Configuration DSL, R…"
