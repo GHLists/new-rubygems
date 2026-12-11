@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T22:12:50.1Z,knife-socket,0.1.0,0,Roland Moriz,Apache-2.0,"Replaces knife-bastion: one SSH master keeps a SOCKS5 listener on a unix domain socket, and Chef::HTTP talks through it. No TCP port, no process-global socket state."
