@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 11:21 UTC
+## Latest list — 2026-12-11 12:21 UTC
 
-New gems created between 2026-12-11 10:19 UTC and 2026-12-11 11:21 UTC.
+New gems created between 2026-12-11 11:21 UTC and 2026-12-11 12:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T11-21-29-275418Z.csv)
+[Full CSV](data/new-gems-2026-12-11T12-21-15-365053Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 10:29:05 | [livepepper_job_framework](https://rubygems.org/gems/livepepper_job_framework) | 0.0.0 | LivePepper | Nonstandard | Placeholder published for security reasons. This name belongs to a private gem… |
-| 2026-12-11 11:00:38 | [railscan](https://rubygems.org/gems/railscan) | 0.1.0 | meganemura | MIT | Read a booted Rails app's models, write RBS that names every column and associa… |
+| 2026-12-11 11:50:17 | [tidemark](https://rubygems.org/gems/tidemark) | 0.1.0 | meganemura | MIT | Keep what each version of a Rails app writes to its queues, cache and cookies,… |
+| 2026-12-11 11:52:06 | [forb](https://rubygems.org/gems/forb) | 0.0.1 | Vladimir Dementyev | MIT | TLA formal verificattion with Ruby |
+| 2026-12-11 12:01:55 | [sigtap](https://rubygems.org/gems/sigtap) | 0.1.0 | meganemura | MIT | Check real calls against RBS signatures while the code runs to its end: traces… |
 
 ## Data source
 

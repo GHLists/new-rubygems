@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T11:50:17.515Z,tidemark,0.1.0,0,meganemura,MIT,"Keep what each version of a Rails app writes to its queues, cache and cookies, and check that the next version still reads it"
+2026-12-11T11:52:06.107Z,forb,0.0.1,0,Vladimir Dementyev,MIT,TLA formal verificattion with Ruby
+2026-12-11T12:01:55.208Z,sigtap,0.1.0,0,meganemura,MIT,Check real calls against RBS signatures while the code runs to its end: traces with sampling and one report
