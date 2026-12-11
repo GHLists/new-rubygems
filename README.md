@@ -9,18 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 00:19 UTC
+## Latest list — 2026-12-11 01:20 UTC
 
-New gems created between 2026-12-10 23:19 UTC and 2026-12-11 00:19 UTC.
+New gems created between 2026-12-11 00:19 UTC and 2026-12-11 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T00-19-54-429348Z.csv)
+[Full CSV](data/new-gems-2026-12-11T01-20-20-746704Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 23:20:59 | [oxium](https://rubygems.org/gems/oxium) | 0.0.1 | linyiru | MIT; Apache-2.0 | Oxium is an agent-native HTTP server with native HTTP/3 support. Early developm… |
-| 2026-12-10 23:21:01 | [oxion](https://rubygems.org/gems/oxion) | 0.0.1 | linyiru | MIT; Apache-2.0 | Oxion is an agent-native HTTP server with native HTTP/3 support. Early developm… |
-| 2026-12-10 23:29:16 | [ferrox](https://rubygems.org/gems/ferrox) | 0.0.1 | Lawrence Lin | MIT | Ferrox is an experimental Ruby 4.0+ Ractor-native Rack 3 web server powered by… |
-| 2026-12-10 23:48:19 | [isent](https://rubygems.org/gems/isent) | 1.0.0 | isent | MIT | Send email, manage domains, contacts, broadcasts and templates, and verify webh… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
 
 ## Data source
 
