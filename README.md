@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 13:18 UTC
+## Latest list — 2026-12-11 14:19 UTC
 
-New gems created between 2026-12-11 12:21 UTC and 2026-12-11 13:18 UTC.
+New gems created between 2026-12-11 13:18 UTC and 2026-12-11 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T13-18-45-417064Z.csv)
+[Full CSV](data/new-gems-2026-12-11T14-19-15-783748Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 12:46:17 | [tabel](https://rubygems.org/gems/tabel) | 0.2.0 | Defiant | MIT | A ViewComponent library for responsive, status-aware tables with action strips. |
+| 2026-12-11 13:52:37 | [aauth](https://rubygems.org/gems/aauth) | 0.2.0 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access verifier for bodyless HTTPS GET… |
 
 ## Data source
 
