@@ -9,23 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 07:21 UTC
+## Latest list — 2026-12-11 08:19 UTC
 
-New gems created between 2026-12-11 06:21 UTC and 2026-12-11 07:21 UTC.
+New gems created between 2026-12-11 07:21 UTC and 2026-12-11 08:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T07-21-31-009842Z.csv)
+[Full CSV](data/new-gems-2026-12-11T08-19-45-443513Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 06:22:48 | [vagrant-cinc](https://rubygems.org/gems/vagrant-cinc) | 0.1.0 | Joaquin Menchaca | MIT | Adds cinc_zero and cinc_client provisioners to Vagrant. They accept the same op… |
-| 2026-12-11 06:30:06 | [openrtm-aist](https://rubygems.org/gems/openrtm-aist) | 0.1.0 | rustorb contributors | MIT; Apache-2.0 | RT components (RTCs) written in Ruby, run by OpenRTM-aist (C++) through librtmc… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
-| 2026-12-11 07:01:00 | [ferrox](https://rubygems.org/gems/ferrox) | 0.2.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
+| 2026-12-11 07:46:01 | [oisigma-drawdown](https://rubygems.org/gems/oisigma-drawdown) | 0.1.0 | Oisigma Research | MIT | Descriptive completed-episode drawdown severity histogram, depth percentiles, a… |
+| 2026-12-11 08:14:14 | [stencil-print-calibration](https://rubygems.org/gems/stencil-print-calibration) | 0.1.0 | airobushotpot | MIT | Calculate a corrected stencil print size from a measured calibration ruler. |
 
 ## Data source
 
