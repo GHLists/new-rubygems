@@ -9,16 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 15:21 UTC
+## Latest list — 2026-12-11 16:19 UTC
 
-New gems created between 2026-12-11 14:19 UTC and 2026-12-11 15:21 UTC.
+New gems created between 2026-12-11 15:21 UTC and 2026-12-11 16:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T15-21-03-687589Z.csv)
+[Full CSV](data/new-gems-2026-12-11T16-19-05-449017Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 14:36:17 | [japanese_polish_dictionary](https://rubygems.org/gems/japanese_polish_dictionary) | 0.1.0 | JapanesePolishDictionary cont… | GPL-3.0-or-later | Build, update, and query an SQLite index of JaponskiSlownik data, preserving re… |
-| 2026-12-11 15:12:36 | [stream-agents](https://rubygems.org/gems/stream-agents) | 0.1.0 | Stream | Apache-2.0 | Configure agents, open sessions, answer inbound calls and messages, place outbo… |
+| 2026-12-11 15:43:34 | [prawnwire](https://rubygems.org/gems/prawnwire) | 0.1.0 | Prawnwire | MIT | No runtime dependencies. Send email, read activity, manage contacts, agent mail… |
+| 2026-12-11 15:48:06 | [masks-client](https://rubygems.org/gems/masks-client) | 0.17.0 | the masks authors | MIT | Discovery, PKCE authorization, token exchange, and token verification against a… |
+| 2026-12-11 15:55:38 | [ruby-pdb](https://rubygems.org/gems/ruby-pdb) | 0.1.0 | Brice Videau | BSD-2-Clause | Parses Microsoft MSF v7.00 containers and PDB streams (Info, /names, TPI/IPI, D… |
+| 2026-12-11 16:10:22 | [scrapebeaver](https://rubygems.org/gems/scrapebeaver) | 0.2.0 | ScrapeBeaver | MIT | Google Search, News, Images, Videos and AI Overview results as JSON, and ChatGP… |
 
 ## Data source
 
