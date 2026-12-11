@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 14:19 UTC
+## Latest list — 2026-12-11 15:21 UTC
 
-New gems created between 2026-12-11 13:18 UTC and 2026-12-11 14:19 UTC.
+New gems created between 2026-12-11 14:19 UTC and 2026-12-11 15:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T14-19-15-783748Z.csv)
+[Full CSV](data/new-gems-2026-12-11T15-21-03-687589Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 13:52:37 | [aauth](https://rubygems.org/gems/aauth) | 0.2.0 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access verifier for bodyless HTTPS GET… |
+| 2026-12-11 14:36:17 | [japanese_polish_dictionary](https://rubygems.org/gems/japanese_polish_dictionary) | 0.1.0 | JapanesePolishDictionary cont… | GPL-3.0-or-later | Build, update, and query an SQLite index of JaponskiSlownik data, preserving re… |
+| 2026-12-11 15:12:36 | [stream-agents](https://rubygems.org/gems/stream-agents) | 0.1.0 | Stream | Apache-2.0 | Configure agents, open sessions, answer inbound calls and messages, place outbo… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T14:36:17.272Z,japanese_polish_dictionary,0.1.0,0,JapanesePolishDictionary contributors,GPL-3.0-or-later,"Build, update, and query an SQLite index of JaponskiSlownik data, preserving readings, senses, restrictions, and provenance."
+2026-12-11T15:12:36.406Z,stream-agents,0.1.0,0,Stream,Apache-2.0,"Configure agents, open sessions, answer inbound calls and messages, place outbound calls and sync agent folders against Stream's agents backend."
