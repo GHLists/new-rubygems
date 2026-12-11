@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 08:19 UTC
+## Latest list — 2026-12-11 09:18 UTC
 
-New gems created between 2026-12-11 07:21 UTC and 2026-12-11 08:19 UTC.
+New gems created between 2026-12-11 08:19 UTC and 2026-12-11 09:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T08-19-45-443513Z.csv)
+[Full CSV](data/new-gems-2026-12-11T09-18-55-717912Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 07:46:01 | [oisigma-drawdown](https://rubygems.org/gems/oisigma-drawdown) | 0.1.0 | Oisigma Research | MIT | Descriptive completed-episode drawdown severity histogram, depth percentiles, a… |
-| 2026-12-11 08:14:14 | [stencil-print-calibration](https://rubygems.org/gems/stencil-print-calibration) | 0.1.0 | airobushotpot | MIT | Calculate a corrected stencil print size from a measured calibration ruler. |
+| 2026-12-11 08:33:08 | [aauth](https://rubygems.org/gems/aauth) | 0.1.1 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access verifier for bodyless HTTPS GET… |
 
 ## Data source
 
