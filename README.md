@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-10 23:19 UTC
+## Latest list — 2026-12-11 00:19 UTC
 
-New gems created between 2026-12-10 22:20 UTC and 2026-12-10 23:19 UTC.
+New gems created between 2026-12-10 23:19 UTC and 2026-12-11 00:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-10T23-19-47-605726Z.csv)
+[Full CSV](data/new-gems-2026-12-11T00-19-54-429348Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-10 22:36:38 | [solidus_numeral](https://rubygems.org/gems/solidus_numeral) | 0.1.0 | Numeral | MIT | Official Numeral (numeralhq.com) extension for Solidus. Provides live tax calcu… |
-| 2026-12-10 22:37:09 | [espinel](https://rubygems.org/gems/espinel) | 0.1.0 | Yuhei Okazaki | MIT | The espinel command creates a project (a main.rb), builds it into firmware in t… |
-| 2026-12-10 22:44:38 | [manteq](https://rubygems.org/gems/manteq) | 0.1.0 | Wareed | MIT | Official Ruby SDK for Manteq by Wareed |
-| 2026-12-10 22:46:38 | [skir-rpc](https://rubygems.org/gems/skir-rpc) | 0.1.0 | Gepheum | MIT | Standalone HTTP/2 + HTTP/1.1 RpcServer and multiplexed HTTP/2 StreamingRpcClien… |
+| 2026-12-10 23:20:59 | [oxium](https://rubygems.org/gems/oxium) | 0.0.1 | linyiru | MIT; Apache-2.0 | Oxium is an agent-native HTTP server with native HTTP/3 support. Early developm… |
+| 2026-12-10 23:21:01 | [oxion](https://rubygems.org/gems/oxion) | 0.0.1 | linyiru | MIT; Apache-2.0 | Oxion is an agent-native HTTP server with native HTTP/3 support. Early developm… |
+| 2026-12-10 23:29:16 | [ferrox](https://rubygems.org/gems/ferrox) | 0.0.1 | Lawrence Lin | MIT | Ferrox is an experimental Ruby 4.0+ Ractor-native Rack 3 web server powered by… |
+| 2026-12-10 23:48:19 | [isent](https://rubygems.org/gems/isent) | 1.0.0 | isent | MIT | Send email, manage domains, contacts, broadcasts and templates, and verify webh… |
 
 ## Data source
 

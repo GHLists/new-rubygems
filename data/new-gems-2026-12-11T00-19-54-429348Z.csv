@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-10T23:20:59.548Z,oxium,0.0.1,86,linyiru,MIT; Apache-2.0,Oxium is an agent-native HTTP server with native HTTP/3 support. Early development: this release has no server functionality yet.
+2026-12-10T23:21:01.167Z,oxion,0.0.1,78,linyiru,MIT; Apache-2.0,Oxion is an agent-native HTTP server with native HTTP/3 support. Early development: this release has no server functionality yet.
+2026-12-10T23:29:16.159Z,ferrox,0.0.1,72,Lawrence Lin,MIT,"Ferrox is an experimental Ruby 4.0+ Ractor-native Rack 3 web server powered by Rust (mio + httparse + mimalloc), featuring a built-in per-Ractor Fiber Scheduler and a zero-Ruby pre-Rack CORS engine."
+2026-12-10T23:48:19.122Z,isent,1.0.0,57,isent,MIT,"Send email, manage domains, contacts, broadcasts and templates, and verify webhooks with the isent API. Retries, idempotency, pagination, attachments and an ActionMailer delivery method; no runtime dependencies."
