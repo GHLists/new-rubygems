@@ -9,15 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 09:18 UTC
+## Latest list — 2026-12-11 10:19 UTC
 
-New gems created between 2026-12-11 08:19 UTC and 2026-12-11 09:18 UTC.
+New gems created between 2026-12-11 09:18 UTC and 2026-12-11 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T09-18-55-717912Z.csv)
+[Full CSV](data/new-gems-2026-12-11T10-19-21-891836Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 08:33:08 | [aauth](https://rubygems.org/gems/aauth) | 0.1.1 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access verifier for bodyless HTTPS GET… |
+| 2026-12-11 09:47:33 | [unitsdb-locale](https://rubygems.org/gems/unitsdb-locale) | 0.1.0 | UnitsML contributors | MIT | Localized unit and quantity forms, composition rules, fallback and the provider… |
+| 2026-12-11 09:47:59 | [igaming-tools](https://rubygems.org/gems/igaming-tools) | 0.1.0 | iGaming Tools | MIT | A read-only Ruby client for the iGaming Tools REST API. It returns slot specs r… |
+| 2026-12-11 09:50:42 | [tabel](https://rubygems.org/gems/tabel) | 0.1.0 | Defiant | MIT | A ViewComponent library for responsive, status-aware tables with action strips. |
 
 ## Data source
 

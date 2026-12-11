@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T09:47:33.926Z,unitsdb-locale,0.1.0,28,UnitsML contributors,MIT,"Localized unit and quantity forms, composition rules, fallback and the provider contract for UnitsML."
+2026-12-11T09:47:59.054Z,igaming-tools,0.1.0,22,iGaming Tools,MIT,"A read-only Ruby client for the iGaming Tools REST API. It returns slot specs read from each game's live demo and checked with OCR, game studios with their licence numbers, gambling regulators and industry news. Uses only the Ruby standard library."
+2026-12-11T09:50:42.34Z,tabel,0.1.0,12,Defiant,MIT,"A ViewComponent library for responsive, status-aware tables with action strips."
