@@ -9,21 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 01:20 UTC
+## Latest list — 2026-12-11 02:19 UTC
 
-New gems created between 2026-12-11 00:19 UTC and 2026-12-11 01:20 UTC.
+New gems created between 2026-12-11 01:20 UTC and 2026-12-11 02:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T01-20-20-746704Z.csv)
+[Full CSV](data/new-gems-2026-12-11T02-19-16-600073Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
-| 2026-12-11 00:53:16 | [ingredient-parser](https://rubygems.org/gems/ingredient-parser) | 0.1.0 | Sander Tuin | MIT | A Ruby port of the Python library ingredient-parser 2.10.0 by Tom Strange. It s… |
+| 2026-12-11 01:48:08 | [aauth](https://rubygems.org/gems/aauth) | 0.1.0 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access verifier for bodyless HTTPS GET… |
 
 ## Data source
 
