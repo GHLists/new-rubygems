@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 10:19 UTC
+## Latest list — 2026-12-11 11:21 UTC
 
-New gems created between 2026-12-11 09:18 UTC and 2026-12-11 10:19 UTC.
+New gems created between 2026-12-11 10:19 UTC and 2026-12-11 11:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T10-19-21-891836Z.csv)
+[Full CSV](data/new-gems-2026-12-11T11-21-29-275418Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 09:47:33 | [unitsdb-locale](https://rubygems.org/gems/unitsdb-locale) | 0.1.0 | UnitsML contributors | MIT | Localized unit and quantity forms, composition rules, fallback and the provider… |
-| 2026-12-11 09:47:59 | [igaming-tools](https://rubygems.org/gems/igaming-tools) | 0.1.0 | iGaming Tools | MIT | A read-only Ruby client for the iGaming Tools REST API. It returns slot specs r… |
-| 2026-12-11 09:50:42 | [tabel](https://rubygems.org/gems/tabel) | 0.1.0 | Defiant | MIT | A ViewComponent library for responsive, status-aware tables with action strips. |
+| 2026-12-11 10:29:05 | [livepepper_job_framework](https://rubygems.org/gems/livepepper_job_framework) | 0.0.0 | LivePepper | Nonstandard | Placeholder published for security reasons. This name belongs to a private gem… |
+| 2026-12-11 11:00:38 | [railscan](https://rubygems.org/gems/railscan) | 0.1.0 | meganemura | MIT | Read a booted Rails app's models, write RBS that names every column and associa… |
 
 ## Data source
 
