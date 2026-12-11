@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-11T21:06:21.903Z,benchdog-otel,0.1.0,0,Joe Gaudet,MIT,"A thin Benchdog layer on the OpenTelemetry Ruby SDK: OTLP export with redaction, flag checks on spans, log tags, CORS headers, job context, code origin and exception issues."
+2026-12-11T21:14:40.656Z,benchdog-authz,0.1.0,0,Joe Gaudet,MIT,"RBAC and ABAC for the host app: one contract, policy engines and identity providers."
+2026-12-11T21:15:00.836Z,benchdog-sidekiq,0.1.0,0,Joe Gaudet,MIT,"Benchdog Authz for Sidekiq: the principal in the job payload, and a check in a server middleware."
