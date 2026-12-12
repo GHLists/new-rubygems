@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T18:28:00.934Z,bookinfo,1.1.0,86,tn3w,MIT,"Client for a free book API: books, authors, series and ISBNs"
+2026-12-12T19:15:20.815Z,job_freshness,0.1.0,0,Aminakhan7,MIT,JobFreshness captures keyed HMAC fingerprints of selected record attributes when an ActiveJob is enqueued and compares them with the persisted state right before the job runs. Stale jobs (e.g. a confirmation email for an order that was cancelled in the meantime) are skipped in enforce mode or repor…
