@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T04:36:56.855Z,biscuit-ts-rails,0.1.0,127,Joe Gaudet,MIT,"A thin Rails client of the Biscuit server: actions, queries, approvals and connections."
+2026-12-12T04:49:17.052Z,bilderlings,0.1.0,55,Andris Krumins,MIT,"Common helper modules, configuration defaults and version constants used across Bilderlings Ruby services."
