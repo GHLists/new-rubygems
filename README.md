@@ -9,18 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-11 23:21 UTC
+## Latest list — 2026-12-12 00:21 UTC
 
-New gems created between 2026-12-11 22:20 UTC and 2026-12-11 23:21 UTC.
+New gems created between 2026-12-11 23:21 UTC and 2026-12-12 00:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-11T23-21-53-77551Z.csv)
+[Full CSV](data/new-gems-2026-12-12T00-21-57-531724Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-11 22:26:39 | [even_better_ruby](https://rubygems.org/gems/even_better_ruby) | 0.1.0 | Glauco Custodio | MIT | Deterministic review rules for Ruby and Rails app code. Ships its own CLI so it… |
-| 2026-12-11 23:16:58 | [mock_saml_idp](https://rubygems.org/gems/mock_saml_idp) | 0.1.0 | Yaroslav Shmarov | MIT | Test SAML single sign-on against the real protocol instead of OmniAuth's test m… |
-| 2026-12-11 23:17:08 | [active_storage_clamav](https://rubygems.org/gems/active_storage_clamav) | 0.1.0 | Yaroslav Shmarov | MIT | Background malware scanning for Active Storage. Each upload is marked pending,… |
-| 2026-12-11 23:17:11 | [active_storage_metadata_stripper](https://rubygems.org/gems/active_storage_metadata_stripper) | 0.1.0 | Yaroslav Shmarov | MIT | Removes identifying metadata from uploads before Active Storage stores them: EX… |
+| 2026-12-11 23:42:28 | [ferrox](https://rubygems.org/gems/ferrox) | 0.6.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
+| 2026-12-11 23:42:28 | [ferrox](https://rubygems.org/gems/ferrox) | 0.6.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
+| 2026-12-11 23:42:28 | [ferrox](https://rubygems.org/gems/ferrox) | 0.6.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
+| 2026-12-11 23:42:28 | [ferrox](https://rubygems.org/gems/ferrox) | 0.6.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
+| 2026-12-11 23:42:28 | [ferrox](https://rubygems.org/gems/ferrox) | 0.6.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
+| 2026-12-11 23:42:28 | [ferrox](https://rubygems.org/gems/ferrox) | 0.6.0 | Lawrence Lin | MIT | Ferrox is a Ruby 4.0+ Ractor-native Rack 3 HTTP/1.1 & HTTP/2 (h2/h2c ALPN) web… |
 
 ## Data source
 
