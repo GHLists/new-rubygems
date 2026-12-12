@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 06:22 UTC
+## Latest list — 2026-12-12 07:18 UTC
 
-New gems created between 2026-12-12 05:20 UTC and 2026-12-12 06:22 UTC.
+New gems created between 2026-12-12 06:22 UTC and 2026-12-12 07:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T06-22-03-151678Z.csv)
+[Full CSV](data/new-gems-2026-12-12T07-18-41-461212Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 05:40:53 | [sqa-chart](https://rubygems.org/gems/sqa-chart) | 0.0.1 | Dewayne VanHoozer | MIT | SQA::Chart reads daily price history through the sqa gem's market store, builds… |
+| 2026-12-12 06:27:34 | [ledger-rails](https://rubygems.org/gems/ledger-rails) | 0.1.0 | Joe Gaudet | MIT | Commands, events, entities, projections, snapshots and consumers in the style o… |
+| 2026-12-12 07:05:41 | [solana-wire](https://rubygems.org/gems/solana-wire) | 0.1.0 | ShiningRay | MIT | Pure-Ruby Solana toolkit extracted from production use: Borsh codec, instructio… |
 
 ## Data source
 

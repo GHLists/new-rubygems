@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T06:27:34.459Z,ledger-rails,0.1.0,78,Joe Gaudet,MIT,"Commands, events, entities, projections, snapshots and consumers in the style of the Eventide Project. Ledger stores messages in a SQL table through Active Record, and Scribe commands send them from an Ember client."
+2026-12-12T07:05:41.257Z,solana-wire,0.1.0,11,ShiningRay,MIT,"Pure-Ruby Solana toolkit extracted from production use: Borsh codec, instruction builders (System / SPL Token / Token-2022 / ATA), legacy and versioned message serialization, Ed25519 signing helpers, and a strict block/transaction parser validated against real-mainnet golden fixtures."
