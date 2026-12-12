@@ -9,17 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 20:20 UTC
+## Latest list — 2026-12-12 22:19 UTC
 
-New gems created between 2026-12-12 19:22 UTC and 2026-12-12 20:20 UTC.
+New gems created between 2026-12-12 21:20 UTC and 2026-12-12 22:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T20-20-38-957767Z.csv)
+[Full CSV](data/new-gems-2026-12-12T22-19-13-529959Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 19:59:40 | [xwing-hpke](https://rubygems.org/gems/xwing-hpke) | 0.1.0 | Vipin | LicenseRef-xwing-hpke-1.0 | Source-available post-quantum (PQC, quantum-safe) hybrid encryption for Ruby: X… |
-| 2026-12-12 20:02:43 | [smartwire](https://rubygems.org/gems/smartwire) | 0.2.13 | Smart Associates Limited | MIT | SmartWire for Ruby connects to IBM Netezza Performance Server (NPS) over the na… |
-| 2026-12-12 20:04:20 | [monitorio](https://rubygems.org/gems/monitorio) | 6.2.1 | Jeff Byrnes, August Flanagan | MIT | Official Ruby SDK for Monitorio — job monitoring, error tracking, and telemetry. |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
 
 ## Data source
 
