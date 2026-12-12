@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T16:20:24.393Z,active_storage_metadata_stripper,0.2.0,88,Yaroslav Shmarov,MIT,"Remove EXIF and GPS from photos, author information from PDFs, and selected ID3 and QuickTime tags from audio and video. Opt in per Active Storage attachment or process a local file before importing it. The gem rewrites supported files on a copy, verifies selected metadata is gone, and updates the…"
+2026-12-12T16:38:26.608Z,ifcnext,0.2.1,71,ifcnext contributors,LGPL-3.0-or-later,"ifcnext for Ruby over the ifcnext C ABI (Fiddle). The native library for Windows, Linux and macOS is included."

@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 16:19 UTC
+## Latest list — 2026-12-12 17:19 UTC
 
-New gems created between 2026-12-12 15:20 UTC and 2026-12-12 16:19 UTC.
+New gems created between 2026-12-12 16:19 UTC and 2026-12-12 17:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T16-19-59-667243Z.csv)
+[Full CSV](data/new-gems-2026-12-12T17-19-41-989947Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 15:41:23 | [nextssl](https://rubygems.org/gems/nextssl) | 0.0.2 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI through Fiddle. On first use the native library of the… |
-| 2026-12-12 16:02:00 | [ifcnext](https://rubygems.org/gems/ifcnext) | 0.2.0 | ifcnext contributors | LGPL-3.0-or-later | ifcnext for Ruby over the ifcnext C ABI (Fiddle). The native library for Window… |
+| 2026-12-12 16:20:24 | [active_storage_metadata_stripper](https://rubygems.org/gems/active_storage_metadata_stripper) | 0.2.0 | Yaroslav Shmarov | MIT | Remove EXIF and GPS from photos, author information from PDFs, and selected ID3… |
+| 2026-12-12 16:38:26 | [ifcnext](https://rubygems.org/gems/ifcnext) | 0.2.1 | ifcnext contributors | LGPL-3.0-or-later | ifcnext for Ruby over the ifcnext C ABI (Fiddle). The native library for Window… |
 
 ## Data source
 
