@@ -9,22 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 22:19 UTC
+## Latest list — 2026-12-12 23:20 UTC
 
-New gems created between 2026-12-12 21:20 UTC and 2026-12-12 22:19 UTC.
+New gems created between 2026-12-12 22:19 UTC and 2026-12-12 23:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T22-19-13-529959Z.csv)
+[Full CSV](data/new-gems-2026-12-12T23-20-42-358198Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
-| 2026-12-12 21:30:04 | [rstx](https://rubygems.org/gems/rstx) | 0.3.8 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-12 23:05:29 | [rdocpress](https://rubygems.org/gems/rdocpress) | 0.1.0 | Carmine Paolino | MIT | An RDoc generator with the Jekyll VitePress look: Turbo page changes, Rouge hig… |
 
 ## Data source
 

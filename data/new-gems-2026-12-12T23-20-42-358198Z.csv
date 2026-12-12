@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T23:05:29.122Z,rdocpress,0.1.0,31,Carmine Paolino,MIT,"An RDoc generator with the Jekyll VitePress look: Turbo page changes, Rouge highlighting, search, and code examples linked to the API they use."
