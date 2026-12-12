@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 01:18 UTC
+## Latest list — 2026-12-12 02:20 UTC
 
-New gems created between 2026-12-12 00:21 UTC and 2026-12-12 01:18 UTC.
+New gems created between 2026-12-12 01:18 UTC and 2026-12-12 02:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T01-18-54-002012Z.csv)
+[Full CSV](data/new-gems-2026-12-12T02-20-21-590387Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 00:43:07 | [aauth](https://rubygems.org/gems/aauth) | 0.3.0 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access signer and verifier for bodyless… |
+| 2026-12-12 01:31:47 | [aauth](https://rubygems.org/gems/aauth) | 0.3.1 | ChangQuan Cui | MIT | An independent, draft-00 Agent Identity Access signer and verifier for bodyless… |
 
 ## Data source
 

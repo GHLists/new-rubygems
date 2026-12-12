@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T01:31:47.056Z,aauth,0.3.1,161,ChangQuan Cui,MIT,"An independent, draft-00 Agent Identity Access signer and verifier for bodyless HTTPS GET and opt-in JSON POST with Ed25519."
