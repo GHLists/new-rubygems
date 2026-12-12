@@ -9,16 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 12:21 UTC
+## Latest list — 2026-12-12 14:21 UTC
 
-New gems created between 2026-12-12 11:19 UTC and 2026-12-12 12:21 UTC.
+New gems created between 2026-12-12 13:20 UTC and 2026-12-12 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T12-21-41-449871Z.csv)
+[Full CSV](data/new-gems-2026-12-12T14-21-35-484769Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 11:40:36 | [post_yaps](https://rubygems.org/gems/post_yaps) | 0.1.2 | Yaps | MIT | Social media API for AI agents and developers: schedule and publish posts to Ti… |
-| 2026-12-12 11:58:59 | [mojo-utils](https://rubygems.org/gems/mojo-utils) | 0.9.0 | Sauce | MIT | Helpful jiggery-pokery for Ruby REPLs |
+| 2026-12-12 13:46:43 | [paicalc](https://rubygems.org/gems/paicalc) | 0.1.0 | nururi-dev | MIT | 100% Pure Ruby, zero-heap-allocation Riichi Mahjong calculation engine (shanten… |
+| 2026-12-12 13:47:33 | [falkordb](https://rubygems.org/gems/falkordb) | 3.0.0 | FalkorDB | BSD-3-Clause | Query, explain and delete FalkorDB graphs from Ruby using redis-rb. |
+| 2026-12-12 13:48:11 | [latchberry](https://rubygems.org/gems/latchberry) | 1.0.0 | Latchberry | MIT | Activate and validate license keys, Ed25519-signed offline leases, offline lice… |
+| 2026-12-12 14:18:31 | [fluent-plugin-paymos](https://rubygems.org/gems/fluent-plugin-paymos) | 1.0.0 | Paymos Labs | MIT | Receives, verifies (HMAC-SHA256 with dual-v1 secret rotation and replay protect… |
 
 ## Data source
 

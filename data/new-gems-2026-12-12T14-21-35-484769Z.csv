@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T13:46:43.306Z,paicalc,0.1.0,72,nururi-dev,MIT,"100% Pure Ruby, zero-heap-allocation Riichi Mahjong calculation engine (shanten, waits, furiten, and scoring) built with bit-packed Fixnums and O(1) lookup tables, optimized for Ruby YJIT."
+2026-12-12T13:47:33.144Z,falkordb,3.0.0,72,FalkorDB,BSD-3-Clause,"Query, explain and delete FalkorDB graphs from Ruby using redis-rb."
+2026-12-12T13:48:11.076Z,latchberry,1.0.0,75,Latchberry,MIT,"Activate and validate license keys, Ed25519-signed offline leases, offline license files, server-side license management and webhook verification. No runtime dependencies."
+2026-12-12T14:18:31.537Z,fluent-plugin-paymos,1.0.0,0,Paymos Labs,MIT,"Receives, verifies (HMAC-SHA256 with dual-v1 secret rotation and replay protection), deduplicates, and emits structured Paymos webhook events into Fluentd pipelines."
