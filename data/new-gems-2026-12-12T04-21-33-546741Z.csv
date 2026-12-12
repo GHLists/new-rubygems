@@ -1,0 +1,14 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T03:21:48.363Z,post_yaps,0.1.1,84,Yaps,MIT,"Social media API for AI agents and developers: schedule and publish posts to TikTok, Instagram, LinkedIn, X (Twitter), YouTube, Facebook, Pinterest, Bluesky, Mastodon, Discord and Telegram. Ruby SDK for Post Yaps, with per-account captions, carousels, owner review and idempotent retries."
+2026-12-12T03:28:07.545Z,ruby-gsl-reborn,2.2.0,74,"Yoshiki Tsunesada, David MacMahon, Jens Wille, Daniel Mendler",GPL-2.0,"ruby-gsl-reborn is a maintained drop-in fork of SciRuby/rb-gsl, a Ruby interface to the GNU Scientific Library. Install this gem, require ""gsl"", and use the GSL module unchanged."
+2026-12-12T03:46:15.221Z,vn_ceremonial_standard_2027,1.0.0,47,CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC,MIT,"Chuẩn dữ liệu định lượng 21 danh mục mâm cúng trọn gói năm 2027, quy chuẩn bếp một chiều VSATTP, ưu đãi giảm 5% trước thuế từ 2 mâm và hạch toán hóa đơn điện tử GTGT 4 mức thuế suất 0%/5%/8%/10% — CÔNG TY TNHH ĐỒ CÚNG THIÊN PHÚC (MST: 0317454404)."
+2026-12-12T03:48:04.237Z,railscan,0.2.0,38,meganemura,MIT,"Read a booted Rails app's models, write RBS that names every column and association, and report Steep's diagnostics in the model's words."
+2026-12-12T03:49:25.729Z,tillo,99.0.0,41,Thomas Morgan,MIT,Ruby client library for Tillo service integration.
+2026-12-12T03:50:30.243Z,widar,1.0.0,27,"Bynn Intelligence, Inc.",Apache-2.0,"The widar API from Ruby: mark files with an invisible watermark and a signed C2PA credential, verify them, and do everything else the console does."
+2026-12-12T04:06:00.68Z,biscuit-ts-rails,0.0.0,14,Joe Gaudet,MIT,"A thin Rails client of the Biscuit server: actions, queries, approvals and connections."
+2026-12-12T04:13:22.047Z,hasami-nlp,26.12.103,3,owayo,MIT; NAIST-2003; Apache-2.0; BSD-3-Clause,Japanese morphological analysis with the hasami CLI
+2026-12-12T04:13:22.047Z,hasami-nlp,26.12.103,3,owayo,MIT; NAIST-2003; Apache-2.0; BSD-3-Clause,Japanese morphological analysis with the hasami CLI
+2026-12-12T04:13:22.047Z,hasami-nlp,26.12.103,3,owayo,MIT; NAIST-2003; Apache-2.0; BSD-3-Clause,Japanese morphological analysis with the hasami CLI
+2026-12-12T04:13:22.047Z,hasami-nlp,26.12.103,3,owayo,MIT; NAIST-2003; Apache-2.0; BSD-3-Clause,Japanese morphological analysis with the hasami CLI
+2026-12-12T04:13:22.047Z,hasami-nlp,26.12.103,3,owayo,MIT; NAIST-2003; Apache-2.0; BSD-3-Clause,Japanese morphological analysis with the hasami CLI
+2026-12-12T04:13:26.671Z,plan-possum,3.8.4,1,James Kupke,GPL-2.0-only; LGPL-2.1-or-later; GFDL-1.3-or-later; MIT,"TaskJuggler is a modern and powerful, Free and Open Source Software project management tool. It's new approach to project planning and tracking is more flexible and superior to the commonly used Gantt chart editing tools. TaskJuggler is project management software for serious project managers. It c…"
