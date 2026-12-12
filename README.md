@@ -9,18 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 14:21 UTC
+## Latest list — 2026-12-12 15:20 UTC
 
-New gems created between 2026-12-12 13:20 UTC and 2026-12-12 14:21 UTC.
+New gems created between 2026-12-12 14:21 UTC and 2026-12-12 15:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T14-21-35-484769Z.csv)
+[Full CSV](data/new-gems-2026-12-12T15-20-36-188717Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 13:46:43 | [paicalc](https://rubygems.org/gems/paicalc) | 0.1.0 | nururi-dev | MIT | 100% Pure Ruby, zero-heap-allocation Riichi Mahjong calculation engine (shanten… |
-| 2026-12-12 13:47:33 | [falkordb](https://rubygems.org/gems/falkordb) | 3.0.0 | FalkorDB | BSD-3-Clause | Query, explain and delete FalkorDB graphs from Ruby using redis-rb. |
-| 2026-12-12 13:48:11 | [latchberry](https://rubygems.org/gems/latchberry) | 1.0.0 | Latchberry | MIT | Activate and validate license keys, Ed25519-signed offline leases, offline lice… |
-| 2026-12-12 14:18:31 | [fluent-plugin-paymos](https://rubygems.org/gems/fluent-plugin-paymos) | 1.0.0 | Paymos Labs | MIT | Receives, verifies (HMAC-SHA256 with dual-v1 secret rotation and replay protect… |
+| 2026-12-12 14:23:48 | [newsman-sdk](https://rubygems.org/gems/newsman-sdk) | 1.0.0 | NewsMAN | MIT | The NewsMAN API V2 for Ruby: every operation, paging, bulk imports, transaction… |
+| 2026-12-12 14:32:22 | [newsman-bridge-rails](https://rubygems.org/gems/newsman-bridge-rails) | 1.0.0 | NewsMAN | MIT | NewsMAN for Rails: the API client from the configuration, Action Mailer deliver… |
+| 2026-12-12 14:32:24 | [newsman-bridge-sidekiq](https://rubygems.org/gems/newsman-bridge-sidekiq) | 1.0.0 | NewsMAN | MIT | NewsMAN for Sidekiq: jobs that subscribe, unsubscribe, import, sync orders and… |
+| 2026-12-12 14:32:25 | [newsman-bridge-sinatra](https://rubygems.org/gems/newsman-bridge-sinatra) | 1.0.0 | NewsMAN | MIT | NewsMAN for Sinatra: settings, the API client as a helper, a webhook route, the… |
+| 2026-12-12 14:32:26 | [newsman-bridge-solidus](https://rubygems.org/gems/newsman-bridge-solidus) | 1.0.0 | NewsMAN | MIT | NewsMAN for Solidus: the orders and their status in NewsMAN remarketing, the ne… |
+| 2026-12-12 14:32:28 | [newsman-bridge-spree](https://rubygems.org/gems/newsman-bridge-spree) | 1.0.0 | NewsMAN | MIT | NewsMAN for Spree: the orders and their status in NewsMAN remarketing, the news… |
 
 ## Data source
 

@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T14:23:48.368Z,newsman-sdk,1.0.0,110,NewsMAN,MIT,"The NewsMAN API V2 for Ruby: every operation, paging, bulk imports, transactional email, webhooks, OAuth, a command line tool and an MCP server."
+2026-12-12T14:32:22.884Z,newsman-bridge-rails,1.0.0,87,NewsMAN,MIT,"NewsMAN for Rails: the API client from the configuration, Action Mailer delivery through NewsMAN, Active Job jobs, a webhook endpoint, the tracking script, rake tasks."
+2026-12-12T14:32:24.053Z,newsman-bridge-sidekiq,1.0.0,77,NewsMAN,MIT,"NewsMAN for Sidekiq: jobs that subscribe, unsubscribe, import, sync orders and send email, retried only when it is safe, and a rate limiter shared by all processes through Redis."
+2026-12-12T14:32:25.486Z,newsman-bridge-sinatra,1.0.0,83,NewsMAN,MIT,"NewsMAN for Sinatra: settings, the API client as a helper, a webhook route, the tracking script."
+2026-12-12T14:32:26.839Z,newsman-bridge-solidus,1.0.0,78,NewsMAN,MIT,"NewsMAN for Solidus: the orders and their status in NewsMAN remarketing, the newsletter opt-in, the purchase on the confirmation page, a rake task for the past orders."
+2026-12-12T14:32:28.092Z,newsman-bridge-spree,1.0.0,79,NewsMAN,MIT,"NewsMAN for Spree: the orders and their status in NewsMAN remarketing, the newsletter opt-in, the purchase event of the confirmation page, a rake task for the past orders."
