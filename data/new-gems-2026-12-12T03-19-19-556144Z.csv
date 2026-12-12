@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T02:50:57.533Z,aauth,0.4.0,86,ChangQuan Cui,MIT,"An independent, draft-00 Agent Identity Access signer and verifier for bodyless HTTPS GET and opt-in JSON POST with Ed25519."
+2026-12-12T03:03:56.895Z,rabes,0.1.0,34,Ya-Suzuki,MIT,A Ruby library for building event-sourced applications using Ractor for true parallelism. Inspired by Akka.
+2026-12-12T03:07:43.755Z,rabes-rails,0.1.0,14,Ya-Suzuki,MIT,"Rails integration for Rabes - Ractor-based Actor Event Sourcing. Provides generators, Railtie, and ActiveRecord configuration bridging."
+2026-12-12T03:09:46.704Z,scarp,0.1.0,6,meganemura,MIT,"An experiment, not ready for real use. Scarp reads a Steepfile and RBS signatures and reports the same diagnostics as `steep check`. The gem ships the prebuilt scarp binary for each platform and a Ruby API that runs `scarp check --format=json`."
+2026-12-12T03:09:46.704Z,scarp,0.1.0,6,meganemura,MIT,"An experiment, not ready for real use. Scarp reads a Steepfile and RBS signatures and reports the same diagnostics as `steep check`. The gem ships the prebuilt scarp binary for each platform and a Ruby API that runs `scarp check --format=json`."
+2026-12-12T03:09:46.704Z,scarp,0.1.0,6,meganemura,MIT,"An experiment, not ready for real use. Scarp reads a Steepfile and RBS signatures and reports the same diagnostics as `steep check`. The gem ships the prebuilt scarp binary for each platform and a Ruby API that runs `scarp check --format=json`."
+2026-12-12T03:09:46.704Z,scarp,0.1.0,6,meganemura,MIT,"An experiment, not ready for real use. Scarp reads a Steepfile and RBS signatures and reports the same diagnostics as `steep check`. The gem ships the prebuilt scarp binary for each platform and a Ruby API that runs `scarp check --format=json`."
+2026-12-12T03:09:49.275Z,tydy,0.1.0,14,meganemura,MIT,"Refactor Ruby the way its RBS types prove: rename, extract, and inline methods, or refuse with the reason."
