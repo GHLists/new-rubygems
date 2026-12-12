@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 05:20 UTC
+## Latest list — 2026-12-12 06:22 UTC
 
-New gems created between 2026-12-12 04:21 UTC and 2026-12-12 05:20 UTC.
+New gems created between 2026-12-12 05:20 UTC and 2026-12-12 06:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T05-20-41-198292Z.csv)
+[Full CSV](data/new-gems-2026-12-12T06-22-03-151678Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 04:36:56 | [biscuit-ts-rails](https://rubygems.org/gems/biscuit-ts-rails) | 0.1.0 | Joe Gaudet | MIT | A thin Rails client of the Biscuit server: actions, queries, approvals and conn… |
-| 2026-12-12 04:49:17 | [bilderlings](https://rubygems.org/gems/bilderlings) | 0.1.0 | Andris Krumins | MIT | Common helper modules, configuration defaults and version constants used across… |
+| 2026-12-12 05:40:53 | [sqa-chart](https://rubygems.org/gems/sqa-chart) | 0.0.1 | Dewayne VanHoozer | MIT | SQA::Chart reads daily price history through the sqa gem's market store, builds… |
 
 ## Data source
 

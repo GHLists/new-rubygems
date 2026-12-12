@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T05:40:53.429Z,sqa-chart,0.0.1,52,Dewayne VanHoozer,MIT,"SQA::Chart reads daily price history through the sqa gem's market store, builds Vega-Lite specifications (candlestick or line, with moving averages and a volume panel), renders them with the vl-convert binary, and displays the result inline in iTerm2 via imgcat. Intended as an add-in for sqa-cli an…"
