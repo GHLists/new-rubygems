@@ -9,16 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 07:18 UTC
+## Latest list — 2026-12-12 08:19 UTC
 
-New gems created between 2026-12-12 06:22 UTC and 2026-12-12 07:18 UTC.
+New gems created between 2026-12-12 07:18 UTC and 2026-12-12 08:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T07-18-41-461212Z.csv)
+[Full CSV](data/new-gems-2026-12-12T08-19-34-839109Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 06:27:34 | [ledger-rails](https://rubygems.org/gems/ledger-rails) | 0.1.0 | Joe Gaudet | MIT | Commands, events, entities, projections, snapshots and consumers in the style o… |
-| 2026-12-12 07:05:41 | [solana-wire](https://rubygems.org/gems/solana-wire) | 0.1.0 | ShiningRay | MIT | Pure-Ruby Solana toolkit extracted from production use: Borsh codec, instructio… |
+| 2026-12-12 07:34:57 | [bilderlingspay](https://rubygems.org/gems/bilderlingspay) | 0.1.0 | Andris Krumins | MIT | Client helpers and configuration defaults for the Bilderlings payment API. |
+| 2026-12-12 07:35:02 | [redmica_s3](https://rubygems.org/gems/redmica_s3) | 0.1.0 | Andris Krumins | MIT | S3 object-storage attachment backend for RedMica (Redmine fork). |
+| 2026-12-12 07:35:10 | [redmine_slack](https://rubygems.org/gems/redmine_slack) | 0.1.0 | Andris Krumins | MIT | Send Redmine issue and project notifications to Slack channels. |
+| 2026-12-12 07:35:14 | [redmine_custom_workflows](https://rubygems.org/gems/redmine_custom_workflows) | 0.1.0 | Andris Krumins | MIT | Define and run custom issue workflows in Redmine. |
+| 2026-12-12 07:35:18 | [redmine_datetime_field](https://rubygems.org/gems/redmine_datetime_field) | 0.1.0 | Andris Krumins | MIT | Adds a native datetime custom field type to Redmine. |
+| 2026-12-12 07:35:22 | [redmine_omniauth_google](https://rubygems.org/gems/redmine_omniauth_google) | 0.1.0 | Andris Krumins | MIT | Sign in to Redmine with a Google Workspace account. |
+| 2026-12-12 07:35:26 | [imap_authenticate](https://rubygems.org/gems/imap_authenticate) | 0.1.0 | Andris Krumins | MIT | Authenticate against an IMAP server and manage mailbox sessions. |
+| 2026-12-12 07:35:31 | [recurring_tasks](https://rubygems.org/gems/recurring_tasks) | 0.1.0 | Andris Krumins | MIT | Schedule and run recurring background tasks with configurable intervals. |
 
 ## Data source
 

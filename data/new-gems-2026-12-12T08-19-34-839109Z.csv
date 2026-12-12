@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T07:34:57.839Z,bilderlingspay,0.1.0,87,Andris Krumins,MIT,Client helpers and configuration defaults for the Bilderlings payment API.
+2026-12-12T07:35:02.316Z,redmica_s3,0.1.0,82,Andris Krumins,MIT,S3 object-storage attachment backend for RedMica (Redmine fork).
+2026-12-12T07:35:10.511Z,redmine_slack,0.1.0,79,Andris Krumins,MIT,Send Redmine issue and project notifications to Slack channels.
+2026-12-12T07:35:14.661Z,redmine_custom_workflows,0.1.0,84,Andris Krumins,MIT,Define and run custom issue workflows in Redmine.
+2026-12-12T07:35:18.726Z,redmine_datetime_field,0.1.0,79,Andris Krumins,MIT,Adds a native datetime custom field type to Redmine.
+2026-12-12T07:35:22.766Z,redmine_omniauth_google,0.1.0,76,Andris Krumins,MIT,Sign in to Redmine with a Google Workspace account.
+2026-12-12T07:35:26.983Z,imap_authenticate,0.1.0,71,Andris Krumins,MIT,Authenticate against an IMAP server and manage mailbox sessions.
+2026-12-12T07:35:31.298Z,recurring_tasks,0.1.0,73,Andris Krumins,MIT,Schedule and run recurring background tasks with configurable intervals.
