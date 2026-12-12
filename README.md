@@ -9,20 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 15:20 UTC
+## Latest list — 2026-12-12 16:19 UTC
 
-New gems created between 2026-12-12 14:21 UTC and 2026-12-12 15:20 UTC.
+New gems created between 2026-12-12 15:20 UTC and 2026-12-12 16:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T15-20-36-188717Z.csv)
+[Full CSV](data/new-gems-2026-12-12T16-19-59-667243Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 14:23:48 | [newsman-sdk](https://rubygems.org/gems/newsman-sdk) | 1.0.0 | NewsMAN | MIT | The NewsMAN API V2 for Ruby: every operation, paging, bulk imports, transaction… |
-| 2026-12-12 14:32:22 | [newsman-bridge-rails](https://rubygems.org/gems/newsman-bridge-rails) | 1.0.0 | NewsMAN | MIT | NewsMAN for Rails: the API client from the configuration, Action Mailer deliver… |
-| 2026-12-12 14:32:24 | [newsman-bridge-sidekiq](https://rubygems.org/gems/newsman-bridge-sidekiq) | 1.0.0 | NewsMAN | MIT | NewsMAN for Sidekiq: jobs that subscribe, unsubscribe, import, sync orders and… |
-| 2026-12-12 14:32:25 | [newsman-bridge-sinatra](https://rubygems.org/gems/newsman-bridge-sinatra) | 1.0.0 | NewsMAN | MIT | NewsMAN for Sinatra: settings, the API client as a helper, a webhook route, the… |
-| 2026-12-12 14:32:26 | [newsman-bridge-solidus](https://rubygems.org/gems/newsman-bridge-solidus) | 1.0.0 | NewsMAN | MIT | NewsMAN for Solidus: the orders and their status in NewsMAN remarketing, the ne… |
-| 2026-12-12 14:32:28 | [newsman-bridge-spree](https://rubygems.org/gems/newsman-bridge-spree) | 1.0.0 | NewsMAN | MIT | NewsMAN for Spree: the orders and their status in NewsMAN remarketing, the news… |
+| 2026-12-12 15:41:23 | [nextssl](https://rubygems.org/gems/nextssl) | 0.0.2 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI through Fiddle. On first use the native library of the… |
+| 2026-12-12 16:02:00 | [ifcnext](https://rubygems.org/gems/ifcnext) | 0.2.0 | ifcnext contributors | LGPL-3.0-or-later | ifcnext for Ruby over the ifcnext C ABI (Fiddle). The native library for Window… |
 
 ## Data source
 
