@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-12T19:59:40.847Z,xwing-hpke,0.1.0,47,Vipin,LicenseRef-xwing-hpke-1.0,"Source-available post-quantum (PQC, quantum-safe) hybrid encryption for Ruby: X-Wing, which combines X25519 with ML-KEM-768 (formerly Kyber), inside HPKE (RFC 9180). Includes a Rack middleware (works with Rails and Sinatra), a Net::HTTP client and an ActiveRecord attribute type."
+2026-12-12T20:02:43.293Z,smartwire,0.2.13,34,Smart Associates Limited,MIT,"SmartWire for Ruby connects to IBM Netezza Performance Server (NPS) over the native NPS wire protocol, in pure Ruby, with no ODBC and no native client. It supports TLS, Kerberos, bound parameters, streamed results, external-table loads and unloads, transactions and a connection pool. Tested on NPS…"
+2026-12-12T20:04:20.861Z,monitorio,6.2.1,35,"Jeff Byrnes, August Flanagan",MIT,"Official Ruby SDK for Monitorio — job monitoring, error tracking, and telemetry."

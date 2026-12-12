@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-12 19:22 UTC
+## Latest list — 2026-12-12 20:20 UTC
 
-New gems created between 2026-12-12 18:18 UTC and 2026-12-12 19:22 UTC.
+New gems created between 2026-12-12 19:22 UTC and 2026-12-12 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-12T19-22-26-446291Z.csv)
+[Full CSV](data/new-gems-2026-12-12T20-20-38-957767Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 18:28:00 | [bookinfo](https://rubygems.org/gems/bookinfo) | 1.1.0 | tn3w | MIT | Client for a free book API: books, authors, series and ISBNs |
-| 2026-12-12 19:15:20 | [job_freshness](https://rubygems.org/gems/job_freshness) | 0.1.0 | Aminakhan7 | MIT | JobFreshness captures keyed HMAC fingerprints of selected record attributes whe… |
+| 2026-12-12 19:59:40 | [xwing-hpke](https://rubygems.org/gems/xwing-hpke) | 0.1.0 | Vipin | LicenseRef-xwing-hpke-1.0 | Source-available post-quantum (PQC, quantum-safe) hybrid encryption for Ruby: X… |
+| 2026-12-12 20:02:43 | [smartwire](https://rubygems.org/gems/smartwire) | 0.2.13 | Smart Associates Limited | MIT | SmartWire for Ruby connects to IBM Netezza Performance Server (NPS) over the na… |
+| 2026-12-12 20:04:20 | [monitorio](https://rubygems.org/gems/monitorio) | 6.2.1 | Jeff Byrnes, August Flanagan | MIT | Official Ruby SDK for Monitorio — job monitoring, error tracking, and telemetry. |
 
 ## Data source
 
