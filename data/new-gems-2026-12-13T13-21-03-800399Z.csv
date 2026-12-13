@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T13:06:17.823Z,sigfactory,0.3.0,35,meganemura,MIT,Generate RBS signatures and JSON facts from Rails models. Steep checks your app against the signatures. Lean 4 experiments use both outputs to check enum types.

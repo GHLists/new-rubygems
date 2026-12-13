@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 12:20 UTC
+## Latest list — 2026-12-13 13:21 UTC
 
-New gems created between 2026-12-13 11:21 UTC and 2026-12-13 12:20 UTC.
+New gems created between 2026-12-13 12:20 UTC and 2026-12-13 13:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T12-20-55-428521Z.csv)
+[Full CSV](data/new-gems-2026-12-13T13-21-03-800399Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 11:39:22 | [ai3dcraft-mesh](https://rubygems.org/gems/ai3dcraft-mesh) | 0.1.0 | AI3DCraft |  | Local geometry-only mesh conversion for scripts and the command line. Reads ASC… |
+| 2026-12-13 13:06:17 | [sigfactory](https://rubygems.org/gems/sigfactory) | 0.3.0 | meganemura | MIT | Generate RBS signatures and JSON facts from Rails models. Steep checks your app… |
 
 ## Data source
 
