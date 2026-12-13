@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T10:37:55.51Z,arcie,0.1.0,83,Tom de Grunt,MIT,Import and export Active Record models to CSV files.
+2026-12-13T11:14:10.413Z,arcie-rails,0.1.0,1,Tom de Grunt,MIT,"A mountable Rails engine to upload, edit, test-import, import and export CSV files with Arcie."

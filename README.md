@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 08:22 UTC
+## Latest list — 2026-12-13 11:21 UTC
 
-New gems created between 2026-12-13 07:19 UTC and 2026-12-13 08:22 UTC.
+New gems created between 2026-12-13 10:20 UTC and 2026-12-13 11:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T08-22-11-931417Z.csv)
+[Full CSV](data/new-gems-2026-12-13T11-21-25-695887Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 07:34:56 | [dash-puma](https://rubygems.org/gems/dash-puma) | 0.1.0 | Mikael Henriksson | MIT | A Puma plugin that keeps a JSON stats file current inside the container, and a… |
+| 2026-12-13 10:37:55 | [arcie](https://rubygems.org/gems/arcie) | 0.1.0 | Tom de Grunt | MIT | Import and export Active Record models to CSV files. |
+| 2026-12-13 11:14:10 | [arcie-rails](https://rubygems.org/gems/arcie-rails) | 0.1.0 | Tom de Grunt | MIT | A mountable Rails engine to upload, edit, test-import, import and export CSV fi… |
 
 ## Data source
 
