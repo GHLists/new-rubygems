@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 00:21 UTC
+## Latest list — 2026-12-13 01:21 UTC
 
-New gems created between 2026-12-12 23:20 UTC and 2026-12-13 00:21 UTC.
+New gems created between 2026-12-13 00:21 UTC and 2026-12-13 01:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T00-21-16-832352Z.csv)
+[Full CSV](data/new-gems-2026-12-13T01-21-46-105714Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-12 23:52:45 | [unicodekruti](https://rubygems.org/gems/unicodekruti) | 0.1.0 | Jawwad Ahmad | MIT | Helper for Unicode and KrutiDev 010 Hindi font conversion. Free online converte… |
-| 2026-12-13 00:14:05 | [aisaascompass_property_hoa_tco](https://rubygems.org/gems/aisaascompass_property_hoa_tco) | 2026.12.12 | AI SaaS Compass Research | MIT | Open-source 2026 Property Management, HOA & Rental FinOps 36-Month TCO modeling… |
+| 2026-12-13 00:47:48 | [aivideochat_santa_probe](https://rubygems.org/gems/aivideochat_santa_probe) | 0.1.0 | AIVideoChat Dev | MIT | Checks HTTP readiness and latency for browser-native live AI Santa video calls… |
 
 ## Data source
 
