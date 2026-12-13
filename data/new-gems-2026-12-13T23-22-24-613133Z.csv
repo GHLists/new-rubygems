@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T23:03:31.596Z,support_bot,0.6.0,36,Seth Horsley,MIT,Mountable support tickets engine with tenant and current_user support.
+2026-12-13T23:15:18.147Z,monzo_adaptor,1.0.0,6,Huw Diprose,MIT,Use the Monzo REST and OAuth2 APIs from Ruby
+2026-12-13T23:17:57.613Z,smartwire,0.2.15,3,Smart Associates Limited,MIT,"SmartWire for Ruby connects to IBM Netezza Performance Server (NPS) over the native NPS wire protocol, in pure Ruby, with no ODBC and no native client. It supports TLS, Kerberos, bound parameters, streamed results, external-table loads and unloads, transactions and a connection pool. Tested on NPS…"
