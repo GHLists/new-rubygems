@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T16:24:29.822Z,rdocpress,0.1.1,114,Carmine Paolino,MIT,"An RDoc generator that builds a gem's Markdown guides and API into one VitePress-style site, with search, dark mode, versions, llms.txt and code examples linked to the API they use. No Node.js."
