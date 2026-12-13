@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T04:42:02.395Z,finatic_server,0.1.0,70,Finatic,Apache-2.0,"Embed Finatic in your backend: sessions, Connect portal URLs, account data, orders, safe retries, pagination and webhook verification."

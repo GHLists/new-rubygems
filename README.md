@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 04:20 UTC
+## Latest list — 2026-12-13 05:19 UTC
 
-New gems created between 2026-12-13 03:22 UTC and 2026-12-13 04:20 UTC.
+New gems created between 2026-12-13 04:20 UTC and 2026-12-13 05:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T04-20-31-50167Z.csv)
+[Full CSV](data/new-gems-2026-12-13T05-19-08-369511Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 03:56:47 | [sqa-chart](https://rubygems.org/gems/sqa-chart) | 0.1.0 | Dewayne VanHoozer | MIT | SQA::Chart reads daily price history through the sqa gem's market store, builds… |
+| 2026-12-13 04:42:02 | [finatic_server](https://rubygems.org/gems/finatic_server) | 0.1.0 | Finatic | Apache-2.0 | Embed Finatic in your backend: sessions, Connect portal URLs, account data, ord… |
 
 ## Data source
 
