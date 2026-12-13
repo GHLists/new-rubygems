@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 07:19 UTC
+## Latest list — 2026-12-13 08:22 UTC
 
-New gems created between 2026-12-13 06:18 UTC and 2026-12-13 07:19 UTC.
+New gems created between 2026-12-13 07:19 UTC and 2026-12-13 08:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T07-19-22-660235Z.csv)
+[Full CSV](data/new-gems-2026-12-13T08-22-11-931417Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 06:35:51 | [sqa-advisor](https://rubygems.org/gems/sqa-advisor) | 0.2.0 | Dewayne VanHoozer | MIT | Extends the SQA technical analysis library with LLM-powered investment reports,… |
-| 2026-12-13 07:00:12 | [sqa-cli](https://rubygems.org/gems/sqa-cli) | 0.1.0 | Dewayne VanHoozer | MIT | A modular CLI for financial and stock market analysis using the SQA gem. Featur… |
+| 2026-12-13 07:34:56 | [dash-puma](https://rubygems.org/gems/dash-puma) | 0.1.0 | Mikael Henriksson | MIT | A Puma plugin that keeps a JSON stats file current inside the container, and a… |
 
 ## Data source
 

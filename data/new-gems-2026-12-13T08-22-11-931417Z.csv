@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T07:34:56.451Z,dash-puma,0.1.0,92,Mikael Henriksson,MIT,"A Puma plugin that keeps a JSON stats file current inside the container, and a Rack middleware that sends Server-Timing: queue;dur=<ms>. No listener, no token, no network path."
