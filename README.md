@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 01:21 UTC
+## Latest list — 2026-12-13 02:21 UTC
 
-New gems created between 2026-12-13 00:21 UTC and 2026-12-13 01:21 UTC.
+New gems created between 2026-12-13 01:21 UTC and 2026-12-13 02:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T01-21-46-105714Z.csv)
+[Full CSV](data/new-gems-2026-12-13T02-21-35-12595Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 00:47:48 | [aivideochat_santa_probe](https://rubygems.org/gems/aivideochat_santa_probe) | 0.1.0 | AIVideoChat Dev | MIT | Checks HTTP readiness and latency for browser-native live AI Santa video calls… |
+| 2026-12-13 01:38:00 | [nextssl](https://rubygems.org/gems/nextssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI through Fiddle. On first use the native library of the… |
+| 2026-12-13 02:09:38 | [qubrics-gateway](https://rubygems.org/gems/qubrics-gateway) | 1.1.1 | Qubrics | MIT | Qubrics Gateway API Ruby client. |
 
 ## Data source
 

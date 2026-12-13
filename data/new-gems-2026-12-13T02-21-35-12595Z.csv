@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T01:38:00.591Z,nextssl,0.0.3,134,QudsLab,Apache-2.0,"Calls the NextSSL C ABI through Fiddle. On first use the native library of the same release is downloaded from the GitHub release and checked against its SHA256SUMS. Early development, not audited."
+2026-12-13T02:09:38.16Z,qubrics-gateway,1.1.1,18,Qubrics,MIT,Qubrics Gateway API Ruby client.
