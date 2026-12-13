@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 19:22 UTC
+## Latest list — 2026-12-13 20:20 UTC
 
-New gems created between 2026-12-13 18:20 UTC and 2026-12-13 19:22 UTC.
+New gems created between 2026-12-13 19:22 UTC and 2026-12-13 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T19-22-14-887803Z.csv)
+[Full CSV](data/new-gems-2026-12-13T20-20-22-897804Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 18:29:15 | [swastik_codes_docs](https://rubygems.org/gems/swastik_codes_docs) | 0.3.2 | Shwastik Tech Solutions Pvt L… | Nonstandard | Serves API documentation at /swc/docs and a request collection at /swc/collecti… |
-| 2026-12-13 18:52:55 | [solid_interactor](https://rubygems.org/gems/solid_interactor) | 0.1.0 | Eugene Dobrorodnov | MIT | A small service-object mixin. A class that does include SolidInteractor declare… |
+| 2026-12-13 19:46:25 | [swastik_codes_docs](https://rubygems.org/gems/swastik_codes_docs) | 0.3.3 | Shwastik Tech Solutions Pvt L… | Nonstandard | Serves API documentation at /swc/docs and a request collection at /swc/collecti… |
+| 2026-12-13 20:12:00 | [omnider](https://rubygems.org/gems/omnider) | 0.1.0 | Omnider | MIT | Ruby client for the Omnider REST API. |
 
 ## Data source
 

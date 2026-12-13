@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T19:46:25.61Z,swastik_codes_docs,0.3.3,86,Shwastik Tech Solutions Pvt Ltd,Nonstandard,"Serves API documentation at /swc/docs and a request collection at /swc/collection from your own app. Reads the routes of Rails (zero config), Sinatra, Grape, Roda and Hanami, or any Rack app, or uses your OpenAPI document (rswag, oas_rails, grape-swagger or a file). No runtime dependencies."
+2026-12-13T20:12:00.293Z,omnider,0.1.0,0,Omnider,MIT,Ruby client for the Omnider REST API.
