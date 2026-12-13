@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T06:35:51.675Z,sqa-advisor,0.2.0,74,Dewayne VanHoozer,MIT,"Extends the SQA technical analysis library with LLM-powered investment reports, fundamental data (income statement, balance sheet, cash flow), news sentiment, currency conversion, and conversational stock analysis."
+2026-12-13T07:00:12.155Z,sqa-cli,0.1.0,49,Dewayne VanHoozer,MIT,"A modular CLI for financial and stock market analysis using the SQA gem. Features include backtesting, pattern discovery, genetic programming, portfolio optimization, and real-time market analysis."
