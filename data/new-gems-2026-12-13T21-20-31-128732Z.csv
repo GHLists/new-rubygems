@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T20:51:18.766Z,validadores-br,1.0.0,60,Williamson,MIT,"Validação de dígitos verificadores e geração de números fictícios de CPF e CNPJ, incluindo o novo CNPJ alfanumérico, para testes e desenvolvimento em Ruby."
