@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 17:19 UTC
+## Latest list — 2026-12-13 18:20 UTC
 
-New gems created between 2026-12-13 16:21 UTC and 2026-12-13 17:19 UTC.
+New gems created between 2026-12-13 17:19 UTC and 2026-12-13 18:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T17-19-25-532977Z.csv)
+[Full CSV](data/new-gems-2026-12-13T18-20-05-660778Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 16:24:29 | [rdocpress](https://rubygems.org/gems/rdocpress) | 0.1.1 | Carmine Paolino | MIT | An RDoc generator that builds a gem's Markdown guides and API into one VitePres… |
+| 2026-12-13 17:56:42 | [solid-interactor](https://rubygems.org/gems/solid-interactor) | 0.1.0 | Eugene Dobrorodnov | MIT | A small service-object mixin. A class that does include SolidInteractor declare… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T17:56:42.54Z,solid-interactor,0.1.0,52,Eugene Dobrorodnov,MIT,A small service-object mixin. A class that does include SolidInteractor declares typed inputs and outputs.
