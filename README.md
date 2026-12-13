@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 13:21 UTC
+## Latest list — 2026-12-13 14:19 UTC
 
-New gems created between 2026-12-13 12:20 UTC and 2026-12-13 13:21 UTC.
+New gems created between 2026-12-13 13:21 UTC and 2026-12-13 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T13-21-03-800399Z.csv)
+[Full CSV](data/new-gems-2026-12-13T14-19-17-612482Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 13:06:17 | [sigfactory](https://rubygems.org/gems/sigfactory) | 0.3.0 | meganemura | MIT | Generate RBS signatures and JSON facts from Rails models. Steep checks your app… |
+| 2026-12-13 14:08:05 | [ecourier](https://rubygems.org/gems/ecourier) | 0.1.0 | eCourier ApS | MIT | Send and receive documents over Peppol and NemHandel, manage participants and v… |
 
 ## Data source
 
