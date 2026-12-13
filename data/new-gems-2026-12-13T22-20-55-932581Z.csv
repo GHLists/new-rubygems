@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T21:36:38.23Z,hsk,0.1.0,88,Jakub Polak,MIT; CC-BY-SA-4.0,"Word and character levels, pinyin, text difficulty and Anki export, from the complete HSK vocabulary lists."
+2026-12-13T21:37:41.089Z,omnider,0.1.3,129,Omnider,MIT,Ruby client for the Omnider REST API.
+2026-12-13T21:54:41.669Z,rbtris,0.1.2,65,eggplants,MIT,"rbtris is a Ruby port of shtris, a falling-block puzzle game for the terminal. It uses nothing but the Ruby standard library, and also compiles to a native binary with Spinel."
+2026-12-13T21:59:50.548Z,aint_scenario_practice_engine,0.1.0,52,AINT Foundation CIC,MIT,AINT Conversation Practice Toolkit - general wellbeing conversation practice prompts. Not therapy or medical advice.
