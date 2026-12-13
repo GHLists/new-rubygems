@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T11:39:22.419Z,ai3dcraft-mesh,0.1.0,80,AI3DCraft,,Local geometry-only mesh conversion for scripts and the command line. Reads ASCII and binary STL and Wavefront OBJ; supports batch conversion and generates flat normals for GLB and binary STL exports.
