@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T02:31:41.591Z,rbak,0.1.0,91,Zarkiel,,"Gema Rails para respaldos eventuales o programados (PostgreSQL, storage/, claves/env) con subida a Google Drive y rotación automática."
+2026-12-13T02:56:16.45Z,outbound_gtm_voice_tco,2026.12.12,55,AI SaaS Compass Research,MIT,"Open-source Ruby TCO estimator and 2026 benchmark datasets for Apollo, ZoomInfo, Clay, Ocean.io, Cognism, and inbound AI voice agents."
+2026-12-13T02:58:43.93Z,firestore-opentelemetry,0.1.0,56,Keita Oouchi,Apache-2.0,"Emits operation and RPC spans for google-cloud-firestore, aligned with the span names and attributes of the official Java and Node.js clients."
