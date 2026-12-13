@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-13T06:00:35.993Z,ifcnext,0.3.0,74,ifcnext contributors,LGPL-3.0-or-later,"ifcnext for Ruby over the ifcnext C ABI (Fiddle). The native library for Windows, Linux and macOS is included."
+2026-12-13T06:08:38.661Z,opensend-sdk,1.0.0,19,OpenSend,MIT,"One call for every method an API key may call, written from the API's own list of methods, with no dependency outside the standard library."
+2026-12-13T06:13:41.129Z,stegrb,0.1.0,3,frozen4917,MIT,"StegRB hides encrypted text or files inside PNG images using LSB pixel manipulationand custom chunk injection, with password protection and plausible deniability."
