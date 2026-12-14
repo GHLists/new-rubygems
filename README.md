@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 03:21 UTC
+## Latest list — 2026-12-14 04:20 UTC
 
-New gems created between 2026-12-14 02:20 UTC and 2026-12-14 03:21 UTC.
+New gems created between 2026-12-14 03:21 UTC and 2026-12-14 04:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T03-21-10-626173Z.csv)
+[Full CSV](data/new-gems-2026-12-14T04-20-53-45125Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 03:06:58 | [stake](https://rubygems.org/gems/stake) | 0.4.0 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
-| 2026-12-14 03:07:00 | [stake.rb](https://rubygems.org/gems/stake.rb) | 0.4.0 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
+| 2026-12-14 04:17:16 | [stake](https://rubygems.org/gems/stake) | 0.4.1 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
+| 2026-12-14 04:17:18 | [stake.rb](https://rubygems.org/gems/stake.rb) | 0.4.1 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
 
 ## Data source
 
