@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 08:19 UTC
+## Latest list — 2026-12-14 09:22 UTC
 
-New gems created between 2026-12-14 07:18 UTC and 2026-12-14 08:19 UTC.
+New gems created between 2026-12-14 08:19 UTC and 2026-12-14 09:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T08-19-00-892783Z.csv)
+[Full CSV](data/new-gems-2026-12-14T09-22-57-004588Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 08:08:49 | [line-messaging-client](https://rubygems.org/gems/line-messaging-client) | 0.1.0 | Mike Eirih | MIT | One operation per LINE Messaging API endpoint, returning dry-monads Results, wi… |
+| 2026-12-14 08:47:36 | [solid_interactor](https://rubygems.org/gems/solid_interactor) | 0.2.0 | Eugene Dobrorodnov | MIT | A small service-object mixin. A class that does include SolidInteractor declare… |
 
 ## Data source
 
