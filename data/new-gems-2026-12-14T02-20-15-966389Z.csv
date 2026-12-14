@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T01:47:23.719Z,firestore-opentelemetry,0.2.0,78,Keita Oouchi,Apache-2.0,"Emits operation and RPC spans for google-cloud-firestore, aligned with the span names and attributes of the official Java and Node.js clients."
+2026-12-14T01:50:12.786Z,syntrix,0.1.0,54,Yudai Takada,MIT,Check whether Ruby source parses on older Ruby versions
