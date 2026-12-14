@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T15:20:37.91Z,kenqe,0.0.1,76,kenqe,MIT,Within your ken.
+2026-12-14T15:21:41.64Z,pathogen_view_components,1.1.23,88,"Bioinformatics, Public Health Agency of Canada",MIT,Pathogen View Components
+2026-12-14T15:47:13.925Z,klim,0.3.0,75,Ozgur Ulukir,MIT,"User-level, cross-platform Ruby CLI and optional local dashboard for scheduling and managing headless coding-agent jobs (agy, claude, codex, opencode, gemini, custom) across local Git repositories with OS-native scheduling (cron, launchd, Task Scheduler)."
