@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 05:19 UTC
+## Latest list — 2026-12-14 06:19 UTC
 
-New gems created between 2026-12-14 04:20 UTC and 2026-12-14 05:19 UTC.
+New gems created between 2026-12-14 05:19 UTC and 2026-12-14 06:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T05-19-26-395715Z.csv)
+[Full CSV](data/new-gems-2026-12-14T06-19-28-167075Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 05:17:36 | [cambrixapi-podcast-data](https://rubygems.org/gems/cambrixapi-podcast-data) | 1.0.0 | CambrixAPI | MIT | Podcast and episode metadata from publishers' RSS feeds, transcripts and full-t… |
+| 2026-12-14 05:53:59 | [sqa-advisor](https://rubygems.org/gems/sqa-advisor) | 0.2.1 | Dewayne VanHoozer | MIT | Extends the SQA technical analysis library with LLM-powered investment reports,… |
+| 2026-12-14 06:05:21 | [sqa-cli](https://rubygems.org/gems/sqa-cli) | 0.2.0 | Dewayne VanHoozer | MIT | A modular CLI for financial and stock market analysis using the SQA gem. Featur… |
 
 ## Data source
 
