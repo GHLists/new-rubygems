@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-13 23:22 UTC
+## Latest list — 2026-12-14 01:18 UTC
 
-New gems created between 2026-12-13 22:20 UTC and 2026-12-13 23:22 UTC.
+New gems created between 2026-12-14 00:21 UTC and 2026-12-14 01:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-13T23-22-24-613133Z.csv)
+[Full CSV](data/new-gems-2026-12-14T01-18-40-14329Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-13 23:03:31 | [support_bot](https://rubygems.org/gems/support_bot) | 0.6.0 | Seth Horsley | MIT | Mountable support tickets engine with tenant and current_user support. |
-| 2026-12-13 23:15:18 | [monzo_adaptor](https://rubygems.org/gems/monzo_adaptor) | 1.0.0 | Huw Diprose | MIT | Use the Monzo REST and OAuth2 APIs from Ruby |
-| 2026-12-13 23:17:57 | [smartwire](https://rubygems.org/gems/smartwire) | 0.2.15 | Smart Associates Limited | MIT | SmartWire for Ruby connects to IBM Netezza Performance Server (NPS) over the na… |
+| 2026-12-14 00:33:38 | [ucp-ruby](https://rubygems.org/gems/ucp-ruby) | 20260825.0.0 | rociiu and contributors | Apache-2.0 | A specification-driven Ruby SDK for the Universal Commerce Protocol (UCP), with… |
+| 2026-12-14 00:37:46 | [avmath](https://rubygems.org/gems/avmath) | 0.1.0 | AudioVideoTools OSS | MIT | Zero-dependency Ruby audio and video engineering math library: SMPTE ST 12-1 no… |
+| 2026-12-14 00:46:34 | [colostrum_rct_countries](https://rubygems.org/gems/colostrum_rct_countries) | 1.0.0 | BIOMIXA | MIT | Offline bibliography of the randomized controlled trials of bovine colostrum in… |
 
 ## Data source
 
