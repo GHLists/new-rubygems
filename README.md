@@ -9,15 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 12:22 UTC
+## Latest list — 2026-12-14 13:20 UTC
 
-New gems created between 2026-12-14 11:21 UTC and 2026-12-14 12:22 UTC.
+New gems created between 2026-12-14 12:22 UTC and 2026-12-14 13:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T12-22-06-746264Z.csv)
+[Full CSV](data/new-gems-2026-12-14T13-20-40-762219Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 12:16:11 | [klim](https://rubygems.org/gems/klim) | 0.1.1 | Ozgur Ulukir | MIT | User-level, cross-platform Ruby CLI and optional local dashboard for scheduling… |
+| 2026-12-14 12:35:46 | [vedulo](https://rubygems.org/gems/vedulo) | 0.1.0 | Vedulo | MIT | Sends events from a Ruby server to Vedulo: batched, retried with the same ids s… |
+| 2026-12-14 12:55:20 | [rstx](https://rubygems.org/gems/rstx) | 0.4.0 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-14 12:55:20 | [rstx](https://rubygems.org/gems/rstx) | 0.4.0 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-14 12:55:20 | [rstx](https://rubygems.org/gems/rstx) | 0.4.0 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-14 12:55:20 | [rstx](https://rubygems.org/gems/rstx) | 0.4.0 | Erich Seifert | MIT; Apache-2.0; BSD-2-Clause… | Ruby bindings of rstx, whose Rust core parses reStructuredText into the same do… |
+| 2026-12-14 13:08:56 | [line-messaging-client](https://rubygems.org/gems/line-messaging-client) | 0.2.0 | Mike Eirih | MIT | One operation per LINE Messaging API endpoint, returning dry-monads Results, wi… |
+| 2026-12-14 13:14:41 | [jekyll-theme-masthead](https://rubygems.org/gems/jekyll-theme-masthead) | 1.1.1 | Lee Kwangho | MIT | Masthead is a modified version of jekyll-theme-chirpy 7.2.4, Copyright (c) 2019… |
 
 ## Data source
 
