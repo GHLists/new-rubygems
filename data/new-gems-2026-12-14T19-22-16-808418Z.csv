@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T18:53:53.37Z,mood,0.2.0,65,halo,MIT,CSS-agnostic Ruby value object for UI meaning and intensity.
+2026-12-14T19:07:18.554Z,autotouch,0.1.0,23,Autotouch AI,MIT,"Autotouch is the AI-first sales engagement platform for growing sales teams. AI agents research accounts, find verified emails and mobiles, build sequences and queue parallel-dialer calls. Reps approve every email and message before it goes out, and have the conversations. This gem provides a zero-…"
+2026-12-14T19:09:20.651Z,duel-rank,0.4.0,36,Erik Berlin,MIT,"A Duel plugin: duel_rank claims an order of alternatives (backends, say), fastest first, and `duel rank` measures each against every one after it, in one tree, and fails where a later one is faster than an earlier one, as surely as duel fails a regression."

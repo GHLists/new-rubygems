@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 18:23 UTC
+## Latest list — 2026-12-14 19:22 UTC
 
-New gems created between 2026-12-14 17:19 UTC and 2026-12-14 18:23 UTC.
+New gems created between 2026-12-14 18:23 UTC and 2026-12-14 19:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T18-23-22-0281Z.csv)
+[Full CSV](data/new-gems-2026-12-14T19-22-16-808418Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 17:51:11 | [durable-ruby-code-edit](https://rubygems.org/gems/durable-ruby-code-edit) | 0.5.0 | Durable Programming, LLC | MIT | Byte-offset edits to Ruby source and ERB templates, targeted with Prism nodes:… |
-| 2026-12-14 17:56:29 | [openapi-manager](https://rubygems.org/gems/openapi-manager) | 0.1.0 | Espago, Mateusz Drewniak | MIT | A CLI program that helps with managing Open API docs. Makes it possible to merg… |
-| 2026-12-14 18:07:46 | [klim](https://rubygems.org/gems/klim) | 0.4.1 | Ozgur Ulukir | MIT | User-level, cross-platform Ruby CLI and optional local dashboard for scheduling… |
-| 2026-12-14 18:18:19 | [bindkit-rails](https://rubygems.org/gems/bindkit-rails) | 0.1.0 | BindKit |  | Rails layout helper and signed user tokens for the BindKit messenger |
+| 2026-12-14 18:53:53 | [mood](https://rubygems.org/gems/mood) | 0.2.0 | halo | MIT | CSS-agnostic Ruby value object for UI meaning and intensity. |
+| 2026-12-14 19:07:18 | [autotouch](https://rubygems.org/gems/autotouch) | 0.1.0 | Autotouch AI | MIT | Autotouch is the AI-first sales engagement platform for growing sales teams. AI… |
+| 2026-12-14 19:09:20 | [duel-rank](https://rubygems.org/gems/duel-rank) | 0.4.0 | Erik Berlin | MIT | A Duel plugin: duel_rank claims an order of alternatives (backends, say), faste… |
 
 ## Data source
 
