@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T20:31:18.76Z,jetway-jobs,0.1.0,73,Tung Nguyen,MIT,Jetway Jobs is a Rails engine for serverless background jobs on AWS Lambda. It processes Amazon SQS batches with Active Job and runs recurring jobs from Amazon EventBridge Scheduler. It sets up the worker route and discovers jobs in app/jobs automatically.

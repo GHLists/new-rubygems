@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 20:18 UTC
+## Latest list — 2026-12-14 21:21 UTC
 
-New gems created between 2026-12-14 19:22 UTC and 2026-12-14 20:18 UTC.
+New gems created between 2026-12-14 20:18 UTC and 2026-12-14 21:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T20-18-53-933916Z.csv)
+[Full CSV](data/new-gems-2026-12-14T21-21-39-666147Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 19:25:02 | [actuallytracking](https://rubygems.org/gems/actuallytracking) | 1.0.0 | Actually Tracking | MIT | Send events, user profiles, revenue and groups to Actually Tracking from Ruby a… |
-| 2026-12-14 20:14:20 | [taros_tarot](https://rubygems.org/gems/taros_tarot) | 1.0.0 | Taro Schenker | MIT | Bundle all 78 Rider-Waite-Smith tarot cards with deterministic UTC daily draws,… |
+| 2026-12-14 20:31:18 | [jetway-jobs](https://rubygems.org/gems/jetway-jobs) | 0.1.0 | Tung Nguyen | MIT | Jetway Jobs is a Rails engine for serverless background jobs on AWS Lambda. It… |
 
 ## Data source
 
