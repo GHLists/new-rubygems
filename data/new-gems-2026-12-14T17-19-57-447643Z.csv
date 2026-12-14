@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T16:22:48.699Z,benchdog-migrate,0.1.0,75,Joe Gaudet,MIT,"Benchdog Migrate: the phase machine, the plan rules and the compare rules of a data migration."
+2026-12-14T16:43:38.885Z,rails-automation,0.1.1,58,Floris Christiaansen,MIT,"Mountable Rails engine for JSON automation rules, relative-date scheduling, a DB-backed job sweep, and an ops dashboard."
+2026-12-14T16:50:06.808Z,ruby_kitty,0.1.0,55,HerNextStack,MIT,RubyKitty displays a cute cat and a ruby when Puma boots in development or test.

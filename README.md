@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 16:21 UTC
+## Latest list — 2026-12-14 17:19 UTC
 
-New gems created between 2026-12-14 15:20 UTC and 2026-12-14 16:21 UTC.
+New gems created between 2026-12-14 16:21 UTC and 2026-12-14 17:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T16-21-12-78234Z.csv)
+[Full CSV](data/new-gems-2026-12-14T17-19-57-447643Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 15:20:37 | [kenqe](https://rubygems.org/gems/kenqe) | 0.0.1 | kenqe | MIT | Within your ken. |
-| 2026-12-14 15:21:41 | [pathogen_view_components](https://rubygems.org/gems/pathogen_view_components) | 1.1.23 | Bioinformatics, Public Health… | MIT | Pathogen View Components |
-| 2026-12-14 15:47:13 | [klim](https://rubygems.org/gems/klim) | 0.3.0 | Ozgur Ulukir | MIT | User-level, cross-platform Ruby CLI and optional local dashboard for scheduling… |
+| 2026-12-14 16:22:48 | [benchdog-migrate](https://rubygems.org/gems/benchdog-migrate) | 0.1.0 | Joe Gaudet | MIT | Benchdog Migrate: the phase machine, the plan rules and the compare rules of a… |
+| 2026-12-14 16:43:38 | [rails-automation](https://rubygems.org/gems/rails-automation) | 0.1.1 | Floris Christiaansen | MIT | Mountable Rails engine for JSON automation rules, relative-date scheduling, a D… |
+| 2026-12-14 16:50:06 | [ruby_kitty](https://rubygems.org/gems/ruby_kitty) | 0.1.0 | HerNextStack | MIT | RubyKitty displays a cute cat and a ruby when Puma boots in development or test. |
 
 ## Data source
 
