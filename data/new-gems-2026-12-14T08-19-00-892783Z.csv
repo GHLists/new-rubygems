@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T08:08:49.651Z,line-messaging-client,0.1.0,14,Mike Eirih,MIT,"One operation per LINE Messaging API endpoint, returning dry-monads Results, with long-lived or stateless v3 access tokens, idempotent retry keys, webhook signature verification, rich menus, media downloads and content-agnostic UI builders. Framework-free: the host injects credentials, token storag…"
