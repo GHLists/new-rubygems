@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 21:21 UTC
+## Latest list — 2026-12-14 22:21 UTC
 
-New gems created between 2026-12-14 20:18 UTC and 2026-12-14 21:21 UTC.
+New gems created between 2026-12-14 21:21 UTC and 2026-12-14 22:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T21-21-39-666147Z.csv)
+[Full CSV](data/new-gems-2026-12-14T22-21-59-795337Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 20:31:18 | [jetway-jobs](https://rubygems.org/gems/jetway-jobs) | 0.1.0 | Tung Nguyen | MIT | Jetway Jobs is a Rails engine for serverless background jobs on AWS Lambda. It… |
+| 2026-12-14 21:43:59 | [duel-benchmark](https://rubygems.org/gems/duel-benchmark) | 0.1.0 | Daniel Doubrovkine | MIT | A Duel plugin: c.use :benchmark, scripts: runs benchmark-ips scripts, unchanged… |
+| 2026-12-14 21:49:58 | [orkosi](https://rubygems.org/gems/orkosi) | 0.1.0 | Orkosi | MIT | The official Ruby library for the Orkosi API: create products, run tasks, publi… |
 
 ## Data source
 
