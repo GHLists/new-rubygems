@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T12:16:11.615Z,klim,0.1.1,4,Ozgur Ulukir,MIT,"User-level, cross-platform Ruby CLI and optional local dashboard for scheduling and managing headless coding-agent jobs (agy, claude, codex, opencode, gemini, custom) across local Git repositories with OS-native scheduling (cron, launchd, Task Scheduler)."

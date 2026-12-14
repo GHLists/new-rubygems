@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 10:22 UTC
+## Latest list — 2026-12-14 12:22 UTC
 
-New gems created between 2026-12-14 09:22 UTC and 2026-12-14 10:22 UTC.
+New gems created between 2026-12-14 11:21 UTC and 2026-12-14 12:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T10-22-04-088723Z.csv)
+[Full CSV](data/new-gems-2026-12-14T12-22-06-746264Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 09:39:19 | [fluent-plugin-copytop](https://rubygems.org/gems/fluent-plugin-copytop) | 0.1.0 | copy.top | MIT | Reads the public copy.top API (https://copy.top) and emits its events into Flue… |
-| 2026-12-14 10:13:46 | [mood](https://rubygems.org/gems/mood) | 0.1.0 | halo | MIT | CSS-agnostic Ruby value object for UI meaning and intensity. |
+| 2026-12-14 12:16:11 | [klim](https://rubygems.org/gems/klim) | 0.1.1 | Ozgur Ulukir | MIT | User-level, cross-platform Ruby CLI and optional local dashboard for scheduling… |
 
 ## Data source
 
