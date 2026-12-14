@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T17:51:11.573Z,durable-ruby-code-edit,0.5.0,59,"Durable Programming, LLC",MIT,"Byte-offset edits to Ruby source and ERB templates, targeted with Prism nodes: replace, remove, insert, delete whole lines, rename hash keys, and remove list elements with their commas. Edit sets apply all-or-nothing and overlapping sets are skipped, so formatting and comments outside the changed c…"
+2026-12-14T17:56:29.368Z,openapi-manager,0.1.0,49,"Espago, Mateusz Drewniak",MIT,A CLI program that helps with managing Open API docs. Makes it possible to merge different partial docs to create multiple versions of the API spec.
+2026-12-14T18:07:46.432Z,klim,0.4.1,46,Ozgur Ulukir,MIT,"User-level, cross-platform Ruby CLI and optional local dashboard for scheduling and managing headless coding-agent jobs (agy, claude, codex, opencode, gemini, custom) across local Git repositories with OS-native scheduling (cron, launchd, Task Scheduler)."
+2026-12-14T18:18:19.431Z,bindkit-rails,0.1.0,4,BindKit,,Rails layout helper and signed user tokens for the BindKit messenger
