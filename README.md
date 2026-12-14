@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 09:22 UTC
+## Latest list — 2026-12-14 10:22 UTC
 
-New gems created between 2026-12-14 08:19 UTC and 2026-12-14 09:22 UTC.
+New gems created between 2026-12-14 09:22 UTC and 2026-12-14 10:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T09-22-57-004588Z.csv)
+[Full CSV](data/new-gems-2026-12-14T10-22-04-088723Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 08:47:36 | [solid_interactor](https://rubygems.org/gems/solid_interactor) | 0.2.0 | Eugene Dobrorodnov | MIT | A small service-object mixin. A class that does include SolidInteractor declare… |
+| 2026-12-14 09:39:19 | [fluent-plugin-copytop](https://rubygems.org/gems/fluent-plugin-copytop) | 0.1.0 | copy.top | MIT | Reads the public copy.top API (https://copy.top) and emits its events into Flue… |
+| 2026-12-14 10:13:46 | [mood](https://rubygems.org/gems/mood) | 0.1.0 | halo | MIT | CSS-agnostic Ruby value object for UI meaning and intensity. |
 
 ## Data source
 

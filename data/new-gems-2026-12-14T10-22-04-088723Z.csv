@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T09:39:19.321Z,fluent-plugin-copytop,0.1.0,77,copy.top,MIT,"Reads the public copy.top API (https://copy.top) and emits its events into Fluentd: several top traders buying the same coin, big trades, new theses, or the live tape of tracked traders. No key needed for the alerts. Nothing here places an order. copy.top is independent and not affiliated with fomo…"
+2026-12-14T10:13:46.596Z,mood,0.1.0,10,halo,MIT,CSS-agnostic Ruby value object for UI meaning and intensity.
