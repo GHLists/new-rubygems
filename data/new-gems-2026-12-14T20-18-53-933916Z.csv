@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-14T19:25:02.708Z,actuallytracking,1.0.0,74,Actually Tracking,MIT,"Send events, user profiles, revenue and groups to Actually Tracking from Ruby and Rails apps. Uses only the standard library."
+2026-12-14T20:14:20.198Z,taros_tarot,1.0.0,1,Taro Schenker,MIT,"Bundle all 78 Rider-Waite-Smith tarot cards with deterministic UTC daily draws, unique multi-card spreads, upright and reversed meanings, CLI commands, and an optional Net::HTTP client for the public Taro's Tarot REST API."
