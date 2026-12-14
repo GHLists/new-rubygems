@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 02:20 UTC
+## Latest list — 2026-12-14 03:21 UTC
 
-New gems created between 2026-12-14 01:18 UTC and 2026-12-14 02:20 UTC.
+New gems created between 2026-12-14 02:20 UTC and 2026-12-14 03:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T02-20-15-966389Z.csv)
+[Full CSV](data/new-gems-2026-12-14T03-21-10-626173Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 01:47:23 | [firestore-opentelemetry](https://rubygems.org/gems/firestore-opentelemetry) | 0.2.0 | Keita Oouchi | Apache-2.0 | Emits operation and RPC spans for google-cloud-firestore, aligned with the span… |
-| 2026-12-14 01:50:12 | [syntrix](https://rubygems.org/gems/syntrix) | 0.1.0 | Yudai Takada | MIT | Check whether Ruby source parses on older Ruby versions |
+| 2026-12-14 03:06:58 | [stake](https://rubygems.org/gems/stake) | 0.4.0 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
+| 2026-12-14 03:07:00 | [stake.rb](https://rubygems.org/gems/stake.rb) | 0.4.0 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
 
 ## Data source
 
