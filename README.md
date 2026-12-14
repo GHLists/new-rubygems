@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 04:20 UTC
+## Latest list — 2026-12-14 05:19 UTC
 
-New gems created between 2026-12-14 03:21 UTC and 2026-12-14 04:20 UTC.
+New gems created between 2026-12-14 04:20 UTC and 2026-12-14 05:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T04-20-53-45125Z.csv)
+[Full CSV](data/new-gems-2026-12-14T05-19-26-395715Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 04:17:16 | [stake](https://rubygems.org/gems/stake) | 0.4.1 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
-| 2026-12-14 04:17:18 | [stake.rb](https://rubygems.org/gems/stake.rb) | 0.4.1 | thoran | MIT | A Ruby API client for Stake (hellostake.com) share-trading platform. |
+| 2026-12-14 05:17:36 | [cambrixapi-podcast-data](https://rubygems.org/gems/cambrixapi-podcast-data) | 1.0.0 | CambrixAPI | MIT | Podcast and episode metadata from publishers' RSS feeds, transcripts and full-t… |
 
 ## Data source
 
