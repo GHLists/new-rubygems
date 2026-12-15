@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 04:18 UTC
+## Latest list — 2026-12-15 05:22 UTC
 
-New gems created between 2026-12-15 03:19 UTC and 2026-12-15 04:18 UTC.
+New gems created between 2026-12-15 04:18 UTC and 2026-12-15 05:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T04-18-51-643125Z.csv)
+[Full CSV](data/new-gems-2026-12-15T05-22-06-084444Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 04:02:22 | [the_face_report](https://rubygems.org/gems/the_face_report) | 1.0.0 | Taro Schenker | MIT | Bundle offline 6-shape eyewear, haircut, and beard style guides, the determinis… |
+| 2026-12-15 05:02:58 | [apick-api](https://rubygems.org/gems/apick-api) | 1.0.0 | APICK | MIT | Ruby client for the APICK RESTful API: Korean business lookup, ID verification,… |
 
 ## Data source
 

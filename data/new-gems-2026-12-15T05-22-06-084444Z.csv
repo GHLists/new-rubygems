@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T05:02:58.605Z,apick-api,1.0.0,43,APICK,MIT,"Ruby client for the APICK RESTful API: Korean business lookup, ID verification, OCR, web page to Markdown, parcel tracking, registry and more. 에이픽 RESTful API 클라이언트."
