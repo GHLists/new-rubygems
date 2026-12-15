@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 18:20 UTC
+## Latest list — 2026-12-15 19:21 UTC
 
-New gems created between 2026-12-15 17:21 UTC and 2026-12-15 18:20 UTC.
+New gems created between 2026-12-15 18:20 UTC and 2026-12-15 19:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T18-20-21-777108Z.csv)
+[Full CSV](data/new-gems-2026-12-15T19-21-39-181564Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 17:34:35 | [jekyll-raw-links](https://rubygems.org/gems/jekyll-raw-links) | 0.1.1 | Allison Thackston | MIT | Turn ./ links in Jekyll Markdown into commit-pinned GitHub raw links. |
-| 2026-12-15 17:59:20 | [solar_grid_check](https://rubygems.org/gems/solar_grid_check) | 1.0.0 | SolarGridCheck (Known by One,… | MIT | Pure Ruby 2.6+ library and CLI maintained by SolarGridCheck (Known by One, LLC)… |
-| 2026-12-15 18:13:32 | [ziplogger](https://rubygems.org/gems/ziplogger) | 0.5.0 | ZipLogger | MIT | Ruby client and ::Logger for ZipLogger (https://ziplogger.ai). A logging call n… |
+| 2026-12-15 18:21:43 | [dog_calm_routine](https://rubygems.org/gems/dog_calm_routine) | 1.0.0 | Taro Schenker | MIT | Offline deterministic planning utilities for UK dog owners maintained by Captai… |
+| 2026-12-15 18:30:44 | [gsl-numo](https://rubygems.org/gems/gsl-numo) | 1.0.0 | gsl-numo authors | GPL-3.0-or-later | gsl-numo wraps the double precision API of GNU Scientific Library 2.9 for Ruby… |
+| 2026-12-15 19:18:33 | [domain_probes](https://rubygems.org/gems/domain_probes) | 0.1.0 | Jorge Fernando Alves Feitoza | MIT | Hand-written domain probes that emit events enriched with an ambient, block-sco… |
 
 ## Data source
 
