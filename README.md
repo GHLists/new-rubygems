@@ -9,26 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 13:19 UTC
+## Latest list — 2026-12-15 14:19 UTC
 
-New gems created between 2026-12-15 12:21 UTC and 2026-12-15 13:19 UTC.
+New gems created between 2026-12-15 13:19 UTC and 2026-12-15 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T13-19-13-846489Z.csv)
+[Full CSV](data/new-gems-2026-12-15T14-19-21-089672Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 12:54:33 | [nene_im_astronomy_facts](https://rubygems.org/gems/nene_im_astronomy_facts) | 0.1.0 | I'm Nene | MIT | Lightweight MIT Ruby helper indexing 22 NASA/ESA-verified astronomy Q&A essays… |
-| 2026-12-15 12:54:42 | [nene_im_human_body_facts](https://rubygems.org/gems/nene_im_human_body_facts) | 0.1.0 | I'm Nene | MIT | Lightweight MIT Ruby helper indexing NIH/MedlinePlus-verified human physiology… |
-| 2026-12-15 12:54:52 | [nene_im_escape_velocity](https://rubygems.org/gems/nene_im_escape_velocity) | 0.1.0 | I'm Nene | MIT | Minimal MIT Ruby CLI referencing Earth's 11.2 km/s escape velocity vs 7.9 km/s… |
-| 2026-12-15 12:55:02 | [nene_im_why_questions](https://rubygems.org/gems/nene_im_why_questions) | 0.1.0 | I'm Nene | MIT | Minimal MIT Ruby utility linking to age-graded (3-5, 6-8, 9-12+) science Q&A ex… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
-| 2026-12-15 13:13:11 | [coax](https://rubygems.org/gems/coax) | 0.1.0 | Stanko K.R. | MIT | Coax is a drop-in native C11 accelerator for Rails ActionCable that slashes per… |
+| 2026-12-15 13:26:21 | [not_doing](https://rubygems.org/gems/not_doing) | 0.1.0 | Syed Aslam | MIT | Reads a Rails app's Gemfile.lock and source, and lists the gems and code it sti… |
+| 2026-12-15 13:46:25 | [half_a_cow_club](https://rubygems.org/gems/half_a_cow_club) | 1.0.0 | Half a Cow Club, Known by One… | MIT | Calculate packaged beef yields, normalize hanging/live/packaged/flat share quot… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 14:02:28 | [coax](https://rubygems.org/gems/coax) | 0.2.1 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
 
 ## Data source
 
