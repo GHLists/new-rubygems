@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 19:21 UTC
+## Latest list — 2026-12-15 20:20 UTC
 
-New gems created between 2026-12-15 18:20 UTC and 2026-12-15 19:21 UTC.
+New gems created between 2026-12-15 19:21 UTC and 2026-12-15 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T19-21-39-181564Z.csv)
+[Full CSV](data/new-gems-2026-12-15T20-20-47-050901Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 18:21:43 | [dog_calm_routine](https://rubygems.org/gems/dog_calm_routine) | 1.0.0 | Taro Schenker | MIT | Offline deterministic planning utilities for UK dog owners maintained by Captai… |
-| 2026-12-15 18:30:44 | [gsl-numo](https://rubygems.org/gems/gsl-numo) | 1.0.0 | gsl-numo authors | GPL-3.0-or-later | gsl-numo wraps the double precision API of GNU Scientific Library 2.9 for Ruby… |
-| 2026-12-15 19:18:33 | [domain_probes](https://rubygems.org/gems/domain_probes) | 0.1.0 | Jorge Fernando Alves Feitoza | MIT | Hand-written domain probes that emit events enriched with an ambient, block-sco… |
+| 2026-12-15 19:33:45 | [tattoo_stencil_calc](https://rubygems.org/gems/tattoo_stencil_calc) | 1.0.0 | DesignMyInk (Known By One LLC) | MIT | Zero-dependency Ruby library and CLI maintained by DesignMyInk (Known By One LL… |
+| 2026-12-15 20:07:43 | [gridwright](https://rubygems.org/gems/gridwright) | 1.0.0 | Known by One, LLC | MIT | Pure Ruby 2.6+ library and CLI implementing GridWright's deterministic off-grid… |
+| 2026-12-15 20:15:23 | [aws-sdk-codaaccess](https://rubygems.org/gems/aws-sdk-codaaccess) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS IAM CODA Access. This gem is part of the AWS SDK… |
+| 2026-12-15 20:15:23 | [aws-sdk-coda](https://rubygems.org/gems/aws-sdk-coda) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS IAM CODA. This gem is part of the AWS SDK for Rub… |
 
 ## Data source
 

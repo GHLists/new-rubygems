@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T19:33:45.161Z,tattoo_stencil_calc,1.0.0,66,DesignMyInk (Known By One LLC),MIT,"Zero-dependency Ruby library and CLI maintained by DesignMyInk (Known By One LLC) for converting physical stencil dimensions to 150/300/600 DPI pixel canvases, calculating Spirit 8.5x14 / Letter / A4 sheet tiling, cylindrical limb-wrap projection, needle negative-space floors, and multi-session pla…"
+2026-12-15T20:07:43.83Z,gridwright,1.0.0,23,"Known by One, LLC",MIT,"Pure Ruby 2.6+ library and CLI implementing GridWright's deterministic off-grid power and electrical engineering calculators: load audit and peak surge, solar array sizing and MPPT cold-weather Voc, LiFePO4/AGM/lead-acid battery bank sizing with Peukert runtime and resting voltage-to-SoC, inverter…"
+2026-12-15T20:15:23.541Z,aws-sdk-codaaccess,1.0.0,0,Amazon Web Services,Apache-2.0,Official AWS Ruby gem for AWS IAM CODA Access. This gem is part of the AWS SDK for Ruby.
+2026-12-15T20:15:23.59Z,aws-sdk-coda,1.0.0,0,Amazon Web Services,Apache-2.0,Official AWS Ruby gem for AWS IAM CODA. This gem is part of the AWS SDK for Ruby.
