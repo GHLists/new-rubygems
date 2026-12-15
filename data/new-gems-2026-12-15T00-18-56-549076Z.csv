@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T00:12:22.506Z,ipfly,1.0.0,7,IPFly,MIT,"Look up IPv4 and IPv6 addresses with IPFly. Includes caching, retries, bounded batch lookups and time zone, country and network data."

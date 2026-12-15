@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-14 22:21 UTC
+## Latest list — 2026-12-15 00:18 UTC
 
-New gems created between 2026-12-14 21:21 UTC and 2026-12-14 22:21 UTC.
+New gems created between 2026-12-14 23:20 UTC and 2026-12-15 00:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-14T22-21-59-795337Z.csv)
+[Full CSV](data/new-gems-2026-12-15T00-18-56-549076Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-14 21:43:59 | [duel-benchmark](https://rubygems.org/gems/duel-benchmark) | 0.1.0 | Daniel Doubrovkine | MIT | A Duel plugin: c.use :benchmark, scripts: runs benchmark-ips scripts, unchanged… |
-| 2026-12-14 21:49:58 | [orkosi](https://rubygems.org/gems/orkosi) | 0.1.0 | Orkosi | MIT | The official Ruby library for the Orkosi API: create products, run tasks, publi… |
+| 2026-12-15 00:12:22 | [ipfly](https://rubygems.org/gems/ipfly) | 1.0.0 | IPFly | MIT | Look up IPv4 and IPv6 addresses with IPFly. Includes caching, retries, bounded… |
 
 ## Data source
 
