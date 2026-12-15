@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 17:21 UTC
+## Latest list — 2026-12-15 18:20 UTC
 
-New gems created between 2026-12-15 16:20 UTC and 2026-12-15 17:21 UTC.
+New gems created between 2026-12-15 17:21 UTC and 2026-12-15 18:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T17-21-25-568679Z.csv)
+[Full CSV](data/new-gems-2026-12-15T18-20-21-777108Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 16:37:19 | [durable-ruby-upgrade-helper](https://rubygems.org/gems/durable-ruby-upgrade-helper) | 0.5.0 | Durable Programming, LLC | MIT | Scans Ruby and Rails projects for code that newer releases of Ruby, Rails, or o… |
-| 2026-12-15 16:54:10 | [uk_gold_hallmarks](https://rubygems.org/gems/uk_gold_hallmarks) | 1.0.0 | Known by One, LLC | MIT | Pure Ruby 2.6+ reference library and CLI for UK statutory gold, silver, and pla… |
-| 2026-12-15 17:14:35 | [oneai-a2eb8a4c](https://rubygems.org/gems/oneai-a2eb8a4c) | 0.1.0 | Site AI | MIT | A minimal Ruby gem published by Site AI to verify package publishing and readba… |
-| 2026-12-15 17:19:54 | [fs-ddiestra-dfs-sdk](https://rubygems.org/gems/fs-ddiestra-dfs-sdk) | 1.0.0 | DFS | Apache-2.0 | The DFS Ruby library provides convenient access to the DFS API from Ruby. |
+| 2026-12-15 17:34:35 | [jekyll-raw-links](https://rubygems.org/gems/jekyll-raw-links) | 0.1.1 | Allison Thackston | MIT | Turn ./ links in Jekyll Markdown into commit-pinned GitHub raw links. |
+| 2026-12-15 17:59:20 | [solar_grid_check](https://rubygems.org/gems/solar_grid_check) | 1.0.0 | SolarGridCheck (Known by One,… | MIT | Pure Ruby 2.6+ library and CLI maintained by SolarGridCheck (Known by One, LLC)… |
+| 2026-12-15 18:13:32 | [ziplogger](https://rubygems.org/gems/ziplogger) | 0.5.0 | ZipLogger | MIT | Ruby client and ::Logger for ZipLogger (https://ziplogger.ai). A logging call n… |
 
 ## Data source
 

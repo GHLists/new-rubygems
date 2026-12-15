@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T17:34:35.967Z,jekyll-raw-links,0.1.1,72,Allison Thackston,MIT,Turn ./ links in Jekyll Markdown into commit-pinned GitHub raw links.
+2026-12-15T17:59:20.555Z,solar_grid_check,1.0.0,44,"SolarGridCheck (Known by One, LLC)",MIT,"Pure Ruby 2.6+ library and CLI maintained by SolarGridCheck (Known by One, LLC) providing indicative UK solar PV yield, savings, DESNZ 2026 CO2 offset (0.131 kgCO2e/kWh), and payback estimates across all 121 UK postcode areas and 12 UK regions using SolarGridCheck conservative UK regional benchmark…"
+2026-12-15T18:13:32.951Z,ziplogger,0.5.0,1,ZipLogger,MIT,"Ruby client and ::Logger for ZipLogger (https://ziplogger.ai). A logging call never blocks and never raises: entries buffer in a bounded queue and ship as NDJSON batches with retry and backoff (429-aware), drop-on-backpressure, and automatic enrichment (source, release, commit SHA, environment, hos…"
