@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T06:02:52.092Z,aivideochat_webrtc_probe,0.1.0,32,Tengda AI Tools,MIT,Lightweight Ruby HTTP probe verifying availability and headers for AIVideoChat real-time browser AI voice and video call endpoints.
+2026-12-15T06:03:23.294Z,videochat_omezy_probe,0.1.0,33,Tengda AI Tools,MIT,Lightweight Ruby HTTP probe checking status and response latency for VideoChat.im browser video chat review and alternative directories.
+2026-12-15T06:03:54.83Z,grokvideo_upscaler_probe,0.1.0,32,Tengda AI Tools,MIT,Minimal Ruby CLI probe verifying reachability of GrokVideo browser video upscaling and image-to-video endpoints.
+2026-12-15T06:04:26.772Z,nene_mcp_storyboard_probe,0.1.0,33,Tengda AI Tools,MIT,Minimal Ruby CLI probe verifying availability of NENE Video remote MCP motion storyboard and video composition pages.

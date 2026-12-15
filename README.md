@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 05:22 UTC
+## Latest list — 2026-12-15 06:21 UTC
 
-New gems created between 2026-12-15 04:18 UTC and 2026-12-15 05:22 UTC.
+New gems created between 2026-12-15 05:22 UTC and 2026-12-15 06:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T05-22-06-084444Z.csv)
+[Full CSV](data/new-gems-2026-12-15T06-21-28-611409Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 05:02:58 | [apick-api](https://rubygems.org/gems/apick-api) | 1.0.0 | APICK | MIT | Ruby client for the APICK RESTful API: Korean business lookup, ID verification,… |
+| 2026-12-15 06:02:52 | [aivideochat_webrtc_probe](https://rubygems.org/gems/aivideochat_webrtc_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight Ruby HTTP probe verifying availability and headers for AIVideoChat… |
+| 2026-12-15 06:03:23 | [videochat_omezy_probe](https://rubygems.org/gems/videochat_omezy_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight Ruby HTTP probe checking status and response latency for VideoChat.… |
+| 2026-12-15 06:03:54 | [grokvideo_upscaler_probe](https://rubygems.org/gems/grokvideo_upscaler_probe) | 0.1.0 | Tengda AI Tools | MIT | Minimal Ruby CLI probe verifying reachability of GrokVideo browser video upscal… |
+| 2026-12-15 06:04:26 | [nene_mcp_storyboard_probe](https://rubygems.org/gems/nene_mcp_storyboard_probe) | 0.1.0 | Tengda AI Tools | MIT | Minimal Ruby CLI probe verifying availability of NENE Video remote MCP motion s… |
 
 ## Data source
 
