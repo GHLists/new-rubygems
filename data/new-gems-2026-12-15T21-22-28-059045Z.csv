@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T20:26:13.345Z,sweego,0.1.0,88,Level UP Solutions,MIT,"A client for the Sweego transactional email API (https://www.sweego.io): sends single and bulk emails, turns a Mail::Message into an API call, and verifies and reads Sweego's webhooks. Rails apps use it through sweego-rails."
+2026-12-15T20:39:41.892Z,get-skipper,0.1.0,73,Skipper,MIT,Enable or disable tests without changing code: update a date in a Google Sheet.
+2026-12-15T20:44:52.863Z,uk_probate_iht,1.0.0,61,Known By One LLC,MIT,"Offline pure-Ruby library and CLI maintained by Probate Value (Known By One LLC) providing 2026/27 UK Inheritance Tax statutory calculations (NRB, RNRB, £2M taper, transferable allowances, Schedule 1A 36% charity rate, excepted-estate vs IHT400 classification), IHT400/IHT407 executor asset register…"
+2026-12-15T20:51:41.164Z,i19,0.0.0,51,Max Bernstein,MIT,placeholder

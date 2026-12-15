@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 20:20 UTC
+## Latest list — 2026-12-15 21:22 UTC
 
-New gems created between 2026-12-15 19:21 UTC and 2026-12-15 20:20 UTC.
+New gems created between 2026-12-15 20:20 UTC and 2026-12-15 21:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T20-20-47-050901Z.csv)
+[Full CSV](data/new-gems-2026-12-15T21-22-28-059045Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 19:33:45 | [tattoo_stencil_calc](https://rubygems.org/gems/tattoo_stencil_calc) | 1.0.0 | DesignMyInk (Known By One LLC) | MIT | Zero-dependency Ruby library and CLI maintained by DesignMyInk (Known By One LL… |
-| 2026-12-15 20:07:43 | [gridwright](https://rubygems.org/gems/gridwright) | 1.0.0 | Known by One, LLC | MIT | Pure Ruby 2.6+ library and CLI implementing GridWright's deterministic off-grid… |
-| 2026-12-15 20:15:23 | [aws-sdk-codaaccess](https://rubygems.org/gems/aws-sdk-codaaccess) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS IAM CODA Access. This gem is part of the AWS SDK… |
-| 2026-12-15 20:15:23 | [aws-sdk-coda](https://rubygems.org/gems/aws-sdk-coda) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for AWS IAM CODA. This gem is part of the AWS SDK for Rub… |
+| 2026-12-15 20:26:13 | [sweego](https://rubygems.org/gems/sweego) | 0.1.0 | Level UP Solutions | MIT | A client for the Sweego transactional email API (https://www.sweego.io): sends… |
+| 2026-12-15 20:39:41 | [get-skipper](https://rubygems.org/gems/get-skipper) | 0.1.0 | Skipper | MIT | Enable or disable tests without changing code: update a date in a Google Sheet. |
+| 2026-12-15 20:44:52 | [uk_probate_iht](https://rubygems.org/gems/uk_probate_iht) | 1.0.0 | Known By One LLC | MIT | Offline pure-Ruby library and CLI maintained by Probate Value (Known By One LLC… |
+| 2026-12-15 20:51:41 | [i19](https://rubygems.org/gems/i19) | 0.0.0 | Max Bernstein | MIT | placeholder |
 
 ## Data source
 
