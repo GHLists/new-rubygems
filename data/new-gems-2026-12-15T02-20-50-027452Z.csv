@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T01:39:54.911Z,verified_download,0.2.3,69,shuh,MIT,"Scoped, expiring download links and private file delivery for Rails"
+2026-12-15T01:56:34.879Z,wag-rails,0.1.0,54,Yoshiharu,MIT,"Verifies Workload Authorization Grants (draft-carleton-workload-authz-grant), the short-lived JWTs that an agent platform signs so that an AI agent can obtain an access token under its own identity, and helps a Rails authorization server answer the jwt-bearer token request."

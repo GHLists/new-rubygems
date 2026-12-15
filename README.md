@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 00:18 UTC
+## Latest list — 2026-12-15 02:20 UTC
 
-New gems created between 2026-12-14 23:20 UTC and 2026-12-15 00:18 UTC.
+New gems created between 2026-12-15 01:21 UTC and 2026-12-15 02:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T00-18-56-549076Z.csv)
+[Full CSV](data/new-gems-2026-12-15T02-20-50-027452Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 00:12:22 | [ipfly](https://rubygems.org/gems/ipfly) | 1.0.0 | IPFly | MIT | Look up IPv4 and IPv6 addresses with IPFly. Includes caching, retries, bounded… |
+| 2026-12-15 01:39:54 | [verified_download](https://rubygems.org/gems/verified_download) | 0.2.3 | shuh | MIT | Scoped, expiring download links and private file delivery for Rails |
+| 2026-12-15 01:56:34 | [wag-rails](https://rubygems.org/gems/wag-rails) | 0.1.0 | Yoshiharu | MIT | Verifies Workload Authorization Grants (draft-carleton-workload-authz-grant), t… |
 
 ## Data source
 
