@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T16:37:19.287Z,durable-ruby-upgrade-helper,0.5.0,62,"Durable Programming, LLC",MIT,"Scans Ruby and Rails projects for code that newer releases of Ruby, Rails, or other gems deprecated or removed (File.exists?, taint, before_filter, render text:, update_attributes, positional serialize arguments, renamed configuration, and more), judged against the versions in Gemfile.lock or a --t…"
+2026-12-15T16:54:10.536Z,uk_gold_hallmarks,1.0.0,50,"Known by One, LLC",MIT,"Pure Ruby 2.6+ reference library and CLI for UK statutory gold, silver, and platinum hallmarks (Hallmarking Act 1973), the 4 UK Assay Offices, deterministic GBP scrap gold melt and typical dealer payout range maths from caller-supplied spot prices, Royal Mint Sovereign and Britannia plus Krugerrand…"
+2026-12-15T17:14:35.308Z,oneai-a2eb8a4c,0.1.0,1,Site AI,MIT,A minimal Ruby gem published by Site AI to verify package publishing and readback on RubyGems.org.
+2026-12-15T17:19:54.776Z,fs-ddiestra-dfs-sdk,1.0.0,0,DFS,Apache-2.0,The DFS Ruby library provides convenient access to the DFS API from Ruby.

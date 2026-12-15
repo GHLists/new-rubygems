@@ -9,26 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 16:20 UTC
+## Latest list — 2026-12-15 17:21 UTC
 
-New gems created between 2026-12-15 15:18 UTC and 2026-12-15 16:20 UTC.
+New gems created between 2026-12-15 16:20 UTC and 2026-12-15 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T16-20-43-920429Z.csv)
+[Full CSV](data/new-gems-2026-12-15T17-21-25-568679Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 15:41:47 | [apimodels-sdk](https://rubygems.org/gems/apimodels-sdk) | 0.1.0 | APIMODELS | MIT | Zero-dependency Ruby SDK for APIMODELS (https://apimodels.app) — unified multim… |
-| 2026-12-15 15:47:53 | [agent_trail](https://rubygems.org/gems/agent_trail) | 0.1.0 | KAIBYAKU K.K | MIT | Rails logger that writes LLM events compatible with the BigQuery Agent Analytic… |
-| 2026-12-15 15:58:43 | [dalinplug_billing](https://rubygems.org/gems/dalinplug_billing) | 0.1.0 | Dalinplug | MIT | Dalinplug Billing SDK: checkout sessions, plan checks, usage limits and webhook… |
-| 2026-12-15 16:09:04 | [silver-palace-cheat](https://rubygems.org/gems/silver-palace-cheat) | 1.0.0 | Silver Palace Trainer Project | MIT | Silver Palace cheat / trainer overlay for Windows: a tabbed control panel cover… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
-| 2026-12-15 16:13:02 | [coax](https://rubygems.org/gems/coax) | 0.2.2 | Stanko K.R. | MIT | Coax is a drop-in native accelerator for ActionCable. Same Channels, same Conne… |
+| 2026-12-15 16:37:19 | [durable-ruby-upgrade-helper](https://rubygems.org/gems/durable-ruby-upgrade-helper) | 0.5.0 | Durable Programming, LLC | MIT | Scans Ruby and Rails projects for code that newer releases of Ruby, Rails, or o… |
+| 2026-12-15 16:54:10 | [uk_gold_hallmarks](https://rubygems.org/gems/uk_gold_hallmarks) | 1.0.0 | Known by One, LLC | MIT | Pure Ruby 2.6+ reference library and CLI for UK statutory gold, silver, and pla… |
+| 2026-12-15 17:14:35 | [oneai-a2eb8a4c](https://rubygems.org/gems/oneai-a2eb8a4c) | 0.1.0 | Site AI | MIT | A minimal Ruby gem published by Site AI to verify package publishing and readba… |
+| 2026-12-15 17:19:54 | [fs-ddiestra-dfs-sdk](https://rubygems.org/gems/fs-ddiestra-dfs-sdk) | 1.0.0 | DFS | Apache-2.0 | The DFS Ruby library provides convenient access to the DFS API from Ruby. |
 
 ## Data source
 
