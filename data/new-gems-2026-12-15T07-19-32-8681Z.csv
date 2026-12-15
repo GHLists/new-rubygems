@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T06:32:40.965Z,crawlora-livescore,0.1.0,66,Crawlora,MIT,"Ruby client for Crawlora's hosted LiveScore API. Access live and dated scores, match statistics, competitions, teams, players, search, and news. Requires a Crawlora API key."
+2026-12-15T06:35:29.896Z,crawlora-netshort,0.1.0,71,Crawlora,MIT,"Ruby client for Crawlora's hosted NetShort API. Access short-drama discovery, search, genres, labels, rankings, and public title details. Requires a Crawlora API key."
+2026-12-15T06:35:37.432Z,crawlora-hltv,0.1.0,66,Crawlora,MIT,"Ruby client for Crawlora's hosted HLTV API. Access Counter-Strike fixtures, results, events, rankings, teams, players, coaches, transfers, and news. Requires a Crawlora API key."
+2026-12-15T06:55:59.473Z,verified_download,0.4.0,46,shuh,MIT,"Scoped, expiring download links and private file delivery for Rails"

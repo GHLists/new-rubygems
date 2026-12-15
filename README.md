@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 06:21 UTC
+## Latest list — 2026-12-15 07:19 UTC
 
-New gems created between 2026-12-15 05:22 UTC and 2026-12-15 06:21 UTC.
+New gems created between 2026-12-15 06:21 UTC and 2026-12-15 07:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T06-21-28-611409Z.csv)
+[Full CSV](data/new-gems-2026-12-15T07-19-32-8681Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 06:02:52 | [aivideochat_webrtc_probe](https://rubygems.org/gems/aivideochat_webrtc_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight Ruby HTTP probe verifying availability and headers for AIVideoChat… |
-| 2026-12-15 06:03:23 | [videochat_omezy_probe](https://rubygems.org/gems/videochat_omezy_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight Ruby HTTP probe checking status and response latency for VideoChat.… |
-| 2026-12-15 06:03:54 | [grokvideo_upscaler_probe](https://rubygems.org/gems/grokvideo_upscaler_probe) | 0.1.0 | Tengda AI Tools | MIT | Minimal Ruby CLI probe verifying reachability of GrokVideo browser video upscal… |
-| 2026-12-15 06:04:26 | [nene_mcp_storyboard_probe](https://rubygems.org/gems/nene_mcp_storyboard_probe) | 0.1.0 | Tengda AI Tools | MIT | Minimal Ruby CLI probe verifying availability of NENE Video remote MCP motion s… |
+| 2026-12-15 06:32:40 | [crawlora-livescore](https://rubygems.org/gems/crawlora-livescore) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted LiveScore API. Access live and dated scores,… |
+| 2026-12-15 06:35:29 | [crawlora-netshort](https://rubygems.org/gems/crawlora-netshort) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted NetShort API. Access short-drama discovery, s… |
+| 2026-12-15 06:35:37 | [crawlora-hltv](https://rubygems.org/gems/crawlora-hltv) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted HLTV API. Access Counter-Strike fixtures, res… |
+| 2026-12-15 06:55:59 | [verified_download](https://rubygems.org/gems/verified_download) | 0.4.0 | shuh | MIT | Scoped, expiring download links and private file delivery for Rails |
 
 ## Data source
 
