@@ -9,31 +9,36 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-15 10:22 UTC
+## Latest list — 2026-12-15 11:22 UTC
 
-New gems created between 2026-12-15 09:21 UTC and 2026-12-15 10:22 UTC.
+New gems created between 2026-12-15 10:22 UTC and 2026-12-15 11:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-15T10-22-11-743325Z.csv)
+[Full CSV](data/new-gems-2026-12-15T11-22-23-43987Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-15 09:50:53 | [crawlora-opensea](https://rubygems.org/gems/crawlora-opensea) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted OpenSea API. Access NFT collections, items, r… |
-| 2026-12-15 09:51:09 | [crawlora-motogp](https://rubygems.org/gems/crawlora-motogp) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted MotoGP API. Access seasons, riders, race even… |
-| 2026-12-15 09:51:33 | [crawlora-goodreads](https://rubygems.org/gems/crawlora-goodreads) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Goodreads API. Access book search, editions,… |
-| 2026-12-15 09:51:43 | [crawlora-pgatour](https://rubygems.org/gems/crawlora-pgatour) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted PGA TOUR API. Access tournament schedules, le… |
-| 2026-12-15 09:51:48 | [crawlora-itchio](https://rubygems.org/gems/crawlora-itchio) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted itch.io API. Access indie games, creators, ga… |
-| 2026-12-15 09:52:08 | [crawlora-coingecko](https://rubygems.org/gems/crawlora-coingecko) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted CoinGecko API. Access cryptocurrency markets,… |
-| 2026-12-15 09:52:12 | [crawlora-kalshi](https://rubygems.org/gems/crawlora-kalshi) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Kalshi API. Access public prediction markets,… |
-| 2026-12-15 09:52:17 | [crawlora-nhl](https://rubygems.org/gems/crawlora-nhl) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted NHL API. Access team schedules, rosters, scor… |
-| 2026-12-15 09:52:57 | [crawlora-substack](https://rubygems.org/gems/crawlora-substack) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Substack API. Access public publications, pos… |
-| 2026-12-15 09:53:08 | [crawlora-scryfall](https://rubygems.org/gems/crawlora-scryfall) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Scryfall API. Access Magic: The Gathering car… |
-| 2026-12-15 09:53:10 | [crawlora-ticketmaster](https://rubygems.org/gems/crawlora-ticketmaster) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Ticketmaster API. Access event discovery, att… |
-| 2026-12-15 09:53:16 | [crawlora-formula1](https://rubygems.org/gems/crawlora-formula1) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Formula 1 API. Access race calendars, session… |
-| 2026-12-15 09:53:32 | [crawlora-wta](https://rubygems.org/gems/crawlora-wta) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted WTA API. Access tennis rankings, tournament s… |
-| 2026-12-15 09:54:22 | [crawlora-cricinfo](https://rubygems.org/gems/crawlora-cricinfo) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted ESPNcricinfo API. Access cricket scores, matc… |
-| 2026-12-15 09:54:24 | [crawlora-songkick](https://rubygems.org/gems/crawlora-songkick) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Songkick API. Access concert discovery, artis… |
-| 2026-12-15 09:54:34 | [crawlora-sportskeeda](https://rubygems.org/gems/crawlora-sportskeeda) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Sportskeeda API. Access sports news, league s… |
-| 2026-12-15 09:54:55 | [crawlora-justwatch](https://rubygems.org/gems/crawlora-justwatch) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted JustWatch API. Access streaming availability,… |
+| 2026-12-15 10:33:40 | [trkit](https://rubygems.org/gems/trkit) | 0.5.1 | akiciemir | Apache-2.0 | Turkish-aware lower/upper/title (I/ı, İ/i), cleaning and folding, slugs, mojiba… |
+| 2026-12-15 10:35:33 | [crawlora-craigslist](https://rubygems.org/gems/crawlora-craigslist) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Craigslist API. Access classified listings, g… |
+| 2026-12-15 10:36:34 | [crawlora-pokedata](https://rubygems.org/gems/crawlora-pokedata) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted PokeData API. Access trading card and sealed… |
+| 2026-12-15 10:36:46 | [crawlora-psa](https://rubygems.org/gems/crawlora-psa) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted PSA API. Access certification, population rep… |
+| 2026-12-15 10:37:11 | [crawlora-shopee](https://rubygems.org/gems/crawlora-shopee) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Shopee API. Access regional storefronts, cate… |
+| 2026-12-15 10:37:30 | [crawlora-shein](https://rubygems.org/gems/crawlora-shein) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted SHEIN API. Access country catalogs, brands, p… |
+| 2026-12-15 10:37:42 | [crawlora-spothero](https://rubygems.org/gems/crawlora-spothero) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted SpotHero API. Access parking facilities, airp… |
+| 2026-12-15 10:37:44 | [crawlora-trustpilot](https://rubygems.org/gems/crawlora-trustpilot) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Trustpilot API. Access business discovery, re… |
+| 2026-12-15 10:38:33 | [crawlora-levelsfyi](https://rubygems.org/gems/crawlora-levelsfyi) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Levels.fyi API. Access salary benchmarks, com… |
+| 2026-12-15 10:38:54 | [crawlora-nascar](https://rubygems.org/gems/crawlora-nascar) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted NASCAR API. Access race schedules, tracks, we… |
+| 2026-12-15 10:39:09 | [crawlora-bluesky](https://rubygems.org/gems/crawlora-bluesky) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Bluesky API. Access public profiles, feeds, s… |
+| 2026-12-15 10:39:15 | [crawlora-serebii](https://rubygems.org/gems/crawlora-serebii) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Serebii API. Access Pokédex entries, moves, a… |
+| 2026-12-15 10:39:23 | [crawlora-producthunt](https://rubygems.org/gems/crawlora-producthunt) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Product Hunt API. Access product discovery, l… |
+| 2026-12-15 10:39:54 | [crawlora-etsy](https://rubygems.org/gems/crawlora-etsy) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Etsy API. Access marketplace listings, shops,… |
+| 2026-12-15 10:40:04 | [crawlora-shopify](https://rubygems.org/gems/crawlora-shopify) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Shopify API. Access store metadata, products,… |
+| 2026-12-15 10:40:17 | [crawlora-hemmings](https://rubygems.org/gems/crawlora-hemmings) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Hemmings API. Access collector vehicle classi… |
+| 2026-12-15 10:40:32 | [crawlora-seatgeek](https://rubygems.org/gems/crawlora-seatgeek) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted SeatGeek API. Access event search, performers… |
+| 2026-12-15 10:40:35 | [crawlora-stubhub](https://rubygems.org/gems/crawlora-stubhub) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted StubHub API. Access ticketed event search, ca… |
+| 2026-12-15 10:40:47 | [crawlora-openf1](https://rubygems.org/gems/crawlora-openf1) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted OpenF1 API. Access Formula 1 meetings, sessio… |
+| 2026-12-15 10:40:56 | [crawlora-sec](https://rubygems.org/gems/crawlora-sec) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted SEC EDGAR API. Access public filings, company… |
+| 2026-12-15 10:42:31 | [crawlora-mtggoldfish](https://rubygems.org/gems/crawlora-mtggoldfish) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted MTGGoldfish API. Access Magic card prices, de… |
+| 2026-12-15 10:49:24 | [tradinglookup](https://rubygems.org/gems/tradinglookup) | 0.1.0 | TradingLookup | MIT | Stdlib-only, read-only Ruby client for TradingLookup public datasets covering p… |
 
 ## Data source
 
