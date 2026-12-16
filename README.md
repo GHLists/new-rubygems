@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 18:21 UTC
+## Latest list — 2026-12-16 19:22 UTC
 
-New gems created between 2026-12-16 17:19 UTC and 2026-12-16 18:21 UTC.
+New gems created between 2026-12-16 18:21 UTC and 2026-12-16 19:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T18-21-11-720014Z.csv)
+[Full CSV](data/new-gems-2026-12-16T19-22-10-311875Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 17:23:10 | [metanorma-jcgm](https://rubygems.org/gems/metanorma-jcgm) | 0.1.1 | Ribose Inc. | BSD-2-Clause | metanorma-jcgm lets you write Joint Committee for Guides in Metrology (JCGM) do… |
-| 2026-12-16 17:53:23 | [dataframe](https://rubygems.org/gems/dataframe) | 1.0 | Juha Korpela | MIT | Expandable grouped tables, portable column expressions, and statistical operati… |
-| 2026-12-16 17:53:55 | [cronradar-sidekiq](https://rubygems.org/gems/cronradar-sidekiq) | 0.1.0 | CronRadar | MIT | Discovers the scheduled jobs in sidekiq-cron and sidekiq-scheduler, keeps them… |
-| 2026-12-16 18:10:59 | [rails-observe](https://rubygems.org/gems/rails-observe) | 0.1.1 | Jeferson Brito | MIT | The in-app half of rails-observe, an alpha release. It tags every span and even… |
+| 2026-12-16 19:15:11 | [adupoyu-toolbox](https://rubygems.org/gems/adupoyu-toolbox) | 0.1.2 | Lemmah | MIT | Adupoyu toolbox is just a collection of home brewed utilities to speed up repet… |
 
 ## Data source
 
