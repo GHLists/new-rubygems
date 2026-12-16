@@ -9,18 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 16:22 UTC
+## Latest list — 2026-12-16 17:19 UTC
 
-New gems created between 2026-12-16 15:18 UTC and 2026-12-16 16:22 UTC.
+New gems created between 2026-12-16 16:22 UTC and 2026-12-16 17:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T16-22-20-551466Z.csv)
+[Full CSV](data/new-gems-2026-12-16T17-19-19-554528Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 15:44:48 | [material_takeoff](https://rubygems.org/gems/material_takeoff) | 1.0.0 | HowMuchStuff (Known by One, L… | MIT | Deterministic construction and landscaping material takeoff calculations for ag… |
-| 2026-12-16 15:53:35 | [surfside-tracker](https://rubygems.org/gems/surfside-tracker) | 0.1.0 | Surfside | MIT | Product views, cart changes, checkouts, purchases and refunds for Surfside, sen… |
-| 2026-12-16 16:01:43 | [rails-observe-toolkit](https://rubygems.org/gems/rails-observe-toolkit) | 0.1.0 | Jeferson Brito | MIT | The out-of-process half of rails-observe, an alpha release. It reads an app's t… |
-| 2026-12-16 16:02:20 | [sweego](https://rubygems.org/gems/sweego) | 0.1.1 | Level UP Solutions | MIT | A client for the Sweego transactional email API (https://www.sweego.io): sends… |
+| 2026-12-16 16:32:38 | [exponentialcms-client](https://rubygems.org/gems/exponentialcms-client) | 0.0.1 | 7x | MIT; LGPL-2.1-or-later; GPL-2… | The content REST API (/api/content/v1) of Exponential, generated from the kerne… |
+| 2026-12-16 16:33:21 | [bsm_greeks](https://rubygems.org/gems/bsm_greeks) | 1.0.0 | Options Trading Simulator (Kn… | MIT | Pure Ruby textbook Black-Scholes-Merton option pricing, the five Greeks (delta,… |
+| 2026-12-16 16:49:07 | [us_water_hardness](https://rubygems.org/gems/us_water_hardness) | 1.0.0 | WaterHardnessLab | MIT | Deterministic Ruby library and CLI for exact water hardness unit conversions (G… |
+| 2026-12-16 16:58:35 | [dmc_palette](https://rubygems.org/gems/dmc_palette) | 1.0.0 | Taro Schenker | MIT | Pure-Ruby library and CLI for sRGB to CIELAB (D65) conversion, CIE76/CIEDE2000… |
+| 2026-12-16 16:59:10 | [perfume_math](https://rubygems.org/gems/perfume_math) | 1.0.0 | Taro Schenker | MIT | Mass-based perfumery formulation arithmetic (formula scaling, stock dilution, s… |
+| 2026-12-16 17:16:02 | [sweego-rails](https://rubygems.org/gems/sweego-rails) | 0.1.0 | Level UP Solutions | MIT | Adds a :sweego delivery method to Action Mailer, which sends through the Sweego… |
 
 ## Data source
 
