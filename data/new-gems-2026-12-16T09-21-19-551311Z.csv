@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T08:45:33.687Z,roamify,0.1.0,61,Roamify,MIT,Official Ruby SDK for the Roamify partner API. No runtime dependencies: it uses Net::HTTP from the standard library and models generated from the OpenAPI description.
+2026-12-16T09:00:43.547Z,spin-storage,0.1.0,37,SpinStorage contributors,MIT,"Streamed put, get, metadata, exist? and delete behind one small interface, with generated keys and all-or-nothing writes. Compiles natively with Spinel."
+2026-12-16T09:19:24.765Z,spin-jobs,0.1.0,0,SpinJobs contributors,MIT,"A job queue on spin-off. Enqueue in the app's transaction, run jobs in a worker process, at least once. Compiles natively with Spinel."
+2026-12-16T09:19:40.593Z,spin-cache,0.1.0,0,SpinCache contributors,MIT,"read, write, fetch, delete and prune String values per namespace, with millisecond TTLs, on spin-off. Compiles natively with Spinel."

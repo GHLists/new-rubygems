@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 08:21 UTC
+## Latest list — 2026-12-16 09:21 UTC
 
-New gems created between 2026-12-16 07:19 UTC and 2026-12-16 08:21 UTC.
+New gems created between 2026-12-16 08:21 UTC and 2026-12-16 09:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T08-21-35-036458Z.csv)
+[Full CSV](data/new-gems-2026-12-16T09-21-19-551311Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 07:32:16 | [minitest-lean](https://rubygems.org/gems/minitest-lean) | 0.0.1 | slidict | MIT | minitest-lean aims to let you formally verify Ruby methods with Lean 4 from Min… |
-| 2026-12-16 08:14:34 | [spin-bridge](https://rubygems.org/gems/spin-bridge) | 0.1.0 | Ruby Spins | MIT | Zero-dependency Ruby library and CLI that compiles explicitly allowlisted Ruby… |
-| 2026-12-16 08:14:36 | [spin-solid](https://rubygems.org/gems/spin-solid) | 0.1.0 | Ruby Spins | MIT | Generates a Solid 2 + Civet frontend starter that also supports plain JS, JSX,… |
+| 2026-12-16 08:45:33 | [roamify](https://rubygems.org/gems/roamify) | 0.1.0 | Roamify | MIT | Official Ruby SDK for the Roamify partner API. No runtime dependencies: it uses… |
+| 2026-12-16 09:00:43 | [spin-storage](https://rubygems.org/gems/spin-storage) | 0.1.0 | SpinStorage contributors | MIT | Streamed put, get, metadata, exist? and delete behind one small interface, with… |
+| 2026-12-16 09:19:24 | [spin-jobs](https://rubygems.org/gems/spin-jobs) | 0.1.0 | SpinJobs contributors | MIT | A job queue on spin-off. Enqueue in the app's transaction, run jobs in a worker… |
+| 2026-12-16 09:19:40 | [spin-cache](https://rubygems.org/gems/spin-cache) | 0.1.0 | SpinCache contributors | MIT | read, write, fetch, delete and prune String values per namespace, with millisec… |
 
 ## Data source
 
