@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T09:50:26.808Z,monkey_control,0.1.0,52,Evgenii Demin,MIT,"MonkeyControl inspects loaded Ruby applications and compares method and mixin sources with class ownership. It reports unapproved patch identities from gems, application code, Ruby libraries, and native or unknown sources, with checked-in approvals, todo debt, and configurable CI gating."
