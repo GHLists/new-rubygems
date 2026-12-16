@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 01:19 UTC
+## Latest list — 2026-12-16 02:21 UTC
 
-New gems created between 2026-12-16 00:19 UTC and 2026-12-16 01:19 UTC.
+New gems created between 2026-12-16 01:19 UTC and 2026-12-16 02:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T01-19-24-948899Z.csv)
+[Full CSV](data/new-gems-2026-12-16T02-21-40-977423Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 00:55:04 | [agent-sync](https://rubygems.org/gems/agent-sync) | 3.0.0 | Konstantin Gredeskoul | MIT | agent-sync (also nsync) reads one configuration file and installs the coding ag… |
-| 2026-12-16 00:57:11 | [metanorma-jcgm](https://rubygems.org/gems/metanorma-jcgm) | 0.1.0 | Ribose Inc. | BSD-2-Clause | metanorma-jcgm lets you write Joint Committee for Guides in Metrology (JCGM) do… |
+| 2026-12-16 01:34:32 | [overpay](https://rubygems.org/gems/overpay) | 0.0.1 | Fathom(x) | MIT | Browse listings, place and pay orders with credits, buy from Amazon, hold a cre… |
 
 ## Data source
 

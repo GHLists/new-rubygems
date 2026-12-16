@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T01:34:32.043Z,overpay,0.0.1,80,Fathom(x),MIT,"Browse listings, place and pay orders with credits, buy from Amazon, hold a credit balance, and stream a seller's output as it arrives: a Ruby client for the Overpay buyer API."
