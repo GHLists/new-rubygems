@@ -9,15 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 19:22 UTC
+## Latest list — 2026-12-16 20:21 UTC
 
-New gems created between 2026-12-16 18:21 UTC and 2026-12-16 19:22 UTC.
+New gems created between 2026-12-16 19:22 UTC and 2026-12-16 20:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T19-22-10-311875Z.csv)
+[Full CSV](data/new-gems-2026-12-16T20-21-46-133574Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 19:15:11 | [adupoyu-toolbox](https://rubygems.org/gems/adupoyu-toolbox) | 0.1.2 | Lemmah | MIT | Adupoyu toolbox is just a collection of home brewed utilities to speed up repet… |
+| 2026-12-16 19:48:32 | [yard-gfm](https://rubygems.org/gems/yard-gfm) | 0.1.0 | Konstantin Gredeskoul | MIT | Add `--plugin gfm` to .yardopts and a README written for GitHub renders on the… |
+| 2026-12-16 19:54:36 | [cipherbird](https://rubygems.org/gems/cipherbird) | 2.0.3 | Crdzbird | MIT | Ruby FFI bindings to the CipherBird engine: SHA-256, Argon2id, HKDF, XChaCha20-… |
+| 2026-12-16 19:54:36 | [cipherbird](https://rubygems.org/gems/cipherbird) | 2.0.3 | Crdzbird | MIT | Ruby FFI bindings to the CipherBird engine: SHA-256, Argon2id, HKDF, XChaCha20-… |
+| 2026-12-16 19:54:36 | [cipherbird](https://rubygems.org/gems/cipherbird) | 2.0.3 | Crdzbird | MIT | Ruby FFI bindings to the CipherBird engine: SHA-256, Argon2id, HKDF, XChaCha20-… |
+| 2026-12-16 19:54:36 | [cipherbird](https://rubygems.org/gems/cipherbird) | 2.0.3 | Crdzbird | MIT | Ruby FFI bindings to the CipherBird engine: SHA-256, Argon2id, HKDF, XChaCha20-… |
+| 2026-12-16 19:54:36 | [cipherbird](https://rubygems.org/gems/cipherbird) | 2.0.3 | Crdzbird | MIT | Ruby FFI bindings to the CipherBird engine: SHA-256, Argon2id, HKDF, XChaCha20-… |
 
 ## Data source
 
