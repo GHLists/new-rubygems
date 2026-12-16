@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T17:23:10.604Z,metanorma-jcgm,0.1.1,129,Ribose Inc.,BSD-2-Clause,metanorma-jcgm lets you write Joint Committee for Guides in Metrology (JCGM) documents in Metanorma syntax. This gem is in active development.
+2026-12-16T17:53:23.743Z,dataframe,1.0,50,Juha Korpela,MIT,"Expandable grouped tables, portable column expressions, and statistical operations."
+2026-12-16T17:53:55.491Z,cronradar-sidekiq,0.1.0,57,CronRadar,MIT,"Discovers the scheduled jobs in sidekiq-cron and sidekiq-scheduler, keeps them in sync with CronRadar, and reports each run's start, completion and final failure, with no per-job setup."
+2026-12-16T18:10:59.466Z,rails-observe,0.1.1,14,Jeferson Brito,MIT,"The in-app half of rails-observe, an alpha release. It tags every span and event with the running release, turns each SQL statement into a masked span, writes structured JSON events, classifies exception stack frames, and redacts all of it before it leaves the app, so the rails-observe-toolkit gem…"
