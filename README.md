@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 10:22 UTC
+## Latest list — 2026-12-16 12:20 UTC
 
-New gems created between 2026-12-16 09:21 UTC and 2026-12-16 10:22 UTC.
+New gems created between 2026-12-16 11:21 UTC and 2026-12-16 12:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T10-22-26-483271Z.csv)
+[Full CSV](data/new-gems-2026-12-16T12-20-05-992805Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 09:50:26 | [monkey_control](https://rubygems.org/gems/monkey_control) | 0.1.0 | Evgenii Demin | MIT | MonkeyControl inspects loaded Ruby applications and compares method and mixin s… |
+| 2026-12-16 12:15:29 | [mkrap_lyria4_probe](https://rubygems.org/gems/mkrap_lyria4_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight MIT Ruby probe checking availability for MKRap Lyria 4 AI rap gener… |
+| 2026-12-16 12:16:01 | [musictovideo_lyria4_probe](https://rubygems.org/gems/musictovideo_lyria4_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight MIT Ruby probe verifying MusicToVideo Lyria 4 and Flow Music browse… |
 
 ## Data source
 
