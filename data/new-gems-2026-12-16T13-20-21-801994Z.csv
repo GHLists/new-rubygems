@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T12:56:09.566Z,spinelean,0.1.0,30,kokuyouwind,MIT,"spinelean reads a subset of Ruby with Prism, translates it to a Lean 4 semantics, and checks proofs about it. The semantics is cross-checked against CRuby and Spinel by differential tests."

@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 12:20 UTC
+## Latest list — 2026-12-16 13:20 UTC
 
-New gems created between 2026-12-16 11:21 UTC and 2026-12-16 12:20 UTC.
+New gems created between 2026-12-16 12:20 UTC and 2026-12-16 13:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T12-20-05-992805Z.csv)
+[Full CSV](data/new-gems-2026-12-16T13-20-21-801994Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 12:15:29 | [mkrap_lyria4_probe](https://rubygems.org/gems/mkrap_lyria4_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight MIT Ruby probe checking availability for MKRap Lyria 4 AI rap gener… |
-| 2026-12-16 12:16:01 | [musictovideo_lyria4_probe](https://rubygems.org/gems/musictovideo_lyria4_probe) | 0.1.0 | Tengda AI Tools | MIT | Lightweight MIT Ruby probe verifying MusicToVideo Lyria 4 and Flow Music browse… |
+| 2026-12-16 12:56:09 | [spinelean](https://rubygems.org/gems/spinelean) | 0.1.0 | kokuyouwind | MIT | spinelean reads a subset of Ruby with Prism, translates it to a Lean 4 semantic… |
 
 ## Data source
 
