@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-15T23:20:33.706Z,forthcast-reorder,0.1.0,74,Forthcast,MIT,"Lightweight, zero-dependency Ruby library for calculating safety stock, reorder points, economic order quantity (EOQ), and days of inventory cover for ecommerce and Shopify teams."
+2026-12-15T23:38:05.779Z,agent_trail,0.1.1,83,KAIBYAKU K.K,MIT,Rails logger that writes LLM events compatible with the BigQuery Agent Analytics schema.
+2026-12-15T23:58:40.352Z,particledb,0.1.0,49,"Orkes, Inc.",MIT,"A Ruby client library for ParticleDB: SQL queries with bound parameters, key-value operations, vector similarity search and retrieval-augmented generation (RAG), over the ParticleDB native wire (ParticleDB.wire_connect) or the HTTP REST API (ParticleDB.connect)."
+2026-12-16T00:05:30.074Z,open_grimoire,1.0.0,26,"Known by One, LLC",MIT,"Zero-dependency Ruby library and CLI maintained by Open Grimoire (https://opengrimoire.com/), operated by Known by One, LLC. Built strictly for folklore study, symbolic design, creative craft, and personal reflection. Includes deterministic consonant-reduction geometric sigil SVG rendering (Rose Wh…"
