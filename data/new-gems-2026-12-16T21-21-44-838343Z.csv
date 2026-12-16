@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T20:56:01.252Z,roamify,0.2.0,62,Roamify,MIT,Official Ruby SDK for the Roamify partner API. No runtime dependencies: it uses Net::HTTP from the standard library and models generated from the OpenAPI description.
+2026-12-16T21:17:12.195Z,claude_rb,0.1.0,1,andreigrob,MIT,"ClaudeRuby gives a coding agent safe file edits (exact anchors, LF only, all or nothing), a Mermaid class-diagram review (cycles, layers, duplicates, size limits), commit-message rules and a git hook, and GitHub drafts that are checked before gh sends them."
