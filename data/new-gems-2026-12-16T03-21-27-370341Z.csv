@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T02:22:46.37Z,floorplan_geom,1.0.0,78,"Floor Plan Drawer (Known by One, LLC)",MIT,"Deterministic Ruby library and CLI maintained by Floor Plan Drawer for room polygon area, perimeter, net wall area minus openings, flooring/paint/skirting takeoff with waste factors, and XSS-safe SVG, ASCII DXF R12, and RFC-7946 indoor GeoJSON export. Indicative planning estimates only."
