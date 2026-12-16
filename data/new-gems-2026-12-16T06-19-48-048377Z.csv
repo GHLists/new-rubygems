@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T05:59:08.614Z,fire_math,1.0.0,43,Taro Schenker,MIT,"Deterministic offline Ruby library and CLI for Coast FIRE, Barista FIRE, Years-to-FI, Fisher inflation-adjusted real returns, and parametric Safe Withdrawal Rate (SWR) stress-test tables using caller-supplied inputs only. Educational mathematical modelling only — not personalized financial, investm…"

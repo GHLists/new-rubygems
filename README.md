@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 05:19 UTC
+## Latest list — 2026-12-16 06:19 UTC
 
-New gems created between 2026-12-16 04:20 UTC and 2026-12-16 05:19 UTC.
+New gems created between 2026-12-16 05:19 UTC and 2026-12-16 06:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T05-19-27-957715Z.csv)
+[Full CSV](data/new-gems-2026-12-16T06-19-48-048377Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 04:46:41 | [metanorma-cie](https://rubygems.org/gems/metanorma-cie) | 0.1.0 | Ribose Inc. | No-License | metanorma-cie lets you write publications of the International Commission on Il… |
-| 2026-12-16 05:00:54 | [uk_stove_sizing](https://rubygems.org/gems/uk_stove_sizing) | 1.0.0 | LogBurnerCost (Known by One,… | MIT | Deterministic offline UK wood-burning stove sizing (m3 / UK insulation divisor)… |
+| 2026-12-16 05:59:08 | [fire_math](https://rubygems.org/gems/fire_math) | 1.0.0 | Taro Schenker | MIT | Deterministic offline Ruby library and CLI for Coast FIRE, Barista FIRE, Years-… |
 
 ## Data source
 
