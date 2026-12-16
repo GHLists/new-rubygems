@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 13:20 UTC
+## Latest list — 2026-12-16 15:18 UTC
 
-New gems created between 2026-12-16 12:20 UTC and 2026-12-16 13:20 UTC.
+New gems created between 2026-12-16 14:19 UTC and 2026-12-16 15:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T13-20-21-801994Z.csv)
+[Full CSV](data/new-gems-2026-12-16T15-18-53-863638Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 12:56:09 | [spinelean](https://rubygems.org/gems/spinelean) | 0.1.0 | kokuyouwind | MIT | spinelean reads a subset of Ruby with Prism, translates it to a Lean 4 semantic… |
+| 2026-12-16 15:01:39 | [rbros2](https://rubygems.org/gems/rbros2) | 1.3.2 | Łukasz Fuszara | GPL-3.0-only; CC-BY-SA-4.0; A… | Native Ruby bindings for rclcpp, the ROS 2 C++ client library (reference distri… |
 
 ## Data source
 

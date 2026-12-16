@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T15:01:39.467Z,rbros2,1.3.2,31,Łukasz Fuszara,GPL-3.0-only; CC-BY-SA-4.0; Apache-2.0,"Native Ruby bindings for rclcpp, the ROS 2 C++ client library (reference distribution: ROS 2 Jazzy). Covers nodes, topics, services, parameters, executors, the ROS graph, wait sets, serialization, time sources and the other public rclcpp APIs, plus action servers and clients (rclcpp_action), with r…"
