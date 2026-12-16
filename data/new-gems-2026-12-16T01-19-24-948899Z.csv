@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T00:55:04.691Z,agent-sync,3.0.0,48,Konstantin Gredeskoul,MIT,"agent-sync (also nsync) reads one configuration file and installs the coding agents, executables, skills, plugins and commands it lists into ~/.agents, then links them into ~/.claude. It also ships pr-review-labels, which applies the emoji-review verdict labels to a GitHub pull request."
+2026-12-16T00:57:11.88Z,metanorma-jcgm,0.1.0,40,Ribose Inc.,BSD-2-Clause,metanorma-jcgm lets you write Joint Committee for Guides in Metrology (JCGM) documents in Metanorma syntax. This gem is in active development.
