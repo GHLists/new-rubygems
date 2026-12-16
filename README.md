@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 22:20 UTC
+## Latest list — 2026-12-16 23:20 UTC
 
-New gems created between 2026-12-16 21:21 UTC and 2026-12-16 22:20 UTC.
+New gems created between 2026-12-16 22:20 UTC and 2026-12-16 23:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T22-20-34-554602Z.csv)
+[Full CSV](data/new-gems-2026-12-16T23-20-39-807686Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 21:43:52 | [sweego-rails](https://rubygems.org/gems/sweego-rails) | 0.2.0 | Level UP Solutions | MIT | Adds a :sweego delivery method to Action Mailer, which sends through the Sweego… |
-| 2026-12-16 22:10:19 | [rails-observe-toolkit](https://rubygems.org/gems/rails-observe-toolkit) | 0.1.1 | Jeferson Brito | MIT | The out-of-process half of rails-observe, an alpha release. It reads an app's t… |
-| 2026-12-16 22:10:25 | [rails-observe](https://rubygems.org/gems/rails-observe) | 0.1.2 | Jeferson Brito | MIT | The in-app half of rails-observe, an alpha release. It tags every span and even… |
+| 2026-12-16 23:12:03 | [lupum](https://rubygems.org/gems/lupum) | 0.1.1 | ALMANACULUM LLC | MIT; Apache-2.0 | Official Ruby SDK and offline toolkit for Lupum (https://lupum.io/). Provides a… |
+| 2026-12-16 23:15:39 | [git_snap](https://rubygems.org/gems/git_snap) | 0.1.1 | Daniel E. Doherty | MIT | Create timestamped Git snapshots and push them to configured remotes for schedu… |
 
 ## Data source
 
