@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T07:32:16.062Z,minitest-lean,0.0.1,64,slidict,MIT,minitest-lean aims to let you formally verify Ruby methods with Lean 4 from Minitest. It is in early development and has no usable features yet.
+2026-12-16T08:14:34.795Z,spin-bridge,0.1.0,1,Ruby Spins,MIT,"Zero-dependency Ruby library and CLI that compiles explicitly allowlisted Ruby module methods into a WebAssembly module, typed ES module wrapper, TypeScript declarations, and content-hash freshness manifest. Usable standalone or composed with spin-road and spin-solid."
+2026-12-16T08:14:36.682Z,spin-solid,0.1.0,2,Ruby Spins,MIT,"Generates a Solid 2 + Civet frontend starter that also supports plain JS, JSX, TS and TSX side by side. Use standalone with `spin-solid new` or plug into Road with `road new NAME --frontend solid`."

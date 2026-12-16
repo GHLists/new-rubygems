@@ -9,15 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 07:19 UTC
+## Latest list — 2026-12-16 08:21 UTC
 
-New gems created between 2026-12-16 06:19 UTC and 2026-12-16 07:19 UTC.
+New gems created between 2026-12-16 07:19 UTC and 2026-12-16 08:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T07-19-57-324061Z.csv)
+[Full CSV](data/new-gems-2026-12-16T08-21-35-036458Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 06:49:29 | [uk_electrical_calc](https://rubygems.org/gems/uk_electrical_calc) | 1.0.0 | London Electrical Distributor… | MIT | Pure Ruby SI/IEC electrical physics equations: Ohm's law, 1-phase/3-phase kW/kV… |
+| 2026-12-16 07:32:16 | [minitest-lean](https://rubygems.org/gems/minitest-lean) | 0.0.1 | slidict | MIT | minitest-lean aims to let you formally verify Ruby methods with Lean 4 from Min… |
+| 2026-12-16 08:14:34 | [spin-bridge](https://rubygems.org/gems/spin-bridge) | 0.1.0 | Ruby Spins | MIT | Zero-dependency Ruby library and CLI that compiles explicitly allowlisted Ruby… |
+| 2026-12-16 08:14:36 | [spin-solid](https://rubygems.org/gems/spin-solid) | 0.1.0 | Ruby Spins | MIT | Generates a Solid 2 + Civet frontend starter that also supports plain JS, JSX,… |
 
 ## Data source
 
