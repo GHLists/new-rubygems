@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 21:21 UTC
+## Latest list — 2026-12-16 22:20 UTC
 
-New gems created between 2026-12-16 20:21 UTC and 2026-12-16 21:21 UTC.
+New gems created between 2026-12-16 21:21 UTC and 2026-12-16 22:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T21-21-44-838343Z.csv)
+[Full CSV](data/new-gems-2026-12-16T22-20-34-554602Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 20:56:01 | [roamify](https://rubygems.org/gems/roamify) | 0.2.0 | Roamify | MIT | Official Ruby SDK for the Roamify partner API. No runtime dependencies: it uses… |
-| 2026-12-16 21:17:12 | [claude_rb](https://rubygems.org/gems/claude_rb) | 0.1.0 | andreigrob | MIT | ClaudeRuby gives a coding agent safe file edits (exact anchors, LF only, all or… |
+| 2026-12-16 21:43:52 | [sweego-rails](https://rubygems.org/gems/sweego-rails) | 0.2.0 | Level UP Solutions | MIT | Adds a :sweego delivery method to Action Mailer, which sends through the Sweego… |
+| 2026-12-16 22:10:19 | [rails-observe-toolkit](https://rubygems.org/gems/rails-observe-toolkit) | 0.1.1 | Jeferson Brito | MIT | The out-of-process half of rails-observe, an alpha release. It reads an app's t… |
+| 2026-12-16 22:10:25 | [rails-observe](https://rubygems.org/gems/rails-observe) | 0.1.2 | Jeferson Brito | MIT | The in-app half of rails-observe, an alpha release. It tags every span and even… |
 
 ## Data source
 
