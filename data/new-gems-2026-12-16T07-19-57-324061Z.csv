@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T06:49:29.692Z,uk_electrical_calc,1.0.0,51,"London Electrical Distributors (Known by One, LLC)",MIT,"Pure Ruby SI/IEC electrical physics equations: Ohm's law, 1-phase/3-phase kW/kVA/Amps, power-factor correction, ring-final continuity, three-phase imbalance, conduit/trunking geometric fill, EV charging cost, and voltage drop / adiabatic sizing strictly from caller-supplied mV/A/m and k constants.…"

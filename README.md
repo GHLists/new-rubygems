@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-16 06:19 UTC
+## Latest list — 2026-12-16 07:19 UTC
 
-New gems created between 2026-12-16 05:19 UTC and 2026-12-16 06:19 UTC.
+New gems created between 2026-12-16 06:19 UTC and 2026-12-16 07:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-16T06-19-48-048377Z.csv)
+[Full CSV](data/new-gems-2026-12-16T07-19-57-324061Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-16 05:59:08 | [fire_math](https://rubygems.org/gems/fire_math) | 1.0.0 | Taro Schenker | MIT | Deterministic offline Ruby library and CLI for Coast FIRE, Barista FIRE, Years-… |
+| 2026-12-16 06:49:29 | [uk_electrical_calc](https://rubygems.org/gems/uk_electrical_calc) | 1.0.0 | London Electrical Distributor… | MIT | Pure Ruby SI/IEC electrical physics equations: Ohm's law, 1-phase/3-phase kW/kV… |
 
 ## Data source
 
