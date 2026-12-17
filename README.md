@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 12:22 UTC
+## Latest list — 2026-12-17 13:22 UTC
 
-New gems created between 2026-12-17 11:19 UTC and 2026-12-17 12:22 UTC.
+New gems created between 2026-12-17 12:22 UTC and 2026-12-17 13:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T12-22-06-735945Z.csv)
+[Full CSV](data/new-gems-2026-12-17T13-22-27-833607Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 12:17:49 | [nepal_sambat](https://rubygems.org/gems/nepal_sambat) | 0.1.0 | zoras | MIT | Converts Gregorian civil days to traditional lunar Nepal Sambat dates from Meeu… |
-| 2026-12-17 12:19:32 | [s0195918-students-list](https://rubygems.org/gems/s0195918-students-list) | 1.0.0 | Alexander |  | Student CRUD application using Ruby, PostgreSQL, FXRuby and MVC design patterns. |
+| 2026-12-17 12:45:07 | [petlium](https://rubygems.org/gems/petlium) | 0.1.0 | Petlium | MIT | Ruby client for the Petlium reference API |
 
 ## Data source
 
