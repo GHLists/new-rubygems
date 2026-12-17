@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 07:22 UTC
+## Latest list — 2026-12-17 08:23 UTC
 
-New gems created between 2026-12-17 06:22 UTC and 2026-12-17 07:22 UTC.
+New gems created between 2026-12-17 07:22 UTC and 2026-12-17 08:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T07-22-33-878042Z.csv)
+[Full CSV](data/new-gems-2026-12-17T08-23-06-192689Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 07:22:19 | [claricle-qr](https://rubygems.org/gems/claricle-qr) | 0.1.1 | Ribose Inc. | BSD-2-Clause | Ruby bindings for the qr-core Rust crate: encode QR Code and Micro QR Code symb… |
+| 2026-12-17 07:22:55 | [rbros2](https://rubygems.org/gems/rbros2) | 1.3.3 | Łukasz Fuszara | GPL-3.0-only; CC-BY-SA-4.0; A… | Ruby bindings for ROS 2 built on rclcpp. Write ROS 2 nodes in idiomatic Ruby: p… |
 
 ## Data source
 
