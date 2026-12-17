@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T03:29:07.301Z,crawlora-aliexpress,0.1.0,79,Crawlora,MIT,"Ruby client for Crawlora's hosted AliExpress API. Access product search, search filters and suggestions, category navigation and listings, and product reviews. Requires a Crawlora API key."
+2026-12-17T03:29:23.589Z,crawlora-costco,0.1.0,75,Crawlora,MIT,"Ruby client for Crawlora's hosted Costco API. Access product search, category discovery, product details, delivery estimates, reviews, and warehouse locations. Requires a Crawlora API key."
+2026-12-17T03:51:20.448Z,claricle-qr,0.1.0,49,Ribose Inc.,BSD-2-Clause,"Ruby bindings for the qr-core Rust crate: encode QR Code and Micro QR Code symbols, inspect their module matrices, and render them to SVG and PNG."
+2026-12-17T03:52:26.103Z,image_editor_ai,0.1.0,48,Image Editor AI,MIT,"Offline Ruby library and command-line utility that validates structured photo-editing task specifications (background replacement, object removal, lighting adjustments, and aspect ratios) and formats JSON manifests. Performs no network calls."
+2026-12-17T04:13:39.44Z,im_nene_3d_science_simulators,0.1.0,2,tengbot,MIT,"Reference catalog for I'm Nene zero-login 3D WebGL space and physics simulators including Lunar Eclipse, Earthquake, Gravity, and Solar System to Scale labs."
