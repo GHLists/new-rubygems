@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 11:19 UTC
+## Latest list — 2026-12-17 12:22 UTC
 
-New gems created between 2026-12-17 10:19 UTC and 2026-12-17 11:19 UTC.
+New gems created between 2026-12-17 11:19 UTC and 2026-12-17 12:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T11-19-38-225044Z.csv)
+[Full CSV](data/new-gems-2026-12-17T12-22-06-735945Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 10:25:25 | [pglpg-statements](https://rubygems.org/gems/pglpg-statements) | 0.1.0 | Anton Fefilov | MIT | Define versioned properties, reify typed propositions in PostgreSQL and query t… |
-| 2026-12-17 10:41:26 | [actionmailer_pacer](https://rubygems.org/gems/actionmailer_pacer) | 0.1.0 | Banura Randika Perera | MIT | Shares email sending limits, such as 12 per second and 50,000 per day, between… |
-| 2026-12-17 11:03:10 | [lyric-captions](https://rubygems.org/gems/lyric-captions) | 1.0.0 | LyricVideoMaker contributors | MIT | Expand repeated timestamps, adjust line timing and generate WebVTT files for vi… |
-| 2026-12-17 11:07:36 | [semalume](https://rubygems.org/gems/semalume) | 0.1.3 | Ribose Inc. | BSD-2-Clause | Compiles .semalume classification sources into sealed .smlc artifacts and valid… |
+| 2026-12-17 12:17:49 | [nepal_sambat](https://rubygems.org/gems/nepal_sambat) | 0.1.0 | zoras | MIT | Converts Gregorian civil days to traditional lunar Nepal Sambat dates from Meeu… |
+| 2026-12-17 12:19:32 | [s0195918-students-list](https://rubygems.org/gems/s0195918-students-list) | 1.0.0 | Alexander |  | Student CRUD application using Ruby, PostgreSQL, FXRuby and MVC design patterns. |
 
 ## Data source
 
