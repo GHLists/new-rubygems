@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T07:22:19.406Z,claricle-qr,0.1.1,0,Ribose Inc.,BSD-2-Clause,"Ruby bindings for the qr-core Rust crate: encode QR Code and Micro QR Code symbols, inspect their module matrices, and render them to SVG and PNG."
