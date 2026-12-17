@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-16T23:23:11.032Z,s0195937_students,1,75,Kontrast,,Приложение для управления списком студентов с использованием PostgreSQL.
+2026-12-17T00:13:48.97Z,rails_upgrade_check,0.1.1,3,Víctor Soto,MIT,"Scans a Rails app's Gemfile.lock, configuration and logs (read-only) and prints an upgrade-readiness report: versions and support status, gems whose Rails constraints block an upcoming minor version, known legacy gems, load_defaults and autoloader notes, deprecation warnings, and a hop-by-hop roadm…"
