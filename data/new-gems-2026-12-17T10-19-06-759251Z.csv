@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T09:30:14.635Z,semalume,0.1.2,102,Ribose Inc.,BSD-2-Clause,Compiles .semalume classification sources into sealed .smlc artifacts and validates artifacts against paired PARG grammars.

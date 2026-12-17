@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 09:21 UTC
+## Latest list — 2026-12-17 10:19 UTC
 
-New gems created between 2026-12-17 08:23 UTC and 2026-12-17 09:21 UTC.
+New gems created between 2026-12-17 09:21 UTC and 2026-12-17 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T09-21-49-382484Z.csv)
+[Full CSV](data/new-gems-2026-12-17T10-19-06-759251Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 08:30:38 | [toml_store](https://rubygems.org/gems/toml_store) | 0.1.0 | gemmaro | GPL-3.0-or-later | TOMLStore is a PStore interface with TOML files. |
+| 2026-12-17 09:30:14 | [semalume](https://rubygems.org/gems/semalume) | 0.1.2 | Ribose Inc. | BSD-2-Clause | Compiles .semalume classification sources into sealed .smlc artifacts and valid… |
 
 ## Data source
 
