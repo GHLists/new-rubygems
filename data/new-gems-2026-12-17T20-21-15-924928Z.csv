@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T19:26:06.126Z,exponentialcms-client,0.0.2,110,7x,MIT; LGPL-2.1-or-later; GPL-2.0-or-later,"The content REST API (/api/content/v1) of Exponential, generated from the kernel's headless contract (OpenAPI 3.1): typed models, Faraday, RFC 9457 problems as exceptions."
+2026-12-17T19:48:45.133Z,udibo-http_error,0.1.0,79,Udibo,MIT,"HTTP exceptions and RFC 9457 Problem Details for Ruby, Rack and Rails"
+2026-12-17T20:06:11.541Z,udibo-oauth2,0.1.0,29,Udibo,MIT,OAuth 2.0 and OpenID Connect for Ruby
+2026-12-17T20:06:12.466Z,udibo-oauth2-identity,0.1.0,21,Udibo,MIT,Identity services
+2026-12-17T20:06:13.329Z,udibo-oauth2-rails,0.1.0,21,Udibo,MIT,Rails integration
+2026-12-17T20:06:14.149Z,udibo-oauth2-testing,0.1.0,20,Udibo,MIT,Contract tests and fixtures
+2026-12-17T20:12:10.471Z,clio-adaptive_query_planner,0.0.0,6,Clio,,clio-adaptive_query_planner
