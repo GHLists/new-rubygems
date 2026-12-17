@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T17:24:01.84Z,espago_client,0.1.0,86,Kuba Jadrzak,MIT,"Builds Espago API requests as typed Shale objects, sends them with Faraday, and parses responses and back requests into typed models."
+2026-12-17T17:54:09.623Z,nepal_sambat,0.2.0,58,zoras,MIT,"Converts Gregorian civil days to traditional lunar Nepal Sambat from Meeus theory at Kathmandu sunrise, and to the fixed solar Nepal Sambat calendar."
+2026-12-17T17:54:44.656Z,semalume,0.1.5,80,Ribose Inc.,BSD-2-Clause,Compiles .semalume classification sources into sealed .smlc artifacts and validates artifacts against paired PARG grammars.
