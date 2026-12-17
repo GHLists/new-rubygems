@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T14:50:36.342Z,docscribe-tartan,0.1.0,53,unurgunite,MIT,"Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-RPC daemon over a Unix socket, falls back to the tartan CLI when unavailable, and returns structured type annotations."

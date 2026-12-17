@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 14:21 UTC
+## Latest list — 2026-12-17 15:22 UTC
 
-New gems created between 2026-12-17 13:22 UTC and 2026-12-17 14:21 UTC.
+New gems created between 2026-12-17 14:21 UTC and 2026-12-17 15:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T14-21-49-66304Z.csv)
+[Full CSV](data/new-gems-2026-12-17T15-22-10-500292Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 13:22:54 | [graphql-toolbelt](https://rubygems.org/gems/graphql-toolbelt) | 0.1.0 | Asad Ullah | MIT | GraphQL::Toolbelt turns committed .graphql operation files into schema-validate… |
-| 2026-12-17 13:44:18 | [wonkka](https://rubygems.org/gems/wonkka) | 1.1.0 | Wonkka | MIT | Products, customers, orders, bookings, classes and memberships of a Wonkka work… |
+| 2026-12-17 14:50:36 | [docscribe-tartan](https://rubygems.org/gems/docscribe-tartan) | 0.1.0 | unurgunite | MIT | Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-R… |
 
 ## Data source
 
