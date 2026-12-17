@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 08:23 UTC
+## Latest list — 2026-12-17 09:21 UTC
 
-New gems created between 2026-12-17 07:22 UTC and 2026-12-17 08:23 UTC.
+New gems created between 2026-12-17 08:23 UTC and 2026-12-17 09:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T08-23-06-192689Z.csv)
+[Full CSV](data/new-gems-2026-12-17T09-21-49-382484Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 07:22:55 | [rbros2](https://rubygems.org/gems/rbros2) | 1.3.3 | Łukasz Fuszara | GPL-3.0-only; CC-BY-SA-4.0; A… | Ruby bindings for ROS 2 built on rclcpp. Write ROS 2 nodes in idiomatic Ruby: p… |
+| 2026-12-17 08:30:38 | [toml_store](https://rubygems.org/gems/toml_store) | 0.1.0 | gemmaro | GPL-3.0-or-later | TOMLStore is a PStore interface with TOML files. |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T08:30:38.643Z,toml_store,0.1.0,69,gemmaro,GPL-3.0-or-later,TOMLStore is a PStore interface with TOML files.
