@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 13:22 UTC
+## Latest list — 2026-12-17 14:21 UTC
 
-New gems created between 2026-12-17 12:22 UTC and 2026-12-17 13:22 UTC.
+New gems created between 2026-12-17 13:22 UTC and 2026-12-17 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T13-22-27-833607Z.csv)
+[Full CSV](data/new-gems-2026-12-17T14-21-49-66304Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 12:45:07 | [petlium](https://rubygems.org/gems/petlium) | 0.1.0 | Petlium | MIT | Ruby client for the Petlium reference API |
+| 2026-12-17 13:22:54 | [graphql-toolbelt](https://rubygems.org/gems/graphql-toolbelt) | 0.1.0 | Asad Ullah | MIT | GraphQL::Toolbelt turns committed .graphql operation files into schema-validate… |
+| 2026-12-17 13:44:18 | [wonkka](https://rubygems.org/gems/wonkka) | 1.1.0 | Wonkka | MIT | Products, customers, orders, bookings, classes and memberships of a Wonkka work… |
 
 ## Data source
 
