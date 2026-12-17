@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 16:23 UTC
+## Latest list — 2026-12-17 17:21 UTC
 
-New gems created between 2026-12-17 15:22 UTC and 2026-12-17 16:23 UTC.
+New gems created between 2026-12-17 16:23 UTC and 2026-12-17 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T16-23-33-043363Z.csv)
+[Full CSV](data/new-gems-2026-12-17T17-21-39-232796Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 15:25:19 | [graphql-toolbelt](https://rubygems.org/gems/graphql-toolbelt) | 0.2.0 | Asad Ullah | MIT | GraphQL::Toolbelt turns committed .graphql operation files into schema-validate… |
-| 2026-12-17 15:28:04 | [rails_upgrade_check](https://rubygems.org/gems/rails_upgrade_check) | 0.2.0 | Víctor Soto | MIT | Scans a Rails app's Gemfile.lock, configuration and logs (read-only) and prints… |
-| 2026-12-17 15:42:17 | [actionmailer_pacer](https://rubygems.org/gems/actionmailer_pacer) | 1.0.0 | Banura Randika Perera | MIT | Shares email sending limits, such as 12 per second and 50,000 per day, between… |
-| 2026-12-17 16:14:58 | [nepal_sambat](https://rubygems.org/gems/nepal_sambat) | 0.1.1 | zoras | MIT | Converts Gregorian civil days to traditional lunar Nepal Sambat dates from Meeu… |
+| 2026-12-17 17:01:40 | [claude_rb](https://rubygems.org/gems/claude_rb) | 0.2.0 | andreigrob | MIT | ClaudeRuby gives a coding agent safe file edits (exact anchors, LF only, all or… |
+| 2026-12-17 17:10:19 | [ssojet](https://rubygems.org/gems/ssojet) | 0.1.0 | SSOJet | MIT | Sign users in with SSOJet (OpenID Connect authorization code flow with PKCE, ID… |
 
 ## Data source
 
