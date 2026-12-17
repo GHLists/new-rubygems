@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T18:36:08.236Z,espago_client,0.3.0,105,Kuba Jadrzak,MIT,"Builds Espago API requests as typed Shale objects, sends them with Faraday, and parses responses and back requests into typed models."
