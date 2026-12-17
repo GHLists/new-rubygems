@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T21:21:13.046Z,smm_panel,0.1.0,86,Senadin Terovic,MIT,"One Ruby interface to SMM panel reseller APIs. Check the balance, list services (with YTbot's service statistics), place orders, and check, refill and cancel them, with typed results, BigDecimal money and an error hierarchy that tells which failures are safe to retry. Ships with YTbot and JustAnoth…"
+2026-12-17T21:39:49.335Z,adupoyu-toolbox,0.1.5,73,Lemmah,MIT,Adupoyu toolbox is just a collection of home brewed utilities to speed up repetitive daily development tasks.
+2026-12-17T21:56:53.058Z,docscribe-tartan,0.2.0,57,unurgunite,MIT,"Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-RPC daemon over a Unix socket, falls back to the tartan CLI when unavailable, and returns structured type annotations."
+2026-12-17T21:59:10.792Z,semalume,0.1.6,47,Ribose Inc.,BSD-2-Clause,Compiles .semalume classification sources into sealed .smlc artifacts and validates artifacts against paired PARG grammars.
+2026-12-17T22:03:10.578Z,espago_client,0.5.0,40,Kuba Jadrzak,MIT,"Builds Espago API requests as typed Shale objects, sends them with Faraday, and parses responses and back requests into typed models."
+2026-12-17T22:03:30.478Z,wappalyzer-sdk,1.0.0,32,Wappalyzer,,Official Wappalyzer API v3 client for Ruby
+2026-12-17T22:05:11.507Z,noburi_send,0.1.0,29,Noburi,MIT,"Send emails, manage domains, templates and webhooks, and verify webhook signatures. No dependencies."

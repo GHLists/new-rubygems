@@ -9,21 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-17 20:21 UTC
+## Latest list — 2026-12-17 22:21 UTC
 
-New gems created between 2026-12-17 19:21 UTC and 2026-12-17 20:21 UTC.
+New gems created between 2026-12-17 21:19 UTC and 2026-12-17 22:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-17T20-21-15-924928Z.csv)
+[Full CSV](data/new-gems-2026-12-17T22-21-45-078166Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-17 19:26:06 | [exponentialcms-client](https://rubygems.org/gems/exponentialcms-client) | 0.0.2 | 7x | MIT; LGPL-2.1-or-later; GPL-2… | The content REST API (/api/content/v1) of Exponential, generated from the kerne… |
-| 2026-12-17 19:48:45 | [udibo-http_error](https://rubygems.org/gems/udibo-http_error) | 0.1.0 | Udibo | MIT | HTTP exceptions and RFC 9457 Problem Details for Ruby, Rack and Rails |
-| 2026-12-17 20:06:11 | [udibo-oauth2](https://rubygems.org/gems/udibo-oauth2) | 0.1.0 | Udibo | MIT | OAuth 2.0 and OpenID Connect for Ruby |
-| 2026-12-17 20:06:12 | [udibo-oauth2-identity](https://rubygems.org/gems/udibo-oauth2-identity) | 0.1.0 | Udibo | MIT | Identity services |
-| 2026-12-17 20:06:13 | [udibo-oauth2-rails](https://rubygems.org/gems/udibo-oauth2-rails) | 0.1.0 | Udibo | MIT | Rails integration |
-| 2026-12-17 20:06:14 | [udibo-oauth2-testing](https://rubygems.org/gems/udibo-oauth2-testing) | 0.1.0 | Udibo | MIT | Contract tests and fixtures |
-| 2026-12-17 20:12:10 | [clio-adaptive_query_planner](https://rubygems.org/gems/clio-adaptive_query_planner) | 0.0.0 | Clio |  | clio-adaptive_query_planner |
+| 2026-12-17 21:21:13 | [smm_panel](https://rubygems.org/gems/smm_panel) | 0.1.0 | Senadin Terovic | MIT | One Ruby interface to SMM panel reseller APIs. Check the balance, list services… |
+| 2026-12-17 21:39:49 | [adupoyu-toolbox](https://rubygems.org/gems/adupoyu-toolbox) | 0.1.5 | Lemmah | MIT | Adupoyu toolbox is just a collection of home brewed utilities to speed up repet… |
+| 2026-12-17 21:56:53 | [docscribe-tartan](https://rubygems.org/gems/docscribe-tartan) | 0.2.0 | unurgunite | MIT | Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-R… |
+| 2026-12-17 21:59:10 | [semalume](https://rubygems.org/gems/semalume) | 0.1.6 | Ribose Inc. | BSD-2-Clause | Compiles .semalume classification sources into sealed .smlc artifacts and valid… |
+| 2026-12-17 22:03:10 | [espago_client](https://rubygems.org/gems/espago_client) | 0.5.0 | Kuba Jadrzak | MIT | Builds Espago API requests as typed Shale objects, sends them with Faraday, and… |
+| 2026-12-17 22:03:30 | [wappalyzer-sdk](https://rubygems.org/gems/wappalyzer-sdk) | 1.0.0 | Wappalyzer |  | Official Wappalyzer API v3 client for Ruby |
+| 2026-12-17 22:05:11 | [noburi_send](https://rubygems.org/gems/noburi_send) | 0.1.0 | Noburi | MIT | Send emails, manage domains, templates and webhooks, and verify webhook signatu… |
 
 ## Data source
 
