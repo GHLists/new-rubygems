@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T01:32:23.843Z,aivideochat_live_avatar_guide,0.1.0,67,tengbot,MIT,"Documentation helper linking canonical AIVideoChat live video avatar pages (camera off by default, browser WebRTC)."
+2026-12-17T01:42:09.926Z,nenevideo_vector_dance_cli,0.1.0,61,tengbot,MIT,Documentation reference for NENE 60fps SVG Vector Animation Maker and AI Dance Video Generator.
+2026-12-17T02:12:24.368Z,metanorma-en,0.1.0,18,Ribose Inc.,BSD-2-Clause,"metanorma-en lets you write CEN and CENELEC European Standards (EN) in AsciiDoc. It is the middle layer of the European adoption chains: an EN document carries its European foreword before, and its European annexes after, the ISO/IEC text it adopts."
