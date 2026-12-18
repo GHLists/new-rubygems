@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T20:54:19.37Z,nltoyaml,0.2.0,62,anantone,MIT,"Define your settings in plain English or in a ready settings file, write what you want in a Markdown file, and get YAML back. When a sentence could mean two things, it asks which one you meant. No AI model used: it runs on plain rules."
+2026-12-18T20:57:51.34Z,lex-llm-plexus,0.8.0,53,LegionIO,MIT,"Run bounded, role-inverted conversations and compare shared histories across model routes through the LegionIO inference pipeline."
+2026-12-18T21:04:23.198Z,buildingsync-measures,0.1.0,34,"Jie Xiong, Katherine Fleming",Nonstandard,"OpenStudio measures used by the BuildingSync-to-OpenStudio workflow (including BOSS ASHRAE Standard 211 Level 2 baselines): neutral HVAC topology and modifier measures, zone/object scope dispatchers, standards-based HVAC sizing and efficiency, and envelope, infiltration, schedule, and sizing-run me…"
