@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T15:40:13.854Z,pgstack-rails,0.5.0,60,exAspArk,LGPL-3.0,Automatic data change tracking for Ruby on Rails.
+2026-12-18T15:47:25Z,fastlane-plugin-appning,1.0.0,54,Appning Developer Platform,,Publish Android apps to Appning from fastlane
+2026-12-18T16:01:51.632Z,traffic_inspector,0.1.0,30,"Andrey Deryabin, Vladimir Dementyev",MIT,Inspect outbound HTTP requests (ex-Sniffer). Note: the gem is distributed as a part of isolator gem.
+2026-12-18T16:10:04.155Z,smart_proxy_dcdash,0.1.2,13,Jörn Ott,GPL-3.0-or-later,"dns_dcdash and dhcp_dcdash manage DNS records (Cloudflare, bind9, Active Directory) and Kea host reservations through the REST API of dcdash, so one smart proxy can use every DNS and DHCP server dcdash manages."
+2026-12-18T16:10:36.906Z,docscribe-tartan,0.3.0,15,unurgunite,MIT,"Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-RPC daemon over a Unix socket, falls back to the tartan CLI when unavailable, and returns structured type annotations."
