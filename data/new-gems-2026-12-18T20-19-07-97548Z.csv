@@ -1,0 +1,12 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T19:28:38.896Z,cpee-correlator-sync,1.0.0,73,Juergen eTM Mangler,GPL-3.0-or-later,see http://cpee.org
+2026-12-18T19:32:41.797Z,shared_fs,0.1.0,68,Stanford University Libraries,Apache-2.0,"Waits for files on shared file systems (NFS, CephFS) to reach an expected state, and publishes files atomically so that readers on other hosts never see partial writes."
+2026-12-18T19:47:19.116Z,espago_client,0.9.0,90,Kuba Jadrzak,MIT,"Builds Espago API requests as typed Shale objects, sends them with Faraday, and parses responses and back requests into typed models."
+2026-12-18T19:48:16.055Z,cpee-correlator-message,1.0.0,58,Juergen eTM Mangler,GPL-3.0-or-later,see http://cpee.org
+2026-12-18T19:51:28.346Z,spork-run,0.1.0,49,Spork (Family Media LLC),MIT,"Pure-Ruby API client (zero runtime gems, no native extensions, no Chrome/ImageMagick/ffmpeg) for Rails and Sidekiq: website screenshots, HTML to PDF, URL to Markdown and JSON extraction, background removal, WebP/AVIF image transforms, Whisper audio transcription (SRT/VTT), and FLUX.2 image generati…"
+2026-12-18T20:00:44.128Z,wonkka,1.2.1,43,Wonkka,MIT,"Products, customers, orders, bookings, classes and memberships of a Wonkka workspace, and the verification of its webhooks. Standard library only."
+2026-12-18T20:03:36.368Z,udibo-oauth2,0.1.3,40,Udibo,MIT,"Protect a Rack API, connect an OAuth client or issue tokens. Manage signing keys with the CLI."
+2026-12-18T20:03:37.836Z,udibo-oauth2-identity,0.1.3,36,Udibo,MIT,"Check passwords, verify email addresses and link external sign-in methods to your accounts."
+2026-12-18T20:03:39.334Z,udibo-oauth2-rails,0.1.3,62,Udibo,MIT,Mount OAuth server endpoints on a Rails route set and check bearer tokens in controller actions.
+2026-12-18T20:03:40.627Z,udibo-oauth2-testing,0.1.3,39,Udibo,MIT,"Run store contracts in Minitest or RSpec, simulate sign-in and advance a test clock without sleeping."
+2026-12-18T20:12:54.957Z,lex-llm-plexus,0.7.1,6,LegionIO,MIT,"Run bounded, role-inverted conversations and compare shared histories across model routes through the LegionIO inference pipeline."
