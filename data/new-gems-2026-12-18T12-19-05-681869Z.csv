@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T11:27:49.079Z,pglpg-statements,0.2.0,145,Anton Fefilov,MIT,"Define versioned properties, reify typed propositions in PostgreSQL and query them under graph visibility policies."
+2026-12-18T11:30:07.57Z,epahichan,0.1.0,84,ePahichan,MIT,"Ask a person to sign a PDF with their own certificate, from your server."
+2026-12-18T11:30:09.672Z,epahichan-rails,0.1.0,76,ePahichan,MIT,ePahichan signing for Rails: the client and a verified webhook endpoint.
+2026-12-18T12:12:59.37Z,pglpg-knowledge,0.2.0,1,valamon.ai,MIT,"Configure review choices, bind viewer-scoped services and query questions through a host adapter."
+2026-12-18T12:15:50.719Z,seedance3ai,0.1.0,0,Seedance 3.0,MIT,Seedance 3.0 free AI video generator from text and images - https://seedance3ai.video/
+2026-12-18T12:17:44.515Z,metanorma-pdfa,0.1.0,0,Ribose Inc.,BSD-2-Clause,"metanorma-pdfa provides the PDF Association document class for Metanorma: a data-only taste configuration on the Ribose base flavor, with the PDFA stylesheet, theme and site profiles, templates, i18n and brand assets."
