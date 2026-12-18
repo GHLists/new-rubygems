@@ -1,0 +1,11 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T07:28:12.792Z,docscribe-tartan,0.2.1,110,unurgunite,MIT,"Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-RPC daemon over a Unix socket, falls back to the tartan CLI when unavailable, and returns structured type annotations."
+2026-12-18T07:37:11.973Z,nenevideo_home_studio,0.1.0,64,tengbot,MIT,"Browser AI video and 60fps motion graphics studio turning links, logos, or prompts into crisp MP4 clips with pay-as-you-go credits."
+2026-12-18T07:37:29.867Z,vibeaha_talking_photo_cli,0.1.0,68,tengbot,MIT,Bring portraits and vintage photos to life with natural facial animation and MP3/WAV audio lip sync online.
+2026-12-18T07:37:48.182Z,aivideochat_companion_cli,0.1.0,67,tengbot,MIT,"Real-time browser AI video chat featuring low-latency voice replies, expressive avatar video, and camera-off privacy."
+2026-12-18T07:38:06.699Z,grokimage_studio_cli,0.1.0,67,tengbot,MIT,"Generate crisp high-resolution AI illustrations, social visuals, and product mockups online with a daily free preview."
+2026-12-18T07:38:25.5Z,videochat_directory_cli,0.1.0,62,tengbot,MIT,"2026 independently tested directory comparing free no-sign-up browser video chat sites by privacy, moderation, and speed."
+2026-12-18T07:58:22.022Z,imnene_solar_scale_lab,0.1.0,36,tengbot,MIT,Interactive 3D solar system explorer with Basketball scale mode and real-time speed-of-light photon travel in Chrome or Safari.
+2026-12-18T07:58:30.576Z,i2v_free_audio_cli,0.1.0,43,tengbot,MIT,Animate still photos into browser MP4 clips with native sound effects and zero account gate.
+2026-12-18T07:58:39.072Z,i2v_kling_alt_cli,0.1.0,40,tengbot,MIT,"Browser image-to-video workspace with free 4s preview, pay-as-you-go never-expiring credits, and auto-refunds."
+2026-12-18T07:58:47.958Z,mkrap_rap_studio_cli,0.1.0,42,tengbot,MIT,"Generate original AI rap tracks, custom beat instrumentals, and rhythmic vocals directly in your web browser."
