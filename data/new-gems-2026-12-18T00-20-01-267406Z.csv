@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-17T23:58:52.72Z,token_bucket_lite,1.1.1,53,Radwan Almsora,MIT,"A lightweight token bucket rate limiter for Ruby. Supports non-blocking and blocking consumption, per-key limiting (IP, user, API key) and automatic cleanup. Pure Ruby, zero dependencies."
+2026-12-17T23:59:19.413Z,nano_banana_3_ai,0.1.0,39,Nano Banana 3,MIT,"Offline Ruby library and command-line utility that validates Text-to-Image and Image-to-Image generation payloads (aspect ratios, variation counts, and source formats) for Nano Banana 3. Performs no network calls."
+2026-12-18T00:18:38.804Z,espago_client,0.8.0,0,Kuba Jadrzak,MIT,"Builds Espago API requests as typed Shale objects, sends them with Faraday, and parses responses and back requests into typed models."
