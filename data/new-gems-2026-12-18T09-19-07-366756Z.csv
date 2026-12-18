@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T08:19:53.701Z,nltoyaml,0.1.0,88,anantone,MIT,"Define your settings in plain English or in a ready settings file, write what you want in a Markdown file, and get YAML back. When a sentence could mean two things, it asks which one you meant. No AI model used: it runs on plain rules."
+2026-12-18T09:18:03.435Z,student-manager-s0195913,1.0.0,0,Stepan Kolesnikov,,"Desktop student management application based on MVC, PostgreSQL and FXRuby."
