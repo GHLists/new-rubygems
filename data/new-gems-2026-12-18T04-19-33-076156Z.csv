@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T03:34:42.995Z,gist_api,1.0.0,81,Gist,MIT,"A dependency-free Ruby client for the Gist REST API (api.getgist.com): contacts, conversations, events, tags, subscription types, segments, forms, campaigns, teams and teammates."
+2026-12-18T04:19:31.233Z,onto,1.0.1,0,Onto contributors,Apache-2.0,"Define concepts with Ruby modules, infer types in immutable snapshots, explain missing conditions and export OWL Turtle and Mermaid."
