@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 22:20 UTC
+## Latest list — 2026-12-18 23:19 UTC
 
-New gems created between 2026-12-18 21:19 UTC and 2026-12-18 22:20 UTC.
+New gems created between 2026-12-18 22:20 UTC and 2026-12-18 23:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T22-20-00-820185Z.csv)
+[Full CSV](data/new-gems-2026-12-18T23-19-34-477478Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 21:30:13 | [s0193130_students_mvc](https://rubygems.org/gems/s0193130_students_mvc) | 0.1.0 | Egor |  | Приложение для управления списком студентов |
-| 2026-12-18 21:38:48 | [rampsend](https://rubygems.org/gems/rampsend) | 0.1.0 | Rampsend | MIT | Send email, manage audiences, automations, inboxes and webhooks with Rampsend.… |
+| 2026-12-18 22:47:55 | [student_list_nguyen](https://rubygems.org/gems/student_list_nguyen) | 1.0.0 | Oksana Nguyen | MIT | MVC application for managing students using PostgreSQL and FXRuby. |
 
 ## Data source
 
