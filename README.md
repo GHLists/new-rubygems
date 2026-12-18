@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 10:20 UTC
+## Latest list — 2026-12-18 11:23 UTC
 
-New gems created between 2026-12-18 09:19 UTC and 2026-12-18 10:20 UTC.
+New gems created between 2026-12-18 10:20 UTC and 2026-12-18 11:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T10-20-58-846569Z.csv)
+[Full CSV](data/new-gems-2026-12-18T11-23-13-719868Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 10:14:52 | [smart_proxy_dcdash](https://rubygems.org/gems/smart_proxy_dcdash) | 0.1.0 | Jörn Ott | GPL-3.0-or-later | dns_dcdash and dhcp_dcdash manage DNS records (Cloudflare, bind9, Active Direct… |
+| 2026-12-18 10:42:16 | [vocalstack](https://rubygems.org/gems/vocalstack) | 2.9.0 | VocalStack | MIT | One client grouped by resource (transcriptions, broadcasts, realtime and more),… |
 
 ## Data source
 
