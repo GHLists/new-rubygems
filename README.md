@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 04:19 UTC
+## Latest list — 2026-12-18 05:21 UTC
 
-New gems created between 2026-12-18 03:18 UTC and 2026-12-18 04:19 UTC.
+New gems created between 2026-12-18 04:19 UTC and 2026-12-18 05:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T04-19-33-076156Z.csv)
+[Full CSV](data/new-gems-2026-12-18T05-21-48-19894Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 03:34:42 | [gist_api](https://rubygems.org/gems/gist_api) | 1.0.0 | Gist | MIT | A dependency-free Ruby client for the Gist REST API (api.getgist.com): contacts… |
-| 2026-12-18 04:19:31 | [onto](https://rubygems.org/gems/onto) | 1.0.1 | Onto contributors | Apache-2.0 | Define concepts with Ruby modules, infer types in immutable snapshots, explain… |
+| 2026-12-18 04:31:16 | [pglpg-knowledge](https://rubygems.org/gems/pglpg-knowledge) | 0.1.0 | valamon.ai | MIT | Configure review choices, bind viewer-scoped services and query questions throu… |
+| 2026-12-18 05:06:33 | [gist_api](https://rubygems.org/gems/gist_api) | 1.1.0 | Gist | MIT | A dependency-free Ruby client for the Gist REST API (api.getgist.com): contacts… |
 
 ## Data source
 
