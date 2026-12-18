@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 09:19 UTC
+## Latest list — 2026-12-18 10:20 UTC
 
-New gems created between 2026-12-18 08:19 UTC and 2026-12-18 09:19 UTC.
+New gems created between 2026-12-18 09:19 UTC and 2026-12-18 10:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T09-19-07-366756Z.csv)
+[Full CSV](data/new-gems-2026-12-18T10-20-58-846569Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 08:19:53 | [nltoyaml](https://rubygems.org/gems/nltoyaml) | 0.1.0 | anantone | MIT | Define your settings in plain English or in a ready settings file, write what y… |
-| 2026-12-18 09:18:03 | [student-manager-s0195913](https://rubygems.org/gems/student-manager-s0195913) | 1.0.0 | Stepan Kolesnikov |  | Desktop student management application based on MVC, PostgreSQL and FXRuby. |
+| 2026-12-18 10:14:52 | [smart_proxy_dcdash](https://rubygems.org/gems/smart_proxy_dcdash) | 0.1.0 | Jörn Ott | GPL-3.0-or-later | dns_dcdash and dhcp_dcdash manage DNS records (Cloudflare, bind9, Active Direct… |
 
 ## Data source
 
