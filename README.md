@@ -9,17 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 18:19 UTC
+## Latest list — 2026-12-18 19:21 UTC
 
-New gems created between 2026-12-18 17:22 UTC and 2026-12-18 18:19 UTC.
+New gems created between 2026-12-18 18:19 UTC and 2026-12-18 19:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T18-19-38-354109Z.csv)
+[Full CSV](data/new-gems-2026-12-18T19-21-50-601502Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 17:25:43 | [docscribe-tartan](https://rubygems.org/gems/docscribe-tartan) | 0.3.1 | unurgunite | MIT | Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-R… |
-| 2026-12-18 17:27:12 | [graphql-trusted_documents](https://rubygems.org/gems/graphql-trusted_documents) | 0.1.0 | rrreeeyyy | MIT | A graphql-ruby plugin that reports or rejects GraphQL documents that are not in… |
-| 2026-12-18 18:05:04 | [lex-llm-plexus](https://rubygems.org/gems/lex-llm-plexus) | 0.5.1 | LegionIO | MIT | Run bounded, role-inverted conversations and compare shared histories across mo… |
+| 2026-12-18 18:25:15 | [vocalstack](https://rubygems.org/gems/vocalstack) | 2.9.1 | VocalStack | MIT | One client grouped by resource (transcriptions, broadcasts, realtime and more),… |
+| 2026-12-18 18:58:05 | [onceover-catalog_diff](https://rubygems.org/gems/onceover-catalog_diff) | 0.2.0 | Michael Harp | Apache-2.0 | An onceover plugin. It compiles the onceover test matrix from two branches, tag… |
+| 2026-12-18 19:10:27 | [student-list-tokareva](https://rubygems.org/gems/student-list-tokareva) | 1.0.0 | Daria Tokareva |  | Графическое приложение для управления студентами на основе паттерна MVC с испол… |
+| 2026-12-18 19:19:23 | [watchdog-tracker](https://rubygems.org/gems/watchdog-tracker) | 0.1.1 | Watchdog.io | MIT | Record screen views and custom actions with Watchdog.io |
+| 2026-12-18 19:19:57 | [lex-llm-plexus](https://rubygems.org/gems/lex-llm-plexus) | 0.6.1 | LegionIO | MIT | Run bounded, role-inverted conversations and compare shared histories across mo… |
+| 2026-12-18 19:21:01 | [udibo-oauth2](https://rubygems.org/gems/udibo-oauth2) | 0.1.1 | Udibo | MIT | Protect a Rack API, connect an OAuth client or issue tokens. Manage signing key… |
+| 2026-12-18 19:21:02 | [udibo-oauth2-identity](https://rubygems.org/gems/udibo-oauth2-identity) | 0.1.1 | Udibo | MIT | Check passwords, verify email addresses and link external sign-in methods to yo… |
+| 2026-12-18 19:21:03 | [udibo-oauth2-rails](https://rubygems.org/gems/udibo-oauth2-rails) | 0.1.1 | Udibo | MIT | Mount OAuth server endpoints on a Rails route set and check bearer tokens in co… |
+| 2026-12-18 19:21:05 | [udibo-oauth2-testing](https://rubygems.org/gems/udibo-oauth2-testing) | 0.1.1 | Udibo | MIT | Run store contracts in Minitest or RSpec, simulate sign-in and advance a test c… |
 
 ## Data source
 

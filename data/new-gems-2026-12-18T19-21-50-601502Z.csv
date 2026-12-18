@@ -1,0 +1,10 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T18:25:15.244Z,vocalstack,2.9.1,121,VocalStack,MIT,"One client grouped by resource (transcriptions, broadcasts, realtime and more), models generated from the API contract, file and link transcription, and realtime WebSocket streaming with reconnect and resume. No runtime dependencies."
+2026-12-18T18:58:05.391Z,onceover-catalog_diff,0.2.0,34,Michael Harp,Apache-2.0,"An onceover plugin. It compiles the onceover test matrix from two branches, tags or commits and compares the catalogs with voxpupuli/puppet-catalog_diff."
+2026-12-18T19:10:27.824Z,student-list-tokareva,1.0.0,12,Daria Tokareva,,Графическое приложение для управления студентами на основе паттерна MVC с использованием FXRuby и PostgreSQL.
+2026-12-18T19:19:23.922Z,watchdog-tracker,0.1.1,0,Watchdog.io,MIT,Record screen views and custom actions with Watchdog.io
+2026-12-18T19:19:57.255Z,lex-llm-plexus,0.6.1,0,LegionIO,MIT,"Run bounded, role-inverted conversations and compare shared histories across model routes through the LegionIO inference pipeline."
+2026-12-18T19:21:01.397Z,udibo-oauth2,0.1.1,0,Udibo,MIT,"Protect a Rack API, connect an OAuth client or issue tokens. Manage signing keys with the CLI."
+2026-12-18T19:21:02.524Z,udibo-oauth2-identity,0.1.1,0,Udibo,MIT,"Check passwords, verify email addresses and link external sign-in methods to your accounts."
+2026-12-18T19:21:03.361Z,udibo-oauth2-rails,0.1.1,0,Udibo,MIT,Mount OAuth server endpoints on a Rails route set and check bearer tokens in controller actions.
+2026-12-18T19:21:05.154Z,udibo-oauth2-testing,0.1.1,0,Udibo,MIT,"Run store contracts in Minitest or RSpec, simulate sign-in and advance a test clock without sleeping."
