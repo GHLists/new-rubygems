@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 16:20 UTC
+## Latest list — 2026-12-18 18:19 UTC
 
-New gems created between 2026-12-18 15:20 UTC and 2026-12-18 16:20 UTC.
+New gems created between 2026-12-18 17:22 UTC and 2026-12-18 18:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T16-20-37-372076Z.csv)
+[Full CSV](data/new-gems-2026-12-18T18-19-38-354109Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 15:40:13 | [pgstack-rails](https://rubygems.org/gems/pgstack-rails) | 0.5.0 | exAspArk | LGPL-3.0 | Automatic data change tracking for Ruby on Rails. |
-| 2026-12-18 15:47:25 | [fastlane-plugin-appning](https://rubygems.org/gems/fastlane-plugin-appning) | 1.0.0 | Appning Developer Platform |  | Publish Android apps to Appning from fastlane |
-| 2026-12-18 16:01:51 | [traffic_inspector](https://rubygems.org/gems/traffic_inspector) | 0.1.0 | Andrey Deryabin, Vladimir Dem… | MIT | Inspect outbound HTTP requests (ex-Sniffer). Note: the gem is distributed as a… |
-| 2026-12-18 16:10:04 | [smart_proxy_dcdash](https://rubygems.org/gems/smart_proxy_dcdash) | 0.1.2 | Jörn Ott | GPL-3.0-or-later | dns_dcdash and dhcp_dcdash manage DNS records (Cloudflare, bind9, Active Direct… |
-| 2026-12-18 16:10:36 | [docscribe-tartan](https://rubygems.org/gems/docscribe-tartan) | 0.3.0 | unurgunite | MIT | Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-R… |
+| 2026-12-18 17:25:43 | [docscribe-tartan](https://rubygems.org/gems/docscribe-tartan) | 0.3.1 | unurgunite | MIT | Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-R… |
+| 2026-12-18 17:27:12 | [graphql-trusted_documents](https://rubygems.org/gems/graphql-trusted_documents) | 0.1.0 | rrreeeyyy | MIT | A graphql-ruby plugin that reports or rejects GraphQL documents that are not in… |
+| 2026-12-18 18:05:04 | [lex-llm-plexus](https://rubygems.org/gems/lex-llm-plexus) | 0.5.1 | LegionIO | MIT | Run bounded, role-inverted conversations and compare shared histories across mo… |
 
 ## Data source
 

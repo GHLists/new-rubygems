@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T17:25:43.885Z,docscribe-tartan,0.3.1,82,unurgunite,MIT,"Docscribe collector plugin that verifies Ruby sources through the TARTAN JSON-RPC daemon over a Unix socket, falls back to the tartan CLI when unavailable, and returns structured type annotations."
+2026-12-18T17:27:12.554Z,graphql-trusted_documents,0.1.0,79,rrreeeyyy,MIT,A graphql-ruby plugin that reports or rejects GraphQL documents that are not in your list of trusted documents.
+2026-12-18T18:05:04.532Z,lex-llm-plexus,0.5.1,44,LegionIO,MIT,"Run bounded, role-inverted conversations and compare shared histories across model routes through the LegionIO inference pipeline."
