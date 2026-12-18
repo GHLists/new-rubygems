@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-18T21:30:13.469Z,s0193130_students_mvc,0.1.0,81,Egor,,Приложение для управления списком студентов
+2026-12-18T21:38:48.199Z,rampsend,0.1.0,79,Rampsend,MIT,"Send email, manage audiences, automations, inboxes and webhooks with Rampsend. Includes an Action Mailer delivery method for Rails."

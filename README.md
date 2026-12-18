@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 21:19 UTC
+## Latest list — 2026-12-18 22:20 UTC
 
-New gems created between 2026-12-18 20:19 UTC and 2026-12-18 21:19 UTC.
+New gems created between 2026-12-18 21:19 UTC and 2026-12-18 22:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T21-19-17-13917Z.csv)
+[Full CSV](data/new-gems-2026-12-18T22-20-00-820185Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 20:54:19 | [nltoyaml](https://rubygems.org/gems/nltoyaml) | 0.2.0 | anantone | MIT | Define your settings in plain English or in a ready settings file, write what y… |
-| 2026-12-18 20:57:51 | [lex-llm-plexus](https://rubygems.org/gems/lex-llm-plexus) | 0.8.0 | LegionIO | MIT | Run bounded, role-inverted conversations and compare shared histories across mo… |
-| 2026-12-18 21:04:23 | [buildingsync-measures](https://rubygems.org/gems/buildingsync-measures) | 0.1.0 | Jie Xiong, Katherine Fleming | Nonstandard | OpenStudio measures used by the BuildingSync-to-OpenStudio workflow (including… |
+| 2026-12-18 21:30:13 | [s0193130_students_mvc](https://rubygems.org/gems/s0193130_students_mvc) | 0.1.0 | Egor |  | Приложение для управления списком студентов |
+| 2026-12-18 21:38:48 | [rampsend](https://rubygems.org/gems/rampsend) | 0.1.0 | Rampsend | MIT | Send email, manage audiences, automations, inboxes and webhooks with Rampsend.… |
 
 ## Data source
 
