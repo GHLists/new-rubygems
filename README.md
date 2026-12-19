@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 18:19 UTC
+## Latest list — 2026-12-19 19:21 UTC
 
-New gems created between 2026-12-19 17:21 UTC and 2026-12-19 18:19 UTC.
+New gems created between 2026-12-19 18:19 UTC and 2026-12-19 19:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T18-19-37-075893Z.csv)
+[Full CSV](data/new-gems-2026-12-19T19-21-54-144702Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 17:36:10 | [spin-spec](https://rubygems.org/gems/spin-spec) | 0.1.0 | spin-spec contributors | MIT | describe, it, let, before/after and expect matchers that run on CRuby and compi… |
-| 2026-12-19 18:10:39 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.16 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
-| 2026-12-19 18:14:58 | [avatcado](https://rubygems.org/gems/avatcado) | 0.1.0 | Remco de Jongh | MIT | Check registrations, retrieve tax rates, queue jobs and verify signed callbacks… |
+| 2026-12-19 18:43:26 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.27 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
 
 ## Data source
 
