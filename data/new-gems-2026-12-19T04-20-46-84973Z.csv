@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T03:44:53.746Z,notcursesruby,0.2.3,85,Boscolo Michele,Apache-2.0,"1:1 FFI layer for the notcurses 3.0.18 C API, idiomatic Ruby wrappers (Context, Plane, Visual, Direct, C widgets), and Notcurses::UI: event loop, focus, resize handling, and composed widgets. Requires the system notcurses library."
+2026-12-19T04:07:10.563Z,sequenzy,1.0.0,30,Sequenzy,MIT,Zero-dependency Ruby SDK and Rails ActionMailer delivery method for Sequenzy email marketing automation and transactional email.
+2026-12-19T04:08:12.699Z,sequenzy-rails,0.1.0,17,Sequenzy,MIT,Send transactional emails from Ruby on Rails ActionMailer through the Sequenzy API with zero extra HTTP dependencies.

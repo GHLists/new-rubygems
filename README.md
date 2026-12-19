@@ -9,21 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 03:22 UTC
+## Latest list — 2026-12-19 04:20 UTC
 
-New gems created between 2026-12-19 02:19 UTC and 2026-12-19 03:22 UTC.
+New gems created between 2026-12-19 03:22 UTC and 2026-12-19 04:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T03-22-01-886713Z.csv)
+[Full CSV](data/new-gems-2026-12-19T04-20-46-84973Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 02:39:11 | [notcursesruby](https://rubygems.org/gems/notcursesruby) | 0.2.2 | Boscolo Michele | Apache-2.0 | 1:1 FFI layer for the notcurses 3.0.18 C API, idiomatic Ruby wrappers (Context,… |
-| 2026-12-19 02:59:47 | [nene_camera_prompts_264](https://rubygems.org/gems/nene_camera_prompts_264) | 0.1.0 | tengbot | MIT | Interactive MIT-licensed gallery of 264 camera movement, lighting, UI, and diag… |
-| 2026-12-19 03:00:20 | [nene_bar_chart_race_cli](https://rubygems.org/gems/nene_bar_chart_race_cli) | 0.1.0 | tengbot | MIT | Drop a CSV or spreadsheet table to generate smooth 60fps animated bar chart rac… |
-| 2026-12-19 03:00:52 | [nene_diagram_anim_cli](https://rubygems.org/gems/nene_diagram_anim_cli) | 0.1.0 | tengbot | MIT | Animate 24 business and explainer diagrams including Gantt charts, funnels, Ven… |
-| 2026-12-19 03:01:24 | [nene_vox_style_cli](https://rubygems.org/gems/nene_vox_style_cli) | 0.1.0 | tengbot | MIT | Create editorial paper collage explainer videos with yellow highlighter strokes… |
-| 2026-12-19 03:01:28 | [nene_cavalry_alt_cli](https://rubygems.org/gems/nene_cavalry_alt_cli) | 0.1.0 | tengbot | MIT | Build CSV- and prompt-driven 2D procedural motion graphics in the browser witho… |
-| 2026-12-19 03:01:32 | [nene_headbop_anim_cli](https://rubygems.org/gems/nene_headbop_anim_cli) | 0.1.0 | tengbot | MIT | Generate beat-synced 60-200 BPM headbop vector animations as 9:16 60fps MP4 or… |
+| 2026-12-19 03:44:53 | [notcursesruby](https://rubygems.org/gems/notcursesruby) | 0.2.3 | Boscolo Michele | Apache-2.0 | 1:1 FFI layer for the notcurses 3.0.18 C API, idiomatic Ruby wrappers (Context,… |
+| 2026-12-19 04:07:10 | [sequenzy](https://rubygems.org/gems/sequenzy) | 1.0.0 | Sequenzy | MIT | Zero-dependency Ruby SDK and Rails ActionMailer delivery method for Sequenzy em… |
+| 2026-12-19 04:08:12 | [sequenzy-rails](https://rubygems.org/gems/sequenzy-rails) | 0.1.0 | Sequenzy | MIT | Send transactional emails from Ruby on Rails ActionMailer through the Sequenzy… |
 
 ## Data source
 
