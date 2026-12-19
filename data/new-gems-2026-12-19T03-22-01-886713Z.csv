@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T02:39:11.48Z,notcursesruby,0.2.2,85,Boscolo Michele,Apache-2.0,"1:1 FFI layer for the notcurses 3.0.18 C API, idiomatic Ruby wrappers (Context, Plane, Visual, Direct, C widgets), and Notcurses::UI: event loop, focus, resize handling, and composed widgets. Requires the system notcurses library."
+2026-12-19T02:59:47.911Z,nene_camera_prompts_264,0.1.0,61,tengbot,MIT,"Interactive MIT-licensed gallery of 264 camera movement, lighting, UI, and diagram motion prompts with live Canvas previews."
+2026-12-19T03:00:20.921Z,nene_bar_chart_race_cli,0.1.0,49,tengbot,MIT,Drop a CSV or spreadsheet table to generate smooth 60fps animated bar chart race videos in browser.
+2026-12-19T03:00:52.772Z,nene_diagram_anim_cli,0.1.0,52,tengbot,MIT,"Animate 24 business and explainer diagrams including Gantt charts, funnels, Venn diagrams, and fishbones online."
+2026-12-19T03:01:24.386Z,nene_vox_style_cli,0.1.0,50,tengbot,MIT,Create editorial paper collage explainer videos with yellow highlighter strokes and cutout styling online.
+2026-12-19T03:01:28.195Z,nene_cavalry_alt_cli,0.1.0,47,tengbot,MIT,Build CSV- and prompt-driven 2D procedural motion graphics in the browser without desktop lock-in.
+2026-12-19T03:01:32.243Z,nene_headbop_anim_cli,0.1.0,50,tengbot,MIT,Generate beat-synced 60-200 BPM headbop vector animations as 9:16 60fps MP4 or transparent WebM.
