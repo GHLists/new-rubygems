@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T15:28:42.925Z,deploypia,0.0.1,83,Deploypia,MIT,"Upload, list, move and delete files, build resized picture links and make browser upload tokens. Standard library only."
+2026-12-19T15:28:44.582Z,businnect,0.0.1,76,Businnect,MIT,"Posts, comments, votes, blog articles, image uploads, group messages and outbound webhooks on Businnect. Standard library only."
+2026-12-19T15:28:46.331Z,letit,0.0.1,82,Businnect,MIT,"A professional Ruby client for the LetIt API, featuring high-performance support for Microposts and Job management."
+2026-12-19T15:28:48.04Z,medverse,0.0.1,78,Medverse,MIT,"Posts, comments, votes, published blog articles, group messages and outbound webhooks on Medverse. Standard library only."
+2026-12-19T16:11:57.474Z,jinshu-mdata-di5pw5uf,1.0.9,9,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
