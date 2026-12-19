@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-18 23:19 UTC
+## Latest list — 2026-12-19 00:22 UTC
 
-New gems created between 2026-12-18 22:20 UTC and 2026-12-18 23:19 UTC.
+New gems created between 2026-12-18 23:19 UTC and 2026-12-19 00:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-18T23-19-34-477478Z.csv)
+[Full CSV](data/new-gems-2026-12-19T00-22-14-280705Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-18 22:47:55 | [student_list_nguyen](https://rubygems.org/gems/student_list_nguyen) | 1.0.0 | Oksana Nguyen | MIT | MVC application for managing students using PostgreSQL and FXRuby. |
+| 2026-12-18 23:54:28 | [student_list_nguyen](https://rubygems.org/gems/student_list_nguyen) | 1.0.1 | Oksana Nguyen | MIT | MVC application for managing students using PostgreSQL and FXRuby. |
 
 ## Data source
 
