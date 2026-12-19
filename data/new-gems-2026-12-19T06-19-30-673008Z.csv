@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T05:35:26.091Z,boto-rb-storage,3.0.1,73,Evo Tech Builder,MIT,"File storage for Boto: named services from config/storage.yml, disk and memory services, signed URLs served by the app."
+2026-12-19T05:35:27.33Z,boto-rb-storage-s3,3.0.1,74,Evo Tech Builder,MIT,"S3 and Cloudflare R2 services for Boto storage, with presigned URLs and checksums."
+2026-12-19T05:35:28.429Z,boto-rb-oauth2,3.0.1,80,Evo Tech Builder,MIT,"OAuth 2.0 client for Boto: authorization with PKCE, token exchange and provider profiles over Async::HTTP."
+2026-12-19T05:35:29.511Z,boto-rb-oidc,3.0.1,72,Evo Tech Builder,MIT,"OpenID Connect for Boto: discovery, id_token validation and login over boto-rb-oauth2."
