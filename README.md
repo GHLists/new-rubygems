@@ -9,20 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 08:20 UTC
+## Latest list — 2026-12-19 09:21 UTC
 
-New gems created between 2026-12-19 07:20 UTC and 2026-12-19 08:20 UTC.
+New gems created between 2026-12-19 08:20 UTC and 2026-12-19 09:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T08-20-24-195291Z.csv)
+[Full CSV](data/new-gems-2026-12-19T09-21-34-342001Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 08:01:36 | [imnene_circle_pi_proof](https://rubygems.org/gems/imnene_circle_pi_proof) | 0.1.0 | tengbot | MIT | Compute circle area, circumference, diameter, and radius with an interactive 64… |
-| 2026-12-19 08:02:18 | [imnene_derivative_lab](https://rubygems.org/gems/imnene_derivative_lab) | 0.1.0 | tengbot | MIT | Differentiate expressions step by step with an interactive draggable tangent-li… |
-| 2026-12-19 08:02:59 | [imnene_tone_generator](https://rubygems.org/gems/imnene_tone_generator) | 0.1.0 | tengbot | MIT | Generate pure sine, square, triangle, and sawtooth tones online with a live osc… |
-| 2026-12-19 08:03:21 | [imnene_freq_sweep_cli](https://rubygems.org/gems/imnene_freq_sweep_cli) | 0.1.0 | tengbot | MIT | Sweep audible audio frequencies interactively and compare human vs animal heari… |
-| 2026-12-19 08:03:54 | [imnene_stroop_test_cli](https://rubygems.org/gems/imnene_stroop_test_cli) | 0.1.0 | tengbot | MIT | Measure congruent vs incongruent color-word reaction time in milliseconds insid… |
-| 2026-12-19 08:04:15 | [imnene_base_conv_cli](https://rubygems.org/gems/imnene_base_conv_cli) | 0.1.0 | tengbot | MIT | Convert arbitrary-size integers accurately across binary, octal, decimal, hex,… |
+| 2026-12-19 09:16:31 | [quick_service](https://rubygems.org/gems/quick_service) | 0.1.0 | Kaíque Kandy Koga | BSD-3-Clause | Quick Service turns the processes of a Ruby or Ruby on Rails app (web servers,… |
 
 ## Data source
 

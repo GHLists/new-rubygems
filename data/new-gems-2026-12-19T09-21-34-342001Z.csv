@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T09:16:31.004Z,quick_service,0.1.0,0,Kaíque Kandy Koga,BSD-3-Clause,"Quick Service turns the processes of a Ruby or Ruby on Rails app (web servers, job workers, schedulers) into services managed by the operating system's own service manager, controlled through Rake tasks: start, stop, restart, reload, enable, disable and status. macOS (launchd) is supported."
