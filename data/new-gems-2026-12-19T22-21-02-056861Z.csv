@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T21:26:47.965Z,bi-weekly,0.1.1,112,nisshy,MIT,"Biweekly schedules for Ruby, literally."
+2026-12-19T21:36:55.613Z,capronibox,0.1.0,79,jotolo,MIT,"capronibox is a small CLI that gives each box its own Google Compute Engine VM running Caproni with GitLab in edit mode, wires it for SSH and VS Code Remote-SSH through IAP, and installs an agent harness (Claude Code by default) so orchestrators can dispatch agents to a fleet of boxes. It is the Ca…"

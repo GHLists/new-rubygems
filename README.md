@@ -9,26 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 21:20 UTC
+## Latest list — 2026-12-19 22:21 UTC
 
-New gems created between 2026-12-19 20:22 UTC and 2026-12-19 21:20 UTC.
+New gems created between 2026-12-19 21:20 UTC and 2026-12-19 22:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T21-20-02-560716Z.csv)
+[Full CSV](data/new-gems-2026-12-19T22-21-02-056861Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
-| 2026-12-19 21:06:28 | [spechike](https://rubygems.org/gems/spechike) | 0.1.0 | SpecHike contributors | MIT | Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests. |
-| 2026-12-19 21:11:46 | [horngun_db_calc](https://rubygems.org/gems/horngun_db_calc) | 1.0.0 | Horngun | MIT | Lightweight Ruby library for estimating free-field sound pressure levels, safe… |
-| 2026-12-19 21:18:48 | [bi-weekly](https://rubygems.org/gems/bi-weekly) | 0.1.0 | nisshy | MIT | Biweekly schedules for Ruby, literally. |
+| 2026-12-19 21:26:47 | [bi-weekly](https://rubygems.org/gems/bi-weekly) | 0.1.1 | nisshy | MIT | Biweekly schedules for Ruby, literally. |
+| 2026-12-19 21:36:55 | [capronibox](https://rubygems.org/gems/capronibox) | 0.1.0 | jotolo | MIT | capronibox is a small CLI that gives each box its own Google Compute Engine VM… |
 
 ## Data source
 
