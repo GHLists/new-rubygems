@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 06:19 UTC
+## Latest list — 2026-12-19 07:20 UTC
 
-New gems created between 2026-12-19 05:19 UTC and 2026-12-19 06:19 UTC.
+New gems created between 2026-12-19 06:19 UTC and 2026-12-19 07:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T06-19-30-673008Z.csv)
+[Full CSV](data/new-gems-2026-12-19T07-20-45-267863Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 05:35:26 | [boto-rb-storage](https://rubygems.org/gems/boto-rb-storage) | 3.0.1 | Evo Tech Builder | MIT | File storage for Boto: named services from config/storage.yml, disk and memory… |
-| 2026-12-19 05:35:27 | [boto-rb-storage-s3](https://rubygems.org/gems/boto-rb-storage-s3) | 3.0.1 | Evo Tech Builder | MIT | S3 and Cloudflare R2 services for Boto storage, with presigned URLs and checksu… |
-| 2026-12-19 05:35:28 | [boto-rb-oauth2](https://rubygems.org/gems/boto-rb-oauth2) | 3.0.1 | Evo Tech Builder | MIT | OAuth 2.0 client for Boto: authorization with PKCE, token exchange and provider… |
-| 2026-12-19 05:35:29 | [boto-rb-oidc](https://rubygems.org/gems/boto-rb-oidc) | 3.0.1 | Evo Tech Builder | MIT | OpenID Connect for Boto: discovery, id_token validation and login over boto-rb-… |
+| 2026-12-19 07:06:10 | [mailtd](https://rubygems.org/gems/mailtd) | 3.0.0 | Mail.td | MIT | Ruby client for Mail.td mailboxes and private email testing |
 
 ## Data source
 
