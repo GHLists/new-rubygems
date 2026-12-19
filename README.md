@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 09:21 UTC
+## Latest list — 2026-12-19 10:21 UTC
 
-New gems created between 2026-12-19 08:20 UTC and 2026-12-19 09:21 UTC.
+New gems created between 2026-12-19 09:21 UTC and 2026-12-19 10:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T09-21-34-342001Z.csv)
+[Full CSV](data/new-gems-2026-12-19T10-21-04-513757Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 09:16:31 | [quick_service](https://rubygems.org/gems/quick_service) | 0.1.0 | Kaíque Kandy Koga | BSD-3-Clause | Quick Service turns the processes of a Ruby or Ruby on Rails app (web servers,… |
+| 2026-12-19 09:37:32 | [quick_service](https://rubygems.org/gems/quick_service) | 0.1.1 | Kaíque Kandy Koga | BSD-3-Clause | Quick Service turns the processes of a Ruby or Ruby on Rails app (web servers,… |
+| 2026-12-19 09:58:07 | [metanorma-pdfa](https://rubygems.org/gems/metanorma-pdfa) | 0.1.1 | Ribose Inc. | BSD-2-Clause | metanorma-pdfa provides the PDF Association document class for Metanorma: a dat… |
 
 ## Data source
 

@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T09:37:32.497Z,quick_service,0.1.1,135,Kaíque Kandy Koga,BSD-3-Clause,"Quick Service turns the processes of a Ruby or Ruby on Rails app (web servers, job workers, schedulers) into services managed by the operating system's own service manager, controlled through Rake tasks: start, stop, restart, reload, enable, disable and status. macOS (launchd) is supported."
+2026-12-19T09:58:07.061Z,metanorma-pdfa,0.1.1,91,Ribose Inc.,BSD-2-Clause,"metanorma-pdfa provides the PDF Association document class for Metanorma: a data-only taste configuration on the Ribose base flavor, with the PDFA stylesheet, theme and site profiles, templates, i18n and brand assets."
