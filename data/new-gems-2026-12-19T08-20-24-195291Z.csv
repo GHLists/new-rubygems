@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T08:01:36.865Z,imnene_circle_pi_proof,0.1.0,50,tengbot,MIT,"Compute circle area, circumference, diameter, and radius with an interactive 64-wedge πr² rearrangement proof."
+2026-12-19T08:02:18.252Z,imnene_derivative_lab,0.1.0,50,tengbot,MIT,Differentiate expressions step by step with an interactive draggable tangent-line slope visualizer.
+2026-12-19T08:02:59.198Z,imnene_tone_generator,0.1.0,42,tengbot,MIT,"Generate pure sine, square, triangle, and sawtooth tones online with a live oscilloscope waveform."
+2026-12-19T08:03:21.424Z,imnene_freq_sweep_cli,0.1.0,43,tengbot,MIT,Sweep audible audio frequencies interactively and compare human vs animal hearing ranges visually.
+2026-12-19T08:03:54.779Z,imnene_stroop_test_cli,0.1.0,41,tengbot,MIT,Measure congruent vs incongruent color-word reaction time in milliseconds inside the browser.
+2026-12-19T08:04:15.807Z,imnene_base_conv_cli,0.1.0,43,tengbot,MIT,"Convert arbitrary-size integers accurately across binary, octal, decimal, hex, and base 36."
