@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 19:21 UTC
+## Latest list — 2026-12-19 20:22 UTC
 
-New gems created between 2026-12-19 18:19 UTC and 2026-12-19 19:21 UTC.
+New gems created between 2026-12-19 19:21 UTC and 2026-12-19 20:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T19-21-54-144702Z.csv)
+[Full CSV](data/new-gems-2026-12-19T20-22-06-524481Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 18:43:26 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.27 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
+| 2026-12-19 20:05:33 | [xdefend](https://rubygems.org/gems/xdefend) | 0.1.5 | Xtarwall | Apache-2.0 | Checks every request in your own process (SQL injection, traversal, SSRF to clo… |
+| 2026-12-19 20:14:30 | [journal_log_formatter](https://rubygems.org/gems/journal_log_formatter) | 0.1.0 | Marko Zabcic | MIT | Writes each log line with a "<n>" syslog priority prefix, so journald records t… |
+| 2026-12-19 20:14:30 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.36 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
+| 2026-12-19 20:18:05 | [rouge-prism](https://rubygems.org/gems/rouge-prism) | 0.1.0 | Hartley McGuire | MIT | A rouge lexer for Ruby using prism |
 
 ## Data source
 

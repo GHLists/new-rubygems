@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T20:05:33.391Z,xdefend,0.1.5,39,Xtarwall,Apache-2.0,"Checks every request in your own process (SQL injection, traversal, SSRF to cloud metadata, XSS, JWT alg none, secret-file probes, negative amounts, scanner agents) with the same decisions as the JavaScript reference. Observe or block. Nothing leaves the process."
+2026-12-19T20:14:30.462Z,journal_log_formatter,0.1.0,10,Marko Zabcic,MIT,"Writes each log line with a ""<n>"" syslog priority prefix, so journald records the right PRIORITY for stdout of a systemd unit or a podman container with LogDriver=passthrough."
+2026-12-19T20:14:30.715Z,jinshu-mdata-di5pw5uf,1.0.36,17,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
+2026-12-19T20:18:05.909Z,rouge-prism,0.1.0,3,Hartley McGuire,MIT,A rouge lexer for Ruby using prism
