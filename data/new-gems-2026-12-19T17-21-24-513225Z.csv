@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T16:27:27.302Z,active_search-active_record,0.1.0,85,yppp,MIT,"Alpha adapter for rails-active_search that stores the inverted index in ordinary Active Record tables without requiring an external search engine or database-native full-text features (FTS5, tsvector, FULLTEXT). Supports Unicode NFKC normalization, CJK unigram/bigram tokenization, BM25 scoring, fil…"
+2026-12-19T17:19:21.183Z,jinshu-mdata-di5pw5uf,1.0.11,0,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
