@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T12:32:24.04Z,mailtd,3.1.0,102,Mail.td,MIT,Ruby client for Mail.td mailboxes and private email testing
+2026-12-19T12:40:12.079Z,invent,0.0.1,64,Sharon Rosner,MIT,Live programming for Ruby
+2026-12-19T13:15:44.847Z,mariposa_press,0.1.0,0,Tj Vanderpoel,MIT,"Opinionated Ruby + AsciiDoc publishing engine for paginated two-page spreads, full-bleed photographic covers, draft-gated previews, and terminal-friendly plain text."
