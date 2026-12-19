@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T00:40:27.36Z,nano_banana_3_me,0.1.0,70,Andy Wang,MIT,"Offline Ruby library and command-line utility (nb3-prompt) for planning work in the Nano Banana 3 browser image generator and photo editor: builds structured text-to-image prompts, writes edit instructions that say what to keep unchanged, converts aspect ratios and resolution tiers into nominal pix…"
+2026-12-19T00:48:34.544Z,nene_clone_generator_cli,0.1.0,67,tengbot,MIT,Build a speaking digital twin video avatar online with free voice audition and pay-as-you-go credits.
+2026-12-19T00:49:08.787Z,nene_bg_remover_cli,0.1.0,66,tengbot,MIT,Remove backgrounds cleanly in the browser and export transparent alpha PNG cutouts instantly.
+2026-12-19T00:49:40.965Z,grokvideo_voiceover_261219,0.1.0,68,tengbot,MIT,Generate crisp cinema trailer voiceovers and documentary narration online with six expressive voices.
+2026-12-19T00:50:12.062Z,grokvideo_anim_261219,0.1.0,65,tengbot,MIT,Produce fluid 60fps animated clips and explainer sequences directly in your browser.
+2026-12-19T00:50:45.079Z,i2v_pet_video_261219,0.1.0,64,tengbot,MIT,"Turn dog, cat, and pet photos into playful animated clips right in your browser."
+2026-12-19T00:51:07.293Z,i2v_amazon_video_261219,0.1.0,64,tengbot,MIT,Turn static Amazon product photos into crisp storefront motion video clips online.
+2026-12-19T01:11:56.909Z,sendified,1.0.1,8,Ingreio,MIT,"Sendified email, push and webhook SDK"
