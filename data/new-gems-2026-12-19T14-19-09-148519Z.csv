@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T14:05:18.964Z,invent,0.0.2,55,Sharon Rosner,MIT,Live programming for Ruby
+2026-12-19T14:17:21.862Z,mariposa_press,0.2.0,0,Tj Vanderpoel,MIT,"Opinionated Ruby + AsciiDoc publishing engine for paginated two-page spreads, full-bleed photographic covers, draft-gated previews, and terminal-friendly plain text."
