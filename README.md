@@ -9,16 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 10:21 UTC
+## Latest list — 2026-12-19 11:19 UTC
 
-New gems created between 2026-12-19 09:21 UTC and 2026-12-19 10:21 UTC.
+New gems created between 2026-12-19 10:21 UTC and 2026-12-19 11:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T10-21-04-513757Z.csv)
+[Full CSV](data/new-gems-2026-12-19T11-19-12-949531Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 09:37:32 | [quick_service](https://rubygems.org/gems/quick_service) | 0.1.1 | Kaíque Kandy Koga | BSD-3-Clause | Quick Service turns the processes of a Ruby or Ruby on Rails app (web servers,… |
-| 2026-12-19 09:58:07 | [metanorma-pdfa](https://rubygems.org/gems/metanorma-pdfa) | 0.1.1 | Ribose Inc. | BSD-2-Clause | metanorma-pdfa provides the PDF Association document class for Metanorma: a dat… |
+| 2026-12-19 10:50:14 | [lutaml-rs](https://rubygems.org/gems/lutaml-rs) | 0.1.1 | Ribose | BSD-2-Clause | Ruby bindings for the LutaML Rust runtime |
+| 2026-12-19 10:50:14 | [lutaml-rs](https://rubygems.org/gems/lutaml-rs) | 0.1.1 | Ribose | BSD-2-Clause | Ruby bindings for the LutaML Rust runtime |
+| 2026-12-19 10:50:14 | [lutaml-rs](https://rubygems.org/gems/lutaml-rs) | 0.1.1 | Ribose | BSD-2-Clause | Ruby bindings for the LutaML Rust runtime |
+| 2026-12-19 10:50:14 | [lutaml-rs](https://rubygems.org/gems/lutaml-rs) | 0.1.1 | Ribose | BSD-2-Clause | Ruby bindings for the LutaML Rust runtime |
+| 2026-12-19 10:50:14 | [lutaml-rs](https://rubygems.org/gems/lutaml-rs) | 0.1.1 | Ribose | BSD-2-Clause | Ruby bindings for the LutaML Rust runtime |
+| 2026-12-19 10:50:14 | [lutaml-rs](https://rubygems.org/gems/lutaml-rs) | 0.1.1 | Ribose | BSD-2-Clause | Ruby bindings for the LutaML Rust runtime |
+| 2026-12-19 11:12:03 | [spree-expiring_coupons](https://rubygems.org/gems/spree-expiring_coupons) | 0.1.1 | Aypex | MIT | Issues single coupon codes from a Spree promotion, each with its own expiry, fo… |
 
 ## Data source
 
