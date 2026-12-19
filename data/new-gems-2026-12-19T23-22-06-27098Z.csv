@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T22:46:23.195Z,b4n1-net,0.4.8,65,Bani Montoya,BUSL-1.1,"Sovereign transport: sealed UDP frames with HMAC, AEAD and acknowledgements."
+2026-12-19T23:07:03.469Z,spechike,0.3.0,59,SpecHike contributors,MIT,Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests.
+2026-12-19T23:19:08.938Z,jinshu-mdata-di5pw5uf,1.0.38,1,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."

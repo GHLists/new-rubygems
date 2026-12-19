@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 22:21 UTC
+## Latest list — 2026-12-19 23:22 UTC
 
-New gems created between 2026-12-19 21:20 UTC and 2026-12-19 22:21 UTC.
+New gems created between 2026-12-19 22:21 UTC and 2026-12-19 23:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T22-21-02-056861Z.csv)
+[Full CSV](data/new-gems-2026-12-19T23-22-06-27098Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 21:26:47 | [bi-weekly](https://rubygems.org/gems/bi-weekly) | 0.1.1 | nisshy | MIT | Biweekly schedules for Ruby, literally. |
-| 2026-12-19 21:36:55 | [capronibox](https://rubygems.org/gems/capronibox) | 0.1.0 | jotolo | MIT | capronibox is a small CLI that gives each box its own Google Compute Engine VM… |
+| 2026-12-19 22:46:23 | [b4n1-net](https://rubygems.org/gems/b4n1-net) | 0.4.8 | Bani Montoya | BUSL-1.1 | Sovereign transport: sealed UDP frames with HMAC, AEAD and acknowledgements. |
+| 2026-12-19 23:07:03 | [spechike](https://rubygems.org/gems/spechike) | 0.3.0 | SpecHike contributors | MIT | Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests. |
+| 2026-12-19 23:19:08 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.38 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
 
 ## Data source
 
