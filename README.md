@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 14:19 UTC
+## Latest list — 2026-12-19 15:19 UTC
 
-New gems created between 2026-12-19 13:19 UTC and 2026-12-19 14:19 UTC.
+New gems created between 2026-12-19 14:19 UTC and 2026-12-19 15:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T14-19-09-148519Z.csv)
+[Full CSV](data/new-gems-2026-12-19T15-19-39-674539Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 14:05:18 | [invent](https://rubygems.org/gems/invent) | 0.0.2 | Sharon Rosner | MIT | Live programming for Ruby |
-| 2026-12-19 14:17:21 | [mariposa_press](https://rubygems.org/gems/mariposa_press) | 0.2.0 | Tj Vanderpoel | MIT | Opinionated Ruby + AsciiDoc publishing engine for paginated two-page spreads, f… |
+| 2026-12-19 15:08:50 | [mariposa_press](https://rubygems.org/gems/mariposa_press) | 0.2.1 | Tj Vanderpoel | MIT | Opinionated Ruby + AsciiDoc publishing engine for paginated two-page spreads, f… |
+| 2026-12-19 15:16:41 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.3 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
 
 ## Data source
 
