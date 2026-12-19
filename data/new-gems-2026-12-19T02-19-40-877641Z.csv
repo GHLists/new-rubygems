@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T01:25:23.314Z,idempotency_guard,0.1.0,83,Radwan Almsora,MIT,"Rack middleware that makes POST and PATCH requests safe to retry using an Idempotency-Key header. Replays the saved response for retries, answers 409 while the first request is still running, answers 422 when a key is reused for a different request, and isolates keys per client. Pluggable stores (m…"
+2026-12-19T01:27:25.738Z,ripvex,0.10.1,79,Ripvex,Nonstandard,Rack 3 and Rails middleware for the authenticated local Ripvex protection bridge
+2026-12-19T02:01:17.589Z,notcursesruby,0.2.1,50,Boscolo Michele,Apache-2.0,"Layer FFI 1:1 dell'API C di notcurses 3.0.18, wrapper Ruby idiomatico (Context, Plane, Visual, Direct, widget C) e Notcurses::UI: ciclo degli eventi, focus, resize e widget composti. Richiede la libreria notcurses di sistema."
