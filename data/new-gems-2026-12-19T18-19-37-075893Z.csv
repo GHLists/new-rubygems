@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T17:36:10.82Z,spin-spec,0.1.0,74,spin-spec contributors,MIT,"describe, it, let, before/after and expect matchers that run on CRuby and compile to native binaries with Spinel."
+2026-12-19T18:10:39.489Z,jinshu-mdata-di5pw5uf,1.0.16,25,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
+2026-12-19T18:14:58.053Z,avatcado,0.1.0,0,Remco de Jongh,MIT,"Check registrations, retrieve tax rates, queue jobs and verify signed callbacks with typed Ruby responses."
