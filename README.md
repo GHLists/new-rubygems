@@ -9,18 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 20:22 UTC
+## Latest list — 2026-12-19 21:20 UTC
 
-New gems created between 2026-12-19 19:21 UTC and 2026-12-19 20:22 UTC.
+New gems created between 2026-12-19 20:22 UTC and 2026-12-19 21:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T20-22-06-524481Z.csv)
+[Full CSV](data/new-gems-2026-12-19T21-20-02-560716Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 20:05:33 | [xdefend](https://rubygems.org/gems/xdefend) | 0.1.5 | Xtarwall | Apache-2.0 | Checks every request in your own process (SQL injection, traversal, SSRF to clo… |
-| 2026-12-19 20:14:30 | [journal_log_formatter](https://rubygems.org/gems/journal_log_formatter) | 0.1.0 | Marko Zabcic | MIT | Writes each log line with a "<n>" syslog priority prefix, so journald records t… |
-| 2026-12-19 20:14:30 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.36 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
-| 2026-12-19 20:18:05 | [rouge-prism](https://rubygems.org/gems/rouge-prism) | 0.1.0 | Hartley McGuire | MIT | A rouge lexer for Ruby using prism |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 20:54:02 | [node_identifier](https://rubygems.org/gems/node_identifier) | 0.1.0 | Minty Fresh | MIT | Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Nod… |
+| 2026-12-19 21:06:28 | [spechike](https://rubygems.org/gems/spechike) | 0.1.0 | SpecHike contributors | MIT | Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests. |
+| 2026-12-19 21:11:46 | [horngun_db_calc](https://rubygems.org/gems/horngun_db_calc) | 1.0.0 | Horngun | MIT | Lightweight Ruby library for estimating free-field sound pressure levels, safe… |
+| 2026-12-19 21:18:48 | [bi-weekly](https://rubygems.org/gems/bi-weekly) | 0.1.0 | nisshy | MIT | Biweekly schedules for Ruby, literally. |
 
 ## Data source
 

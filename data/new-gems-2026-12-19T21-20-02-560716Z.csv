@@ -1,0 +1,13 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T20:54:02.52Z,node_identifier,0.1.0,40,Minty Fresh,MIT,Encodes ActiveRecord models as globally-unique identifiers (eg. for GraphQL Node IDs)
+2026-12-19T21:06:28.365Z,spechike,0.1.0,35,SpecHike contributors,MIT,Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests.
+2026-12-19T21:11:46.165Z,horngun_db_calc,1.0.0,10,Horngun,MIT,"Lightweight Ruby library for estimating free-field sound pressure levels, safe listening distances, and blast counts per charge for battery-powered portable horn guns. Reference: https://horngun.com/"
+2026-12-19T21:18:48.828Z,bi-weekly,0.1.0,0,nisshy,MIT,"Biweekly schedules for Ruby, literally."
