@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 11:19 UTC
+## Latest list — 2026-12-20 13:19 UTC
 
-New gems created between 2026-12-20 10:22 UTC and 2026-12-20 11:19 UTC.
+New gems created between 2026-12-20 12:22 UTC and 2026-12-20 13:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T11-19-44-738829Z.csv)
+[Full CSV](data/new-gems-2026-12-20T13-19-54-498606Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 10:28:25 | [ziti](https://rubygems.org/gems/ziti) | 0.1.0 | Mufid | Apache-2.0 | Binds a Puma listener to an OpenZiti service by calling the prebuilt libziti (z… |
-| 2026-12-20 10:28:25 | [ziti](https://rubygems.org/gems/ziti) | 0.1.0 | Mufid | Apache-2.0 | Binds a Puma listener to an OpenZiti service by calling the prebuilt libziti (z… |
-| 2026-12-20 11:12:41 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.1.1 | Vikash Agarwal | MIT | Reads every lockfile in a project (Gemfile.lock, package-lock.json, yarn.lock,… |
+| 2026-12-20 13:02:31 | [kilohinta](https://rubygems.org/gems/kilohinta) | 1.0.0 | Ahmad Lal | MIT | Normalises grocery pack prices, including bundles, to comparable EUR/kg. Compan… |
 
 ## Data source
 
