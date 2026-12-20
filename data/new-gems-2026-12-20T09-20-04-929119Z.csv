@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T08:22:46.795Z,rspec-query,0.1.0,67,Daniel Pepper,MIT,RSpec matchers for ActiveRecord queries
+2026-12-20T08:51:53.256Z,gamedevdb,0.1.0,55,GameDevDB,MIT,"Lightweight Ruby utility for estimating GPU texture VRAM budgets (BC1, BC7, ASTC, RGBA8 with mipmaps) and linking to GameDevDB tools."
+2026-12-20T08:52:54.208Z,macappindex,0.1.0,54,MacAppIndex,MIT,Lightweight Ruby utility for checking Apple Silicon / Universal2 binary labels and constructing MacAppIndex macOS software directory URLs.
+2026-12-20T08:53:32.162Z,superjson,0.1.0,56,Abdul Moueed Alvi,MIT,"A Ruby port of superjson, the JavaScript serializer tRPC, Next.js and Blitz use. Turns Time, Set, big Integers, undefined, NaN, Regexp, URI, exceptions and shared or circular references into superjson's JSON and back, byte for byte compatible with the JavaScript library."
+2026-12-20T08:55:49.44Z,devalue,0.1.0,57,Abdul Moueed Alvi,MIT,"A Ruby port of devalue, the serializer SvelteKit uses for page data and form actions. Writes and reads Time, Set, Hash, big Integers, undefined, NaN, array holes, typed arrays and shared or circular references, byte for byte compatible with the JavaScript library."
+2026-12-20T09:14:35.459Z,avatcado-rails,0.1.0,0,Remco de Jongh,MIT,"Configure Avatcado in Rails, check VAT, GST and EORI formats locally and opt in to remote verification."
+2026-12-20T09:18:38.351Z,rizzbase,0.1.0,0,Paul Adamu,MIT,"Rizzbase for Ruby. Create or open one encrypted .rizz file on your device, store JSON documents in named lobbies, and save. No server, no account, no engine binary to install. Pure Ruby on the standard library OpenSSL."
