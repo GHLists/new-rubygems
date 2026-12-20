@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-19 23:22 UTC
+## Latest list — 2026-12-20 00:20 UTC
 
-New gems created between 2026-12-19 22:21 UTC and 2026-12-19 23:22 UTC.
+New gems created between 2026-12-19 23:22 UTC and 2026-12-20 00:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-19T23-22-06-27098Z.csv)
+[Full CSV](data/new-gems-2026-12-20T00-20-14-16775Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 22:46:23 | [b4n1-net](https://rubygems.org/gems/b4n1-net) | 0.4.8 | Bani Montoya | BUSL-1.1 | Sovereign transport: sealed UDP frames with HMAC, AEAD and acknowledgements. |
-| 2026-12-19 23:07:03 | [spechike](https://rubygems.org/gems/spechike) | 0.3.0 | SpecHike contributors | MIT | Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests. |
-| 2026-12-19 23:19:08 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.38 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
+| 2026-12-19 23:57:04 | [spechike](https://rubygems.org/gems/spechike) | 0.4.0 | SpecHike contributors | MIT | Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests. |
+| 2026-12-20 00:02:19 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.39 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
 
 ## Data source
 

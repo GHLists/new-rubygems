@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-19T23:57:04.192Z,spechike,0.4.0,79,SpecHike contributors,MIT,Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests.
+2026-12-20T00:02:19.567Z,jinshu-mdata-di5pw5uf,1.0.39,54,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
