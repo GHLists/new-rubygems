@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 20:20 UTC
+## Latest list — 2026-12-20 21:20 UTC
 
-New gems created between 2026-12-20 19:19 UTC and 2026-12-20 20:20 UTC.
+New gems created between 2026-12-20 20:20 UTC and 2026-12-20 21:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T20-20-01-843554Z.csv)
+[Full CSV](data/new-gems-2026-12-20T21-20-35-988531Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 19:49:24 | [filmstills](https://rubygems.org/gems/filmstills) | 0.1.0 | filmstills | MIT | Search reference shots from real films by description, by image or by a line of… |
-| 2026-12-20 20:09:09 | [citri-museglimmer15-rx7900xtx](https://rubygems.org/gems/citri-museglimmer15-rx7900xtx) | 0.2.0 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp commit and needs… |
+| 2026-12-20 21:17:08 | [aethor-cli-kit](https://rubygems.org/gems/aethor-cli-kit) | 0.1.1 | Aethor Framework | Apache-2.0 | Shared terminal styling and behavior for the Aethor command line tools: the col… |
 
 ## Data source
 

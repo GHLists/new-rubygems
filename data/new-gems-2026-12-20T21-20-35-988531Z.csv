@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T21:17:08.586Z,aethor-cli-kit,0.1.1,0,Aethor Framework,Apache-2.0,"Shared terminal styling and behavior for the Aethor command line tools: the color palette, the logo drawn with half blocks, the status-column report writer, the bolt spinners and the help layout for Thor."
