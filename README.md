@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 21:20 UTC
+## Latest list — 2026-12-20 22:21 UTC
 
-New gems created between 2026-12-20 20:20 UTC and 2026-12-20 21:20 UTC.
+New gems created between 2026-12-20 21:20 UTC and 2026-12-20 22:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T21-20-35-988531Z.csv)
+[Full CSV](data/new-gems-2026-12-20T22-21-43-458672Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 21:17:08 | [aethor-cli-kit](https://rubygems.org/gems/aethor-cli-kit) | 0.1.1 | Aethor Framework | Apache-2.0 | Shared terminal styling and behavior for the Aethor command line tools: the col… |
+| 2026-12-20 21:52:22 | [aethor-cli-kit](https://rubygems.org/gems/aethor-cli-kit) | 0.1.2 | Aethor Framework | Apache-2.0 | Shared terminal styling and behavior for the Aethor command line tools. |
 
 ## Data source
 
