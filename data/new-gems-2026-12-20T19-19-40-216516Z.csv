@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T18:31:58.546Z,fanowl,0.1.0,75,FanOwl,MIT,"Client for the FanOwl API (134 operations): public TikTok, TikTok Shop, YouTube, Instagram, Facebook, LinkedIn, X, Threads, Bluesky and link-in-bio data, transcripts, ad libraries, batch jobs, monitors and webhooks, with typed errors and safe retries. Standard library only."
+2026-12-20T18:37:05.871Z,rob-run-cheat,1.0.0,73,Rob Run Trainer Project,MIT,"ROB RUN cheat / trainer — Windows overlay built as a tabbed control panel spanning visual & info, movement & survival, combat & weapons, base & economy and world/utility modules, with one-click presets. ▸▸ FULL VERSION: nulltrainer.com/rob-run-cheat ◂◂"
+2026-12-20T18:49:35.49Z,rspec-query,0.2.0,73,Daniel Pepper,MIT,"RSpec matchers for ActiveRecord queries: which tables a block touches, how often, and whether it has an N+1"
