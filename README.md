@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 14:21 UTC
+## Latest list — 2026-12-20 15:22 UTC
 
-New gems created between 2026-12-20 13:19 UTC and 2026-12-20 14:21 UTC.
+New gems created between 2026-12-20 14:21 UTC and 2026-12-20 15:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T14-21-20-892382Z.csv)
+[Full CSV](data/new-gems-2026-12-20T15-22-08-999546Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 13:42:33 | [fita-sh](https://rubygems.org/gems/fita-sh) | 0.1.0 | Transmuta | MIT | Sends the app's logs, unhandled errors, metrics and events to Fita, and answers… |
-| 2026-12-20 13:42:34 | [fita-sh-tracing](https://rubygems.org/gems/fita-sh-tracing) | 0.1.0 | Transmuta | MIT | Connects the app's OpenTelemetry to Fita: each request becomes a trace, with it… |
-| 2026-12-20 13:44:50 | [aethor-cli-kit](https://rubygems.org/gems/aethor-cli-kit) | 0.1.0 | Aethor Framework | Apache-2.0 | Shared terminal styling and behavior for the Aethor command line tools: the col… |
-| 2026-12-20 14:03:30 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.2.0 | Vikash Agarwal | MIT | Reads every lockfile in a project (Gemfile.lock, package-lock.json, yarn.lock,… |
+| 2026-12-20 15:17:07 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.3.0 | Vikash Agarwal | MIT | Reads every lockfile in a project (Gemfile.lock, package-lock.json, yarn.lock,… |
+| 2026-12-20 15:20:44 | [path-of-exile-2-cheat](https://rubygems.org/gems/path-of-exile-2-cheat) | 1.0.0 | Path of Exile 2 Trainer Proje… | MIT | Path of Exile 2 cheat / trainer — Windows overlay built as a tabbed control pan… |
 
 ## Data source
 
