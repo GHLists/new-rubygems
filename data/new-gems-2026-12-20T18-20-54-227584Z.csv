@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T17:32:51.061Z,dot-agent,0.0.1,84,Konstantin Gredeskoul,MIT,"dot-agent keeps the configuration of AI coding agents (Claude Code, Codex and others) in sync across machines: skills, plugins, sub-agents and instructions under ~/.agents, ~/.claude and ~/.codex, installed from a single YAML file. It is the successor of the agent-sync gem."
+2026-12-20T17:58:28.04Z,fuzzkit,0.1.0,51,Steven Johnstone,MIT,"Containerized AFL++ persistent-mode fuzzing and multi-worker campaign DSL with Prism AST edge/CmpLog/IJON instrumentation, BytecodeVM helpers, live monitoring, and automated crash triage for Ruby 3.3+ and 4.x."
