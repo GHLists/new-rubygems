@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 00:20 UTC
+## Latest list — 2026-12-20 01:20 UTC
 
-New gems created between 2026-12-19 23:22 UTC and 2026-12-20 00:20 UTC.
+New gems created between 2026-12-20 00:20 UTC and 2026-12-20 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T00-20-14-16775Z.csv)
+[Full CSV](data/new-gems-2026-12-20T01-20-02-09026Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-19 23:57:04 | [spechike](https://rubygems.org/gems/spechike) | 0.4.0 | SpecHike contributors | MIT | Run TLA+ safety checks from Ruby and replay TLC counterexamples in Rails tests. |
-| 2026-12-20 00:02:19 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.39 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
+| 2026-12-20 01:17:23 | [spechike](https://rubygems.org/gems/spechike) | 0.5.0 | SpecHike contributors | MIT | Check finite inputs in Ruby, run TLA+ safety checks and replay TLC counterexamp… |
 
 ## Data source
 
