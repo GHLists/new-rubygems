@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T02:37:27.952Z,gltf_scene_probe,0.1.0,70,Lucas Meyer,MIT,"Lightweight Ruby library and CLI that parses Wavefront-alternative glTF 2.0 JSON (.gltf) and binary GLB (.glb) headers without native extensions. Reports glTF version, generator, scene/node/mesh/primitive/material/texture/animation counts, and binary chunk byte sizes."
+2026-12-20T02:39:40.533Z,prompt_budget_calc,0.1.0,66,Claire Dawson,MIT,"Lightweight Ruby library and CLI to estimate token counts for English and CJK prompts, calculate context-window utilization percentage, and compute per-call and monthly LLM API budgets without external dependencies."
+2026-12-20T02:45:01.652Z,edu_domain_check,0.1.0,63,Rachel Kim,MIT,"Lightweight Ruby library and CLI to validate student email addresses and classify international academic domains (.edu, .ac.uk, .edu.au, .edu.cn, .ac.jp, .edu.sg, and country-specific university suffixes) with zero runtime dependencies."
+2026-12-20T03:19:27.208Z,jinshu-mdata-di5pw5uf,1.0.46,0,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
