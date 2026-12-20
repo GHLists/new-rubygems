@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T10:28:25.361Z,ziti,0.1.0,122,Mufid,Apache-2.0,"Binds a Puma listener to an OpenZiti service by calling the prebuilt libziti (ziti-sdk-c) over FFI, so the app needs no open TCP port."
+2026-12-20T10:28:25.361Z,ziti,0.1.0,122,Mufid,Apache-2.0,"Binds a Puma listener to an OpenZiti service by calling the prebuilt libziti (ziti-sdk-c) over FFI, so the app needs no open TCP port."
+2026-12-20T11:12:41.372Z,exposure_audit,0.1.1,5,Vikash Agarwal,MIT,"Reads every lockfile in a project (Gemfile.lock, package-lock.json, yarn.lock, pnpm-lock.yaml, requirements*.txt, poetry.lock, Pipfile.lock), checks each package against OSV.dev (GitHub advisories, RubySec, npm, PyPI), checks the pinned Ruby and Node.js versions against NVD and endoflife.date, work…"

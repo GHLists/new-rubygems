@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 10:22 UTC
+## Latest list — 2026-12-20 11:19 UTC
 
-New gems created between 2026-12-20 09:20 UTC and 2026-12-20 10:22 UTC.
+New gems created between 2026-12-20 10:22 UTC and 2026-12-20 11:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T10-22-40-56528Z.csv)
+[Full CSV](data/new-gems-2026-12-20T11-19-44-738829Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 09:39:38 | [pii_scrub_ru](https://rubygems.org/gems/pii_scrub_ru) | 0.1.0 | Konstantin Nechepurenko | MIT | Removes every case form of the names your application knows (with petrovich), t… |
-| 2026-12-20 09:53:08 | [mcp_allowlist](https://rubygems.org/gems/mcp_allowlist) | 0.1.0 | Konstantin Nechepurenko | MIT | Per-request tool selection by the caller's rights, an allow-list projection of… |
-| 2026-12-20 10:12:58 | [i18next](https://rubygems.org/gems/i18next) | 0.1.0 | Abdul Moueed Alvi | MIT | A Ruby port of i18next 27. Use your frontend's i18next JSON files in Rails, Sin… |
+| 2026-12-20 10:28:25 | [ziti](https://rubygems.org/gems/ziti) | 0.1.0 | Mufid | Apache-2.0 | Binds a Puma listener to an OpenZiti service by calling the prebuilt libziti (z… |
+| 2026-12-20 10:28:25 | [ziti](https://rubygems.org/gems/ziti) | 0.1.0 | Mufid | Apache-2.0 | Binds a Puma listener to an OpenZiti service by calling the prebuilt libziti (z… |
+| 2026-12-20 11:12:41 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.1.1 | Vikash Agarwal | MIT | Reads every lockfile in a project (Gemfile.lock, package-lock.json, yarn.lock,… |
 
 ## Data source
 
