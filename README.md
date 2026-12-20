@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 16:19 UTC
+## Latest list — 2026-12-20 17:20 UTC
 
-New gems created between 2026-12-20 15:22 UTC and 2026-12-20 16:19 UTC.
+New gems created between 2026-12-20 16:19 UTC and 2026-12-20 17:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T16-19-35-490283Z.csv)
+[Full CSV](data/new-gems-2026-12-20T17-20-26-603759Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 15:32:00 | [linearjeph](https://rubygems.org/gems/linearjeph) | 1.6.0 | LINEARJEPH | MIT | Track signups, payments, subscriptions, features and API requests (Rack/Rails m… |
+| 2026-12-20 17:15:46 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.3.1 | Vikash Agarwal | MIT | Finds every open vulnerability a Rails app is exposed to and says whether the a… |
 
 ## Data source
 

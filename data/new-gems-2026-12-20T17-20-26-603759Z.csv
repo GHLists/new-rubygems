@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T17:15:46.28Z,exposure_audit,0.3.1,0,Vikash Agarwal,MIT,"Finds every open vulnerability a Rails app is exposed to and says whether the app really uses the vulnerable part or only has it installed. Reads every lockfile in the project (Gemfile.lock, package-lock.json, yarn.lock, pnpm-lock.yaml, bun.lock, requirements*.txt, poetry.lock, Pipfile.lock, uv.loc…"
