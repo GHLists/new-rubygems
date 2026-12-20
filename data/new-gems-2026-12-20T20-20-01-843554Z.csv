@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T19:49:24.107Z,filmstills,0.1.0,68,filmstills,MIT,"Search reference shots from real films by description, by image or by a line of dialogue, and get stills and short clips. No dependencies, RBS types."
+2026-12-20T20:09:09.152Z,citri-museglimmer15-rx7900xtx,0.2.0,35,Kazuho Oku,MIT,"Installing builds the engine: it fetches the pinned llama.cpp commit and needs Git, CMake, C and C++ compilers with OpenMP, Vulkan headers and loader, and glslc."

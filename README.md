@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 19:19 UTC
+## Latest list — 2026-12-20 20:20 UTC
 
-New gems created between 2026-12-20 18:20 UTC and 2026-12-20 19:19 UTC.
+New gems created between 2026-12-20 19:19 UTC and 2026-12-20 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T19-19-40-216516Z.csv)
+[Full CSV](data/new-gems-2026-12-20T20-20-01-843554Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 18:31:58 | [fanowl](https://rubygems.org/gems/fanowl) | 0.1.0 | FanOwl | MIT | Client for the FanOwl API (134 operations): public TikTok, TikTok Shop, YouTube… |
-| 2026-12-20 18:37:05 | [rob-run-cheat](https://rubygems.org/gems/rob-run-cheat) | 1.0.0 | Rob Run Trainer Project | MIT | ROB RUN cheat / trainer — Windows overlay built as a tabbed control panel spann… |
-| 2026-12-20 18:49:35 | [rspec-query](https://rubygems.org/gems/rspec-query) | 0.2.0 | Daniel Pepper | MIT | RSpec matchers for ActiveRecord queries: which tables a block touches, how ofte… |
+| 2026-12-20 19:49:24 | [filmstills](https://rubygems.org/gems/filmstills) | 0.1.0 | filmstills | MIT | Search reference shots from real films by description, by image or by a line of… |
+| 2026-12-20 20:09:09 | [citri-museglimmer15-rx7900xtx](https://rubygems.org/gems/citri-museglimmer15-rx7900xtx) | 0.2.0 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp commit and needs… |
 
 ## Data source
 
