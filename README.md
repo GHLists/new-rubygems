@@ -9,17 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 04:20 UTC
+## Latest list — 2026-12-20 05:19 UTC
 
-New gems created between 2026-12-20 03:21 UTC and 2026-12-20 04:20 UTC.
+New gems created between 2026-12-20 04:20 UTC and 2026-12-20 05:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T04-20-56-749708Z.csv)
+[Full CSV](data/new-gems-2026-12-20T05-19-45-817917Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 03:22:11 | [imnene_v17_stem_labs](https://rubygems.org/gems/imnene_v17_stem_labs) | 0.1.0 | tengbot | MIT | Classroom reference index linking interactive simulators for hurricanes, Mandel… |
-| 2026-12-20 03:25:14 | [jinshu-mdata-di5pw5uf](https://rubygems.org/gems/jinshu-mdata-di5pw5uf) | 1.0.48 | Muse Altare | MIT | Encrypted data bundle for the Jinshu app (data.enc, version.json, apk). |
-| 2026-12-20 04:17:50 | [citri](https://rubygems.org/gems/citri) | 0.1.0 | Kazuho Oku | MIT | The Citri launcher, OpenAI-compatible Rack helper and prompt cache for Citri en… |
+| 2026-12-20 04:38:51 | [citri-museglimmer15-rx7900xtx](https://rubygems.org/gems/citri-museglimmer15-rx7900xtx) | 0.1.0 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp commit and needs… |
+| 2026-12-20 04:55:20 | [hurui](https://rubygems.org/gems/hurui) | 0.1.0 | Kohei Takahashi | MIT | Hurui is a clean-slate, Pure-Ruby, zero-native-extension mutation testing gem f… |
+| 2026-12-20 05:14:47 | [cloudflare-image-transform](https://rubygems.org/gems/cloudflare-image-transform) | 0.1.0 | Vadim Kononov | MIT | Builds Cloudflare Image Transformations URLs and responsive srcset values in pl… |
 
 ## Data source
 

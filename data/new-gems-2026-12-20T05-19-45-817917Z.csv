@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T04:38:51.628Z,citri-museglimmer15-rx7900xtx,0.1.0,74,Kazuho Oku,MIT,"Installing builds the engine: it fetches the pinned llama.cpp commit and needs Git, CMake, C and C++ compilers with OpenMP, Vulkan headers and loader, and glslc."
+2026-12-20T04:55:20.329Z,hurui,0.1.0,45,Kohei Takahashi,MIT,"Hurui is a clean-slate, Pure-Ruby, zero-native-extension mutation testing gem for Ruby & Rails (RSpec). It combines Prism AST mutation generation, statement-level Mutant Schemata (nanosecond mutation switching), official Example#run in-memory RSpec replay, persistent multi-core Zygote workers with…"
+2026-12-20T05:14:47.515Z,cloudflare-image-transform,0.1.0,0,Vadim Kononov,MIT,"Builds Cloudflare Image Transformations URLs and responsive srcset values in plain Ruby. Validates options, supports presets, and restricts sources to trusted origins. No framework required."
