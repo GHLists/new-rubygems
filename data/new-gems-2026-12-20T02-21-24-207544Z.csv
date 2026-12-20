@@ -1,0 +1,20 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T01:27:53.062Z,aivideochat_home_261220,0.1.0,78,tengbot,MIT,Talk face to face with animated AI characters right in your browser with free voice warm-up previews.
+2026-12-20T01:27:57.717Z,aivideochat_chat_261220,0.1.0,80,tengbot,MIT,Interactive browser AI video chat featuring responsive facial expressions and live voice replies.
+2026-12-20T01:28:13.234Z,aivideochat_call_261220,0.1.0,78,tengbot,MIT,Join 1-on-1 real-time AI video calls directly in your desktop or mobile browser with low latency.
+2026-12-20T01:28:46.578Z,aivideochat_free_261220,0.1.0,86,tengbot,MIT,Try a free voice preview and warm-up before jumping into affordable live 1-on-1 AI video calls.
+2026-12-20T01:29:21.217Z,imnene_slope_lab_261220,0.1.0,78,tengbot,MIT,"Compute rise-over-run slope, y-intercept, and linear equations on a draggable SVG coordinate graph."
+2026-12-20T01:29:41.634Z,imnene_matrix_lab_261220,0.1.0,87,tengbot,MIT,"Solve determinants, inverses, transposes, and matrix products step by step with a 2D visual grid."
+2026-12-20T01:29:45.849Z,grokvideo_music_261220,0.1.0,86,tengbot,MIT,Generate background music and cinematic film scores directly in the browser on pay-as-you-go credits.
+2026-12-20T01:29:50.226Z,i2v_batch_261220,0.1.0,82,tengbot,MIT,Estimate and run batch still-to-video clip workflows online with transparent per-clip pricing.
+2026-12-20T01:29:54.099Z,videochat_dir_261220,0.1.0,78,tengbot,MIT,2026 tested directory of browser-based video chat platforms requiring no sign-up or downloads.
+2026-12-20T01:35:13.544Z,jinshu-mdata-di5pw5uf,1.0.40,92,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
+2026-12-20T02:17:34.591Z,i2v_home_studio_261220,0.1.0,0,tengbot,MIT,"Animate any photo into smooth HD video with sound online, with one free 4s preview daily."
+2026-12-20T02:17:39.337Z,quad_mesh_stats,0.1.0,0,Daniel Brooks,MIT,"Lightweight Ruby library and CLI to inspect Wavefront OBJ and binary/ASCII STL 3D meshes. Computes vertex count, triangle/quad/n-gon face distribution, quad ratio percentage, 3D bounding-box dimensions, and surface area before retopology or 3D printing."
+2026-12-20T02:18:09.104Z,i2v_free_preview_261220,0.1.0,0,tengbot,MIT,Create a free 4-second HD photo-to-video clip daily right in your browser with no signup.
+2026-12-20T02:18:43.333Z,i2v_animate_photo_261220,0.1.0,0,tengbot,MIT,"Bring portraits, travel photos, and product shots to life with natural AI motion."
+2026-12-20T02:19:03.562Z,i2v_compare_hub_261220,0.1.0,0,tengbot,MIT,Compare top photo-to-video generators side by side and test your own image online.
+2026-12-20T02:19:18.954Z,imnene_stem_lib_261220,0.1.0,0,tengbot,MIT,Explore 26 fact-checked science topics and interactive HTML5 simulators with zero login.
+2026-12-20T02:19:38.785Z,grokv_imagine15_261220,0.1.0,0,tengbot,MIT,Generate 480p clips up to 15s and 720p HD clips up to 12s directly in your browser.
+2026-12-20T02:19:42.718Z,aivc_live_studio_261220,0.1.0,0,tengbot,MIT,Start real-time face-to-face AI video chats in Chrome or Safari with free previews.
+2026-12-20T02:19:46.714Z,nenev_motion_261220,0.1.0,0,tengbot,MIT,"Turn links, logos, screenshots, or prompts into sharp 1080p MP4 product videos."
