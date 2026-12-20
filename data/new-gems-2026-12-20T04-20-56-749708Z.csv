@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T03:22:11.424Z,imnene_v17_stem_labs,0.1.0,84,tengbot,MIT,"Classroom reference index linking interactive simulators for hurricanes, Mandelbrot fractals, food chains, plate tectonics, tree age rings, ABO/Rh Punnett squares, RK4 pendulums, and solar eclipses."
+2026-12-20T03:25:14.62Z,jinshu-mdata-di5pw5uf,1.0.48,87,Muse Altare,MIT,"Encrypted data bundle for the Jinshu app (data.enc, version.json, apk)."
+2026-12-20T04:17:50.615Z,citri,0.1.0,0,Kazuho Oku,MIT,"The Citri launcher, OpenAI-compatible Rack helper and prompt cache for Citri engines"
