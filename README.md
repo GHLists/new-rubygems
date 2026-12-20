@@ -9,17 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 05:19 UTC
+## Latest list — 2026-12-20 06:18 UTC
 
-New gems created between 2026-12-20 04:20 UTC and 2026-12-20 05:19 UTC.
+New gems created between 2026-12-20 05:19 UTC and 2026-12-20 06:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T05-19-45-817917Z.csv)
+[Full CSV](data/new-gems-2026-12-20T06-18-56-434183Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 04:38:51 | [citri-museglimmer15-rx7900xtx](https://rubygems.org/gems/citri-museglimmer15-rx7900xtx) | 0.1.0 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp commit and needs… |
-| 2026-12-20 04:55:20 | [hurui](https://rubygems.org/gems/hurui) | 0.1.0 | Kohei Takahashi | MIT | Hurui is a clean-slate, Pure-Ruby, zero-native-extension mutation testing gem f… |
-| 2026-12-20 05:14:47 | [cloudflare-image-transform](https://rubygems.org/gems/cloudflare-image-transform) | 0.1.0 | Vadim Kononov | MIT | Builds Cloudflare Image Transformations URLs and responsive srcset values in pl… |
+| 2026-12-20 05:27:01 | [prova](https://rubygems.org/gems/prova) | 0.1.0 | Yudai Takada | MIT | Test Rails components in a real browser with RSpec or Minitest |
+| 2026-12-20 05:58:16 | [jsondiffpatch](https://rubygems.org/gems/jsondiffpatch) | 0.1.0 | Abdul Moueed Alvi | MIT | Diffs hashes and arrays into jsondiffpatch deltas, with array move detection, o… |
+| 2026-12-20 05:59:47 | [dynamodb_lock_client](https://rubygems.org/gems/dynamodb_lock_client) | 0.1.0 | Abdul Moueed Alvi | Apache-2.0 | Leases with background heartbeats, takeover of locks whose owner died, data sto… |
+| 2026-12-20 06:00:08 | [fusejs](https://rubygems.org/gems/fusejs) | 0.1.0 | Abdul Moueed Alvi | Apache-2.0 | Lightweight fuzzy search over lists of strings or hashes, with weighted keys, n… |
+| 2026-12-20 06:00:16 | [lunrjs](https://rubygems.org/gems/lunrjs) | 0.1.0 | Abdul Moueed Alvi | MIT | A Ruby port of lunr.js 2.3.9: full-text search with stemming, stop words, field… |
 
 ## Data source
 
