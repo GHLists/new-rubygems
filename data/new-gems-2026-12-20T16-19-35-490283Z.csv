@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T15:32:00.757Z,linearjeph,1.6.0,69,LINEARJEPH,MIT,"Track signups, payments, subscriptions, features and API requests (Rack/Rails middleware), scan your codebase locally into a manifest, import history and get a 12-month MRR/ARR forecast with ranges, churn, cohort retention, feature impact and a ranked 90-day plan. Standard library only."

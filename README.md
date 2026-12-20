@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 15:22 UTC
+## Latest list — 2026-12-20 16:19 UTC
 
-New gems created between 2026-12-20 14:21 UTC and 2026-12-20 15:22 UTC.
+New gems created between 2026-12-20 15:22 UTC and 2026-12-20 16:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T15-22-08-999546Z.csv)
+[Full CSV](data/new-gems-2026-12-20T16-19-35-490283Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 15:17:07 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.3.0 | Vikash Agarwal | MIT | Reads every lockfile in a project (Gemfile.lock, package-lock.json, yarn.lock,… |
-| 2026-12-20 15:20:44 | [path-of-exile-2-cheat](https://rubygems.org/gems/path-of-exile-2-cheat) | 1.0.0 | Path of Exile 2 Trainer Proje… | MIT | Path of Exile 2 cheat / trainer — Windows overlay built as a tabbed control pan… |
+| 2026-12-20 15:32:00 | [linearjeph](https://rubygems.org/gems/linearjeph) | 1.6.0 | LINEARJEPH | MIT | Track signups, payments, subscriptions, features and API requests (Rack/Rails m… |
 
 ## Data source
 
