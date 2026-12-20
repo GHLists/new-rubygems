@@ -9,19 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-20 06:18 UTC
+## Latest list — 2026-12-20 07:22 UTC
 
-New gems created between 2026-12-20 05:19 UTC and 2026-12-20 06:18 UTC.
+New gems created between 2026-12-20 06:18 UTC and 2026-12-20 07:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-20T06-18-56-434183Z.csv)
+[Full CSV](data/new-gems-2026-12-20T07-22-32-147523Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 05:27:01 | [prova](https://rubygems.org/gems/prova) | 0.1.0 | Yudai Takada | MIT | Test Rails components in a real browser with RSpec or Minitest |
-| 2026-12-20 05:58:16 | [jsondiffpatch](https://rubygems.org/gems/jsondiffpatch) | 0.1.0 | Abdul Moueed Alvi | MIT | Diffs hashes and arrays into jsondiffpatch deltas, with array move detection, o… |
-| 2026-12-20 05:59:47 | [dynamodb_lock_client](https://rubygems.org/gems/dynamodb_lock_client) | 0.1.0 | Abdul Moueed Alvi | Apache-2.0 | Leases with background heartbeats, takeover of locks whose owner died, data sto… |
-| 2026-12-20 06:00:08 | [fusejs](https://rubygems.org/gems/fusejs) | 0.1.0 | Abdul Moueed Alvi | Apache-2.0 | Lightweight fuzzy search over lists of strings or hashes, with weighted keys, n… |
-| 2026-12-20 06:00:16 | [lunrjs](https://rubygems.org/gems/lunrjs) | 0.1.0 | Abdul Moueed Alvi | MIT | A Ruby port of lunr.js 2.3.9: full-text search with stemming, stop words, field… |
+| 2026-12-20 07:21:16 | [cloudflare-image-transform-rails](https://rubygems.org/gems/cloudflare-image-transform-rails) | 0.1.0 | Vadim Kononov | MIT | Cloudflare Image Transformations for Ruby on Rails. An image tag helper that bu… |
 
 ## Data source
 
