@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 16:21 UTC
+## Latest list — 2026-12-21 17:21 UTC
 
-New gems created between 2026-12-21 15:21 UTC and 2026-12-21 16:21 UTC.
+New gems created between 2026-12-21 16:21 UTC and 2026-12-21 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T16-21-12-547458Z.csv)
+[Full CSV](data/new-gems-2026-12-21T17-21-35-143901Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 16:13:04 | [ganakix](https://rubygems.org/gems/ganakix) | 0.1.0 | Ganakix | MIT | A thin client for the Ganakix astrology API: one method per route. |
-| 2026-12-21 16:19:59 | [realtimeregister](https://rubygems.org/gems/realtimeregister) | 0.1.0 | Realtime Register BV | MIT | The Realtime Register REST API from ruby: domains, DNS zones, SSL certificates,… |
+| 2026-12-21 16:44:24 | [hotwire-svelte-helpers](https://rubygems.org/gems/hotwire-svelte-helpers) | 6.0.0 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/hotwire-svelte-helpers |
+| 2026-12-21 16:50:09 | [counterweight](https://rubygems.org/gems/counterweight) | 0.1.0 | Thomas Naude-Filonnière, Maxi… | MIT | Counterweight computes survey weights with the RIM (raking, or iterative propor… |
 
 ## Data source
 
