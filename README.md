@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 15:21 UTC
+## Latest list — 2026-12-21 16:21 UTC
 
-New gems created between 2026-12-21 14:22 UTC and 2026-12-21 15:21 UTC.
+New gems created between 2026-12-21 15:21 UTC and 2026-12-21 16:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T15-21-25-010456Z.csv)
+[Full CSV](data/new-gems-2026-12-21T16-21-12-547458Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 14:49:26 | [duckpanel](https://rubygems.org/gems/duckpanel) | 0.1.0 | duckpanel | MIT | Capture analytics events from Ruby applications with Duckpanel device and serve… |
-| 2026-12-21 15:03:15 | [qorkv](https://rubygems.org/gems/qorkv) | 1.7.0 | QorKV Contributors | Apache-2.0 | Zero-dependency Ruby 3.x RESP2/3 client for QorKV (Core Key-Value Engine). |
+| 2026-12-21 16:13:04 | [ganakix](https://rubygems.org/gems/ganakix) | 0.1.0 | Ganakix | MIT | A thin client for the Ganakix astrology API: one method per route. |
+| 2026-12-21 16:19:59 | [realtimeregister](https://rubygems.org/gems/realtimeregister) | 0.1.0 | Realtime Register BV | MIT | The Realtime Register REST API from ruby: domains, DNS zones, SSL certificates,… |
 
 ## Data source
 
