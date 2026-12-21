@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-21T00:27:06.512Z,citri-museglimmer15-rx7900xtx,0.2.1,106,Kazuho Oku,MIT,"Installing builds the engine: it fetches the pinned llama.cpp commit and needs Git, CMake, C and C++ compilers with OpenMP, Vulkan headers and loader, and glslc."
+2026-12-21T00:48:28.441Z,spin-memo,0.1.0,62,SpinMemo contributors,MIT,"Small, bounded, thread-safe caches kept in the process's memory. No dependencies. Compiles natively with Spinel."
+2026-12-21T00:48:45.422Z,spin-webpush,0.1.0,59,SpinWebPush contributors,MIT,"Web Push message encryption (RFC 8291), VAPID (RFC 8292) and delivery over Net::HTTP. No dependencies. Compiles natively with Spinel."
+2026-12-21T00:48:58.199Z,spin-unfurl,0.1.0,59,SpinUnfurl contributors,MIT,"Reads a page's OpenGraph title, description and image for a URL someone else chose, refusing private addresses. Compiles natively with Spinel."
+2026-12-21T01:20:36.602Z,citri-qwen4-rx7900xtx,0.1.1,0,Kazuho Oku,MIT,"Installing builds the engine: it fetches the pinned llama.cpp and Qwen4 LangFix commits and needs Git with Git LFS, CMake, C and C++ compilers with OpenMP, Vulkan headers and loader, glslc, SPIR-V Tools and unzip."

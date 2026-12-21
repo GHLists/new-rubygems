@@ -9,19 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 00:22 UTC
+## Latest list — 2026-12-21 01:21 UTC
 
-New gems created between 2026-12-20 23:22 UTC and 2026-12-21 00:22 UTC.
+New gems created between 2026-12-21 00:22 UTC and 2026-12-21 01:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T00-22-16-511502Z.csv)
+[Full CSV](data/new-gems-2026-12-21T01-21-29-434478Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-20 23:33:14 | [b4n1server](https://rubygems.org/gems/b4n1server) | 0.1.0 | B4N1 | BUSL-1.1 | HTTP client and process control for an application served by b4n1-server. Stand… |
-| 2026-12-20 23:41:50 | [kyiv_profnastil_snow_calc](https://rubygems.org/gems/kyiv_profnastil_snow_calc) | 1.0.0 | Viktor Putii (Master-Metala K… | MIT | Engineering BOM & structural load calculator for profnastil S-10/PS-20 fences,… |
-| 2026-12-20 23:43:17 | [kyiv_concrete_caps_calc](https://rubygems.org/gems/kyiv_concrete_caps_calc) | 1.0.0 | Viktor Putii (ZABOR.in.ua Kyi… | MIT | Engineering BOM calculator for vibrocast M300-M400 concrete parapet caps with d… |
-| 2026-12-21 00:14:32 | [rblean-test](https://rubygems.org/gems/rblean-test) | 0.3.0 | dak2 | MIT | Prove Lean theorems in Ruby tests |
-| 2026-12-21 00:19:28 | [cgm](https://rubygems.org/gems/cgm) | 0.1.0 | Ribose Inc. | BSD-3-Clause | Cgm is a pure-Ruby model of CGM (Computer Graphics Metafile, ISO/IEC 8632). It… |
+| 2026-12-21 00:27:06 | [citri-museglimmer15-rx7900xtx](https://rubygems.org/gems/citri-museglimmer15-rx7900xtx) | 0.2.1 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp commit and needs… |
+| 2026-12-21 00:48:28 | [spin-memo](https://rubygems.org/gems/spin-memo) | 0.1.0 | SpinMemo contributors | MIT | Small, bounded, thread-safe caches kept in the process's memory. No dependencie… |
+| 2026-12-21 00:48:45 | [spin-webpush](https://rubygems.org/gems/spin-webpush) | 0.1.0 | SpinWebPush contributors | MIT | Web Push message encryption (RFC 8291), VAPID (RFC 8292) and delivery over Net:… |
+| 2026-12-21 00:48:58 | [spin-unfurl](https://rubygems.org/gems/spin-unfurl) | 0.1.0 | SpinUnfurl contributors | MIT | Reads a page's OpenGraph title, description and image for a URL someone else ch… |
+| 2026-12-21 01:20:36 | [citri-qwen4-rx7900xtx](https://rubygems.org/gems/citri-qwen4-rx7900xtx) | 0.1.1 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp and Qwen4 LangFix… |
 
 ## Data source
 
