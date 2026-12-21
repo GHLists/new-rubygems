@@ -9,19 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 09:21 UTC
+## Latest list — 2026-12-21 10:19 UTC
 
-New gems created between 2026-12-21 08:20 UTC and 2026-12-21 09:21 UTC.
+New gems created between 2026-12-21 09:21 UTC and 2026-12-21 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T09-21-33-398045Z.csv)
+[Full CSV](data/new-gems-2026-12-21T10-19-49-421589Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 08:23:03 | [sqa-cb](https://rubygems.org/gems/sqa-cb) | 0.0.1 | Dewayne VanHoozer | MIT | SQA::CB reads a stock's daily open/high/low/close history through the sqa gem's… |
-| 2026-12-21 08:23:47 | [ruby-figma-bridge](https://rubygems.org/gems/ruby-figma-bridge) | 0.12.7 | weisun | BSD-3-Clause | Ruby CLI for Figma MCP: design brief generation, pixel diff, layer organization… |
-| 2026-12-21 08:47:45 | [colostrum_trial_doses](https://rubygems.org/gems/colostrum_trial_doses) | 1.0.0 | BIOMIXA | MIT | Offline data from PubMed abstracts of 22 randomized trials of bovine colostrum… |
-| 2026-12-21 09:18:11 | [gammon_score](https://rubygems.org/gems/gammon_score) | 0.1.0 | poyeshsoftware | MIT | Convert backgammon match scores to points-away counts |
-| 2026-12-21 09:18:13 | [csv_column_export](https://rubygems.org/gems/csv_column_export) | 0.1.0 | poyeshsoftware | MIT | Stream an explicit selection of renamed CSV columns to a separate output |
+| 2026-12-21 09:42:42 | [silt-search](https://rubygems.org/gems/silt-search) | 0.3.1 | shiroemons | MIT; Apache-2.0 | Loads libsilt.so / libsilt.dylib into sqlite3-ruby (or ActiveRecord SQLite3) an… |
+| 2026-12-21 10:05:50 | [ruby-figma-bridge](https://rubygems.org/gems/ruby-figma-bridge) | 0.14.0 | weisun | BSD-3-Clause | Ruby CLI for Figma MCP: design brief generation, pixel diff, layer organization… |
 
 ## Data source
 
