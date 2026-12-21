@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-21T08:23:03.589Z,sqa-cb,0.0.1,70,Dewayne VanHoozer,MIT,"SQA::CB reads a stock's daily open/high/low/close history through the sqa gem's market store, takes the day-over-day percentage changes the stock made around the same time one year ago, and compounds them forward from its latest bar. Each price array is projected on its own. Source windows around t…"
+2026-12-21T08:23:47.841Z,ruby-figma-bridge,0.12.7,96,weisun,BSD-3-Clause,"Ruby CLI for Figma MCP: design brief generation, pixel diff, layer organization lint, session snapshot/diff for human-AI collaboration safety, recipe compiler, and skill export."
+2026-12-21T08:47:45.262Z,colostrum_trial_doses,1.0.0,60,BIOMIXA,MIT,"Offline data from PubMed abstracts of 22 randomized trials of bovine colostrum in exercising adults: grams per day, days, control group and a one-line outcome, with dose bands, medians, a whey-control filter, a grams-to-jars protocol calculator and a colostrum-trial-doses command. Pure Ruby, no dep…"
+2026-12-21T09:18:11.925Z,gammon_score,0.1.0,0,poyeshsoftware,MIT,Convert backgammon match scores to points-away counts
+2026-12-21T09:18:13.052Z,csv_column_export,0.1.0,0,poyeshsoftware,MIT,Stream an explicit selection of renamed CSV columns to a separate output
