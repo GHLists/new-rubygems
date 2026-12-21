@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 10:19 UTC
+## Latest list — 2026-12-21 11:22 UTC
 
-New gems created between 2026-12-21 09:21 UTC and 2026-12-21 10:19 UTC.
+New gems created between 2026-12-21 10:19 UTC and 2026-12-21 11:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T10-19-49-421589Z.csv)
+[Full CSV](data/new-gems-2026-12-21T11-22-47-126652Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 09:42:42 | [silt-search](https://rubygems.org/gems/silt-search) | 0.3.1 | shiroemons | MIT; Apache-2.0 | Loads libsilt.so / libsilt.dylib into sqlite3-ruby (or ActiveRecord SQLite3) an… |
-| 2026-12-21 10:05:50 | [ruby-figma-bridge](https://rubygems.org/gems/ruby-figma-bridge) | 0.14.0 | weisun | BSD-3-Clause | Ruby CLI for Figma MCP: design brief generation, pixel diff, layer organization… |
+| 2026-12-21 11:11:07 | [ruby-figma-bridge](https://rubygems.org/gems/ruby-figma-bridge) | 0.15.1 | weisun | BSD-3-Clause | Ruby CLI for Figma MCP: design brief generation, pixel diff, layer organization… |
 
 ## Data source
 
