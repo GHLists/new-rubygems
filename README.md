@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 22:19 UTC
+## Latest list — 2026-12-21 23:19 UTC
 
-New gems created between 2026-12-21 21:21 UTC and 2026-12-21 22:19 UTC.
+New gems created between 2026-12-21 22:19 UTC and 2026-12-21 23:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T22-19-18-713752Z.csv)
+[Full CSV](data/new-gems-2026-12-21T23-19-27-968911Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 21:35:10 | [b4n1-regex](https://rubygems.org/gems/b4n1-regex) | 0.1.0 | Bani Montoya | BUSL-1.1 | A regular-expression engine that cannot hang: thin Ruby wrapper around the b4n1… |
-| 2026-12-21 21:51:02 | [traderspost](https://rubygems.org/gems/traderspost) | 0.3.1 | TradersPost | Apache-2.0 | The TradersPost API client for Ruby. |
+| 2026-12-21 23:19:18 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.1 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 23:19:18 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.1 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 23:19:18 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.1 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 23:19:18 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.1 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 23:19:18 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.1 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
 
 ## Data source
 
