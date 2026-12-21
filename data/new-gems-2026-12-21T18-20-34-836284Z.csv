@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-21T17:43:54.198Z,silt-search,0.5.0,97,shiroemons,MIT; Apache-2.0,"Loads libsilt.so / libsilt.dylib into sqlite3-ruby (or ActiveRecord SQLite3) and provides ergonomic Ruby methods for open, search, silt_hits live JOINs, and zero-downtime reload."
+2026-12-21T17:47:25.499Z,buildpulse-sandbox,0.1.0,66,BuildPulse,MIT,"Create, run commands in, snapshot, pause and delete BuildPulse agent sandboxes. Standard library only."
+2026-12-21T17:54:31.55Z,adornment-model,0.1.0,59,Yaroslav Zahoruiko,MIT,"Data transfer objects as plain Ruby classes: `Field` annotations above attribute readers, `Validates` above custom validator methods. Each class's schema is compiled once into specialized Ruby methods (validation, coercion, construction, serialization), so validating input runs one generated method…"
+2026-12-21T18:18:03.222Z,hotwire-svelte-helpers,6.1.0,0,Christian Sedlmair,MIT,View helpers for the npm package @csedl/hotwire-svelte-helpers
