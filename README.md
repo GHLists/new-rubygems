@@ -9,15 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 02:19 UTC
+## Latest list — 2026-12-21 03:21 UTC
 
-New gems created between 2026-12-21 01:21 UTC and 2026-12-21 02:19 UTC.
+New gems created between 2026-12-21 02:19 UTC and 2026-12-21 03:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T02-19-54-368726Z.csv)
+[Full CSV](data/new-gems-2026-12-21T03-21-55-487369Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 01:44:48 | [picoruby-rails](https://rubygems.org/gems/picoruby-rails) | 0.0.1 | Akira Matsuda | MIT | prails runs a Rails app's rails command on an installed PicoRuby host build. |
+| 2026-12-21 02:21:21 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.1.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 02:59:03 | [tencentcloud-sdk-cngw](https://rubygems.org/gems/tencentcloud-sdk-cngw) | 3.0.1404 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 02:59:10 | [tencentcloud-sdk-databuddy](https://rubygems.org/gems/tencentcloud-sdk-databuddy) | 3.0.1404 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 02:59:25 | [tencentcloud-sdk-ga2](https://rubygems.org/gems/tencentcloud-sdk-ga2) | 3.0.1404 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 02:59:33 | [tencentcloud-sdk-makers](https://rubygems.org/gems/tencentcloud-sdk-makers) | 3.0.1404 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 02:59:42 | [tencentcloud-sdk-nexa](https://rubygems.org/gems/tencentcloud-sdk-nexa) | 3.0.1404 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 03:00:11 | [tencentcloud-sdk-tokenhub](https://rubygems.org/gems/tencentcloud-sdk-tokenhub) | 3.0.1404 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 03:19:23 | [exposure_audit](https://rubygems.org/gems/exposure_audit) | 0.4.0 | Vikash Agarwal | MIT | Finds every open vulnerability a Rails app is exposed to and says whether the a… |
 
 ## Data source
 
