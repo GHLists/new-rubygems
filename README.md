@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 14:22 UTC
+## Latest list — 2026-12-21 15:21 UTC
 
-New gems created between 2026-12-21 13:21 UTC and 2026-12-21 14:22 UTC.
+New gems created between 2026-12-21 14:22 UTC and 2026-12-21 15:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T14-22-15-099895Z.csv)
+[Full CSV](data/new-gems-2026-12-21T15-21-25-010456Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 13:25:51 | [eikomatrix-qr](https://rubygems.org/gems/eikomatrix-qr) | 0.1.3 | Ribose Inc. | BSD-2-Clause | Ruby bindings for the eikomatrix-qr Rust crate: encode and decode QR Code, Micr… |
-| 2026-12-21 13:28:17 | [rake_arbitre](https://rubygems.org/gems/rake_arbitre) | 0.2.0 | InfraBlocks Maintainers | MIT | Fetches arbitre and runs it over the workflows and Dependabot configuration of… |
-| 2026-12-21 13:29:25 | [rake_infrablocks](https://rubygems.org/gems/rake_infrablocks) | 0.2.0 | InfraBlocks Maintainers | MIT | Lints the GitHub Actions workflows and Dependabot configuration of a repository… |
-| 2026-12-21 13:29:43 | [silt-search](https://rubygems.org/gems/silt-search) | 0.4.0 | shiroemons | MIT; Apache-2.0 | Loads libsilt.so / libsilt.dylib into sqlite3-ruby (or ActiveRecord SQLite3) an… |
+| 2026-12-21 14:49:26 | [duckpanel](https://rubygems.org/gems/duckpanel) | 0.1.0 | duckpanel | MIT | Capture analytics events from Ruby applications with Duckpanel device and serve… |
+| 2026-12-21 15:03:15 | [qorkv](https://rubygems.org/gems/qorkv) | 1.7.0 | QorKV Contributors | Apache-2.0 | Zero-dependency Ruby 3.x RESP2/3 client for QorKV (Core Key-Value Engine). |
 
 ## Data source
 
