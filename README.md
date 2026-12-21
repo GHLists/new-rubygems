@@ -9,19 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 01:21 UTC
+## Latest list — 2026-12-21 02:19 UTC
 
-New gems created between 2026-12-21 00:22 UTC and 2026-12-21 01:21 UTC.
+New gems created between 2026-12-21 01:21 UTC and 2026-12-21 02:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T01-21-29-434478Z.csv)
+[Full CSV](data/new-gems-2026-12-21T02-19-54-368726Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 00:27:06 | [citri-museglimmer15-rx7900xtx](https://rubygems.org/gems/citri-museglimmer15-rx7900xtx) | 0.2.1 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp commit and needs… |
-| 2026-12-21 00:48:28 | [spin-memo](https://rubygems.org/gems/spin-memo) | 0.1.0 | SpinMemo contributors | MIT | Small, bounded, thread-safe caches kept in the process's memory. No dependencie… |
-| 2026-12-21 00:48:45 | [spin-webpush](https://rubygems.org/gems/spin-webpush) | 0.1.0 | SpinWebPush contributors | MIT | Web Push message encryption (RFC 8291), VAPID (RFC 8292) and delivery over Net:… |
-| 2026-12-21 00:48:58 | [spin-unfurl](https://rubygems.org/gems/spin-unfurl) | 0.1.0 | SpinUnfurl contributors | MIT | Reads a page's OpenGraph title, description and image for a URL someone else ch… |
-| 2026-12-21 01:20:36 | [citri-qwen4-rx7900xtx](https://rubygems.org/gems/citri-qwen4-rx7900xtx) | 0.1.1 | Kazuho Oku | MIT | Installing builds the engine: it fetches the pinned llama.cpp and Qwen4 LangFix… |
+| 2026-12-21 01:44:48 | [picoruby-rails](https://rubygems.org/gems/picoruby-rails) | 0.0.1 | Akira Matsuda | MIT | prails runs a Rails app's rails command on an installed PicoRuby host build. |
 
 ## Data source
 
