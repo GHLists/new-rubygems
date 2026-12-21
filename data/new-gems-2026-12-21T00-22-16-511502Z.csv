@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-20T23:33:14.597Z,b4n1server,0.1.0,87,B4N1,BUSL-1.1,HTTP client and process control for an application served by b4n1-server. Standard library only.
+2026-12-20T23:41:50.791Z,kyiv_profnastil_snow_calc,1.0.0,71,Viktor Putii (Master-Metala Kyiv),MIT,"Engineering BOM & structural load calculator for profnastil S-10/PS-20 fences, cantilever sliding gates, and 160-180 kg/m2 DBN snow-load welded steel carports in Kyiv and Kyiv Oblast (s. Chaiky, Master-Metala)."
+2026-12-20T23:43:17.935Z,kyiv_concrete_caps_calc,1.0.0,71,Viktor Putii (ZABOR.in.ua Kyiv),MIT,"Engineering BOM calculator for vibrocast M300-M400 concrete parapet caps with drip grooves, brick pillar caps (390x390, 450x450, 500x500 mm), 300x300x30 mm paving slabs, and concrete eurofences in Kyiv and Kyiv Oblast (s. Chaiky, ZABOR.in.ua)."
+2026-12-21T00:14:32.284Z,rblean-test,0.3.0,12,dak2,MIT,Prove Lean theorems in Ruby tests
+2026-12-21T00:19:28.07Z,cgm,0.1.0,1,Ribose Inc.,BSD-3-Clause,"Cgm is a pure-Ruby model of CGM (Computer Graphics Metafile, ISO/IEC 8632). It reads the binary encoding of ISO/IEC 8632-3 and the clear-text encoding of ISO/IEC 8632-4 into a typed element model with the full precision machinery of the standard, exposes an inspection API over the parsed document,…"
