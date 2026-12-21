@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 20:21 UTC
+## Latest list — 2026-12-21 21:21 UTC
 
-New gems created between 2026-12-21 19:21 UTC and 2026-12-21 20:21 UTC.
+New gems created between 2026-12-21 20:21 UTC and 2026-12-21 21:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T20-21-35-456Z.csv)
+[Full CSV](data/new-gems-2026-12-21T21-21-35-756607Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 19:25:55 | [leanfran](https://rubygems.org/gems/leanfran) | 0.24.0 | conao3 | Apache-2.0 | Runtime and verification tools for Lean programs compiled to Ruby |
-| 2026-12-21 19:33:51 | [b4n1-enc](https://rubygems.org/gems/b4n1-enc) | 0.2.0 | Bani Montoya | BUSL-1.1 | Seal a file with a passphrase and open it anywhere: thin Ruby wrapper around th… |
-| 2026-12-21 20:09:06 | [tencentcloud-sdk-databuddy](https://rubygems.org/gems/tencentcloud-sdk-databuddy) | 3.0.1405 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
-| 2026-12-21 20:09:47 | [tencentcloud-sdk-workbuddyenterprise](https://rubygems.org/gems/tencentcloud-sdk-workbuddyenterprise) | 3.0.1405 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-21 21:03:33 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.1.0 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 21:03:33 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.1.0 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 21:03:33 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.1.0 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 21:03:33 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.1.0 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-21 21:03:33 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.1.0 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
 
 ## Data source
 
