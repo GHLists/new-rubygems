@@ -9,16 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-21 07:19 UTC
+## Latest list — 2026-12-21 08:20 UTC
 
-New gems created between 2026-12-21 06:22 UTC and 2026-12-21 07:19 UTC.
+New gems created between 2026-12-21 07:19 UTC and 2026-12-21 08:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-21T07-19-55-316291Z.csv)
+[Full CSV](data/new-gems-2026-12-21T08-20-09-211844Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-21 06:37:58 | [ruby-figma-bridge](https://rubygems.org/gems/ruby-figma-bridge) | 0.12.6 | weisun | BSD-3-Clause | Ruby CLI for Figma MCP: design brief generation, pixel diff, layer organization… |
-| 2026-12-21 06:51:35 | [leanfran](https://rubygems.org/gems/leanfran) | 0.23.0 | conao3 | Apache-2.0 | Runtime and verification tools for Lean programs compiled to Ruby |
+| 2026-12-21 07:35:31 | [spin-frontend](https://rubygems.org/gems/spin-frontend) | 0.1.0 | Ruby Spins | MIT | Template rendering, atomic project generation and safe existing-project adoptio… |
+| 2026-12-21 07:36:10 | [spin-react](https://rubygems.org/gems/spin-react) | 0.1.0 | Ruby Spins | MIT | Generates a React 19 + Civet frontend starter that also supports plain JS, JSX,… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 07:46:23 | [ratatui-rb](https://rubygems.org/gems/ratatui-rb) | 0.3.0 | Tim Lee | MIT | ratatui-rb exposes the ratatui Rust crate's API to Ruby through a native extens… |
+| 2026-12-21 08:07:15 | [sqa-fv](https://rubygems.org/gems/sqa-fv) | 0.0.1 | Dewayne VanHoozer | MIT | SQA::FV computes fundamental valuation models and financial health scores from… |
 
 ## Data source
 
