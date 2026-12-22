@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T21:28:28.262Z,pr_score,0.2.0,100,Elia Schito,MIT,"Computes an effective diff size that discounts noise, moved code and repeated mechanical edits, then scores review load per commit and per PR, plus deterministic commit message checks."
+2026-12-22T22:12:08.738Z,offshoot,0.1.0,16,Jarrett Lusso,MIT,"Every git worktree of a Rails app gets a copy of the main checkout's development data, its own port and its own copy of the services you choose, so several can run at once."
