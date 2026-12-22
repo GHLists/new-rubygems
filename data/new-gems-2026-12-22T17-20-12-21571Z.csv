@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T16:29:44.123Z,roki_connect,3.0.2,67,ROKI Technologies S.A. de C.V.,MIT,"Official client for ROKI Connect, the Honduran payment gateway. Generated from its OpenAPI specification."
+2026-12-22T16:35:07.245Z,hju,0.1.0,67,Ariel Rzezak,MIT,"Lists the lights on a Philips Hue bridge, turns them on and off and sets their brightness and color, for people at a terminal and for agents in a shell."
+2026-12-22T16:39:23.768Z,stimulus-svelte-overlays,7.1.0,81,Christian Sedlmair,MIT,View helpers for the npm package @csedl/stimulus-svelte-overlays
+2026-12-22T17:03:48.335Z,datacore-companion,0.2.0,57,Sean Mikkelsen,,"Serves an app's build, resource and tenant report to Datacore."
+2026-12-22T17:13:22.318Z,rbtorch_ai,2.10.2,1,RbTorch_AI contributors,GPL-3.0-only; CC-BY-SA-4.0,"Tensors, autograd, neural networks (torch::nn), optimizers, data loading, TorchScript and serialization from the public PyTorch C++ API, with optional data exchange with Numo::NArray and Polars. Tutorials in English and Polish: https://inzlukaszfuszara.github.io/RbTorch_AI/ Ruby: CRuby 3.1, 3.2, 3.…"

@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 16:23 UTC
+## Latest list — 2026-12-22 17:20 UTC
 
-New gems created between 2026-12-22 15:19 UTC and 2026-12-22 16:23 UTC.
+New gems created between 2026-12-22 16:23 UTC and 2026-12-22 17:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T16-23-05-064655Z.csv)
+[Full CSV](data/new-gems-2026-12-22T17-20-12-21571Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 15:44:34 | [mcp-rspec](https://rubygems.org/gems/mcp-rspec) | 0.1.1 | nevrfl | MIT | Exercise MCP tools and assert their input and output contracts with RSpec. |
-| 2026-12-22 16:05:09 | [railtree](https://rubygems.org/gems/railtree) | 0.1.0 | Justin Ko | MIT | Railtree gives each Git worktree its own databases, session cookies, and local… |
-| 2026-12-22 16:06:58 | [bloomfx](https://rubygems.org/gems/bloomfx) | 0.0.0 | Marco Roth | MIT | Placeholder release reserving the name for the Ruby bindings of bloom. The firs… |
-| 2026-12-22 16:08:39 | [stimulus-svelte-overlays](https://rubygems.org/gems/stimulus-svelte-overlays) | 7.0.0 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/stimulus-svelte-overlays |
+| 2026-12-22 16:29:44 | [roki_connect](https://rubygems.org/gems/roki_connect) | 3.0.2 | ROKI Technologies S.A. de C.V. | MIT | Official client for ROKI Connect, the Honduran payment gateway. Generated from… |
+| 2026-12-22 16:35:07 | [hju](https://rubygems.org/gems/hju) | 0.1.0 | Ariel Rzezak | MIT | Lists the lights on a Philips Hue bridge, turns them on and off and sets their… |
+| 2026-12-22 16:39:23 | [stimulus-svelte-overlays](https://rubygems.org/gems/stimulus-svelte-overlays) | 7.1.0 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/stimulus-svelte-overlays |
+| 2026-12-22 17:03:48 | [datacore-companion](https://rubygems.org/gems/datacore-companion) | 0.2.0 | Sean Mikkelsen |  | Serves an app's build, resource and tenant report to Datacore. |
+| 2026-12-22 17:13:22 | [rbtorch_ai](https://rubygems.org/gems/rbtorch_ai) | 2.10.2 | RbTorch_AI contributors | GPL-3.0-only; CC-BY-SA-4.0 | Tensors, autograd, neural networks (torch::nn), optimizers, data loading, Torch… |
 
 ## Data source
 
