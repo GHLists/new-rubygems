@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T08:00:51.284Z,vibeaha_ny_blanket_flip,0.1.0,39,tengbot,MIT,Turn 1 cozy couch or own-pet photo into the 2026 to 2027 New Year Same Me blanket-flip AI video with 1080p room audio.
+2026-12-22T08:12:03.421Z,fastlane-plugin-secure_keys,0.1.0,4,Derian Córdoba,MIT,"Installs the secure-keys CLI with your bundle, adds its Xcode build phase, points the phase at it, runs `secure-keys doctor` before gym or scan, and runs `secure-keys validate scan|lint`."
+2026-12-22T08:16:06.13Z,free_blackjack,1.0.2,0,Black-jack.net,MIT,"Add blackjack games, trainers & card counting drills to your website with an embed snippet for Rails, Sinatra, Hanami, or any Ruby web application."
