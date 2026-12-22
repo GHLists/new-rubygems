@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 22:21 UTC
+## Latest list — 2026-12-22 23:20 UTC
 
-New gems created between 2026-12-22 21:19 UTC and 2026-12-22 22:21 UTC.
+New gems created between 2026-12-22 22:21 UTC and 2026-12-22 23:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T22-21-56-177293Z.csv)
+[Full CSV](data/new-gems-2026-12-22T23-20-33-85035Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 21:28:28 | [pr_score](https://rubygems.org/gems/pr_score) | 0.2.0 | Elia Schito | MIT | Computes an effective diff size that discounts noise, moved code and repeated m… |
-| 2026-12-22 22:12:08 | [offshoot](https://rubygems.org/gems/offshoot) | 0.1.0 | Jarrett Lusso | MIT | Every git worktree of a Rails app gets a copy of the main checkout's developmen… |
+| 2026-12-22 23:00:53 | [tract](https://rubygems.org/gems/tract) | 0.1.0 | Kitaiti Makoto | MIT; Apache-2.0 | This gem wraps tract, a neural network inference library written in Rust. It lo… |
+| 2026-12-22 23:16:47 | [deskline](https://rubygems.org/gems/deskline) | 0.1.0 | Deskline LLC | MIT | Ruby SDK for Deskline unified API: connectors, Vault, REST dispatch, Enterprise… |
 
 ## Data source
 

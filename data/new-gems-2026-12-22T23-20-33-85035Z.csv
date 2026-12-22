@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T23:00:53.351Z,tract,0.1.0,44,Kitaiti Makoto,MIT; Apache-2.0,"This gem wraps tract, a neural network inference library written in Rust. It loads ONNX and NNEF models and runs them without the GVL, and exchanges tensors via MemoryView."
+2026-12-22T23:16:47.399Z,deskline,0.1.0,0,Deskline LLC,MIT,"Ruby SDK for Deskline unified API: connectors, Vault, REST dispatch, Enterprise records over REST, with custom fields, reports, webhooks, and a change feed."
