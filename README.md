@@ -9,16 +9,28 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 09:21 UTC
+## Latest list — 2026-12-22 10:19 UTC
 
-New gems created between 2026-12-22 08:21 UTC and 2026-12-22 09:21 UTC.
+New gems created between 2026-12-22 09:21 UTC and 2026-12-22 10:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T09-21-32-456448Z.csv)
+[Full CSV](data/new-gems-2026-12-22T10-19-40-322497Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 08:41:09 | [nene_saas_demo_video](https://rubygems.org/gems/nene_saas_demo_video) | 0.1.0 | tengbot | MIT | Turn product URLs, up to 4 UI screenshots, and KPI metrics into crisp 4K 60fps… |
-| 2026-12-22 08:44:25 | [dwar](https://rubygems.org/gems/dwar) | 0.1.0 | Nitin Tandukar | MIT | A reusable, open-source, mountable Rails engine that gives any Rails applicatio… |
+| 2026-12-22 09:33:40 | [eikopixel-png](https://rubygems.org/gems/eikopixel-png) | 0.2.0 | Ribose Inc. | BSD-3-Clause | Eikopixel::Png provides a comprehensive PNG, MNG, and JNG file validation libra… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
+| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
 
 ## Data source
 
