@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T17:38:26.55Z,stimulus-svelte-overlays,7.1.1,93,Christian Sedlmair,MIT,View helpers for the npm package @csedl/stimulus-svelte-overlays
+2026-12-22T17:47:01.951Z,rb_mujoco,1.0.0,64,Łukasz Fuszara,GPL-3.0-only; CC-BY-SA-4.0; Apache-2.0,"All 672 functions of the MuJoCo 4.2.0 C API, with its structs, constants and callbacks, called through FFI under their C names. The gem adds no features of its own. The MuJoCo libraries are installed separately. Tutorials in English and Polish, from the first steps to expert level: https://inzlukas…"
