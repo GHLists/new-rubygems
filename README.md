@@ -9,18 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 13:20 UTC
+## Latest list — 2026-12-22 14:21 UTC
 
-New gems created between 2026-12-22 12:22 UTC and 2026-12-22 13:20 UTC.
+New gems created between 2026-12-22 13:20 UTC and 2026-12-22 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T13-20-41-515263Z.csv)
+[Full CSV](data/new-gems-2026-12-22T14-21-59-911256Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 12:27:48 | [teletraff_mcp](https://rubygems.org/gems/teletraff_mcp) | 1.0.0 | TeleTraff Engineering | MIT | Zero-dependency Ruby client for the hosted TeleTraff Remote MCP server (Streama… |
-| 2026-12-22 12:34:25 | [sign-pad](https://rubygems.org/gems/sign-pad) | 1.1.0 | SignSecure | MIT | The official Ruby client library for Sign-Pad, the e-signature platform by Sign… |
-| 2026-12-22 12:39:57 | [simplecov-crap](https://rubygems.org/gems/simplecov-crap) | 0.1.0 | Aaron Humerickhouse | MIT | Scores every method's CRAP (cyclomatic complexity combined with test coverage)… |
-| 2026-12-22 12:53:53 | [icon_is](https://rubygems.org/gems/icon_is) | 0.1.0 | TGuiDev | MIT | Render icons from Lucide, Heroicons and Tabler, and brand logos from theSVG, as… |
+| 2026-12-22 13:45:02 | [managed_queues](https://rubygems.org/gems/managed_queues) | 0.0.1 | Igor Platonov, Vladimir Demen… | MIT | Run Rails Active Job jobs with Laravel Cloud Managed Queues |
+| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 14:19:42 | [lettermint-ruby](https://rubygems.org/gems/lettermint-ruby) | 0.1.0 | Ixly | MIT | An ActionMailer delivery method, a Sending and Team API client and webhook veri… |
 
 ## Data source
 
