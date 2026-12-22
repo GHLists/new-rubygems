@@ -9,23 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 01:21 UTC
+## Latest list — 2026-12-22 02:20 UTC
 
-New gems created between 2026-12-22 00:20 UTC and 2026-12-22 01:21 UTC.
+New gems created between 2026-12-22 01:21 UTC and 2026-12-22 02:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T01-21-29-377441Z.csv)
+[Full CSV](data/new-gems-2026-12-22T02-20-29-148713Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 00:22:12 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.3 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 00:22:12 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.3 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 00:22:12 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.3 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 00:22:12 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.3 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 00:22:12 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.3 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 00:39:59 | [datacore-companion](https://rubygems.org/gems/datacore-companion) | 0.1.1 | Sean Mikkelsen |  | Serves an app's build, resource and tenant report to Datacore. |
-| 2026-12-22 00:48:18 | [multifactor](https://rubygems.org/gems/multifactor) | 0.0.1 | Multifactor | MIT | Multifactor SDK |
-| 2026-12-22 00:56:14 | [index_by](https://rubygems.org/gems/index_by) | 1.0.0 | akuhn | None | Enumerable#index_by |
-| 2026-12-22 01:19:04 | [b4n1-enc](https://rubygems.org/gems/b4n1-enc) | 0.2.1 | Bani Montoya | BUSL-1.1 | Seal a file with a passphrase and open it anywhere: thin Ruby wrapper around th… |
+| 2026-12-22 01:27:09 | [teletraff_storm_index](https://rubygems.org/gems/teletraff_storm_index) | 1.0.1 | TeleTraff Engineering | MIT | TeleTraff cloud Telegram automation (9 modules, unlimited accounts, flat $29/$5… |
+| 2026-12-22 01:29:40 | [b4n1-regex](https://rubygems.org/gems/b4n1-regex) | 0.1.1 | Bani Montoya | BUSL-1.1 | A regular-expression engine that cannot hang: thin Ruby wrapper around the b4n1… |
+| 2026-12-22 02:03:47 | [japan_concert_venues](https://rubygems.org/gems/japan_concert_venues) | 0.1.0 | TIXVOY Research | MIT | Structured Ruby lookup module covering Tokyo Dome, Kyocera Dome Osaka, Vantelin… |
+| 2026-12-22 02:19:48 | [aethor](https://rubygems.org/gems/aethor) | 0.1.0 | Aethor Framework | Apache-2.0 | Describe your services and the shared infrastructure in a workspace pack; aetho… |
 
 ## Data source
 

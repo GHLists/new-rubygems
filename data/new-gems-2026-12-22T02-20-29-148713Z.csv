@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T01:27:09.192Z,teletraff_storm_index,1.0.1,104,TeleTraff Engineering,MIT,"TeleTraff cloud Telegram automation (9 modules, unlimited accounts, flat $29/$59/$99 plans vs $539 per-account suites, 3-day free trial) plus live 0-100 freeze rates from https://teletraff.com/api/public/storm-index using Ruby stdlib only."
+2026-12-22T01:29:40.472Z,b4n1-regex,0.1.1,96,Bani Montoya,BUSL-1.1,A regular-expression engine that cannot hang: thin Ruby wrapper around the b4n1-regex binary.
+2026-12-22T02:03:47.437Z,japan_concert_venues,0.1.0,41,TIXVOY Research,MIT,"Structured Ruby lookup module covering Tokyo Dome, Kyocera Dome Osaka, Vantelin Dome Nagoya, Mizuho PayPay Dome Fukuoka, Sapporo Dome, K-Arena Yokohama, Ariake Arena, and Osaka-Jo Hall capacities, transit stations, and 7-Eleven/Lawson/FamilyMart ticket voucher formats."
+2026-12-22T02:19:48.628Z,aethor,0.1.0,0,Aethor Framework,Apache-2.0,"Describe your services and the shared infrastructure in a workspace pack; aethor clones the repositories, renders the Docker Compose stack and keeps it running."
