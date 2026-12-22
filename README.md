@@ -9,20 +9,25 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 19:21 UTC
+## Latest list — 2026-12-22 20:23 UTC
 
-New gems created between 2026-12-22 18:19 UTC and 2026-12-22 19:21 UTC.
+New gems created between 2026-12-22 19:21 UTC and 2026-12-22 20:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T19-21-16-5577Z.csv)
+[Full CSV](data/new-gems-2026-12-22T20-23-22-918101Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 18:32:01 | [rbtorch_ai](https://rubygems.org/gems/rbtorch_ai) | 2.11.0 | RbTorch_AI contributors | GPL-3.0-only; CC-BY-SA-4.0 | Tensors, autograd, neural networks (torch::nn), optimizers, data loading, Torch… |
-| 2026-12-22 18:46:44 | [onc_certification_g10_test_kit_copy](https://rubygems.org/gems/onc_certification_g10_test_kit_copy) | 0.1.0 | Moin Ahmed | Apache-2.0 | An Inferno test kit built for learning. Contains a SMART App Launch standalone… |
-| 2026-12-22 18:58:18 | [stimulus-svelte-overlays](https://rubygems.org/gems/stimulus-svelte-overlays) | 7.1.2 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/stimulus-svelte-overlays |
-| 2026-12-22 19:09:48 | [rbros2_torch_bridge](https://rubygems.org/gems/rbros2_torch_bridge) | 0.1.0 | Łukasz Fuszara | GPL-3.0-only; CC-BY-SA-4.0 | ROS 2 messages as tensors of rbtorch_ai, topics with tensors, a node that contr… |
-| 2026-12-22 19:10:22 | [rbros2_mujoco_bridge](https://rubygems.org/gems/rbros2_mujoco_bridge) | 0.1.0 | Łukasz Fuszara | GPL-3.0-only; CC-BY-SA-4.0 | A MuJoCo model as a robot with joint states, transforms, sensors, controls and… |
-| 2026-12-22 19:10:55 | [rbros2_emulator](https://rubygems.org/gems/rbros2_emulator) | 0.1.0 | Łukasz Fuszara | GPL-3.0-only; CC-BY-SA-4.0; A… | Runs programs written for the rbros2 gem without ROS 2: nodes, topics, services… |
+| 2026-12-22 19:34:13 | [iso6346_container_check](https://rubygems.org/gems/iso6346_container_check) | 0.1.0 | jasonfieldkit | MIT | ISO 6346 container number checker tool that validates shipping container check… |
+| 2026-12-22 19:36:56 | [sungakopay](https://rubygems.org/gems/sungakopay) | 0.2.0 | Sungako Technologies | Apache-2.0 | Official SungakoPay Ruby SDK, generated from the Partner API OpenAPI contract.… |
+| 2026-12-22 19:45:03 | [isin_checksum_validator](https://rubygems.org/gems/isin_checksum_validator) | 0.1.0 | jasonfieldkit | MIT | ISIN checksum validator tool that verifies the ISO 6166 check digit of securiti… |
+| 2026-12-22 19:45:10 | [aethor-pro](https://rubygems.org/gems/aethor-pro) | 0.0.0 | Aethor Framework | LicenseRef-Proprietary | This name is reserved by Aethor Framework. Installing it adds nothing. |
+| 2026-12-22 19:50:05 | [rubygems-credential_store-backends-gcp](https://rubygems.org/gems/rubygems-credential_store-backends-gcp) | 0.1.0 | Caius Durling | MIT | Authenticates RubyGems and Bundler to Google Artifact Registry using access tok… |
+| 2026-12-22 19:55:53 | [cron_next_run](https://rubygems.org/gems/cron_next_run) | 0.1.0 | jasonfieldkit | MIT | Cron expression next run calculator tool that lists upcoming times for a cronta… |
+| 2026-12-22 20:06:22 | [tencentcloud-sdk-cetcd](https://rubygems.org/gems/tencentcloud-sdk-cetcd) | 3.0.1406 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-22 20:06:34 | [tencentcloud-sdk-edgezone](https://rubygems.org/gems/tencentcloud-sdk-edgezone) | 3.0.1406 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-22 20:06:39 | [iso8601_duration_tool](https://rubygems.org/gems/iso8601_duration_tool) | 0.1.0 | jasonfieldkit | MIT | ISO 8601 duration parser tool that converts duration strings to seconds and bac… |
+| 2026-12-22 20:17:26 | [tsv_schema_lint](https://rubygems.org/gems/tsv_schema_lint) | 0.1.0 | jasonfieldkit | MIT | TSV schema linter tool that checks tab separated files against column types and… |
+| 2026-12-22 20:18:46 | [state_graph](https://rubygems.org/gems/state_graph) | 0.1.0 | Jake Kaad | MIT | Lightweight, zero-dependency Ruby state graph execution engine featuring immuta… |
 
 ## Data source
 
