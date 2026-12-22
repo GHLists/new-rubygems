@@ -1,0 +1,10 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T03:22:35.033Z,tarstore,1.0.0,80,himotoyoshi,MIT,"tarstore is a set of tools to pack many small files into plain tar archives, inside an ordinary directory tree, and to read each file by its path without extracting: a command to pack, check and remove the files, a Ruby library to read them, a Rack application to serve them over HTTP, and a read-on…"
+2026-12-22T03:27:01.529Z,solid_queue_minimum_heroku,0.1.0,85,Mufid,MIT,"Scales the Heroku `queue` process type to 1 when a Solid Queue job is enqueued, and lets the worker scale itself back to 0 after an idle period."
+2026-12-22T03:48:52.887Z,silt-search,0.6.0,114,shiroemons,MIT; Apache-2.0,"Loads libsilt.so / libsilt.dylib into sqlite3-ruby (or ActiveRecord SQLite3) and provides ergonomic Ruby methods for open, search, silt_hits live JOINs, and zero-downtime reload."
+2026-12-22T03:58:05.203Z,ruby-mutation-testing,0.2.6,38,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T03:58:05.203Z,ruby-mutation-testing,0.2.6,38,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T03:58:05.203Z,ruby-mutation-testing,0.2.6,38,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T03:58:05.203Z,ruby-mutation-testing,0.2.6,38,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T03:58:05.203Z,ruby-mutation-testing,0.2.6,38,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T04:03:05.458Z,vezapi-voice-matrix,0.1.0,43,Zhang Bo,MIT,"Validate translated prompts and named fields, count Unicode code points after substitution and estimate VezAPI ElevenLabs Turbo v2.5 reservations by locale. The CLI reads JSON and can fail a build over budget. Documentation links to the rate table used by the estimator. No API key or audio generati…"
