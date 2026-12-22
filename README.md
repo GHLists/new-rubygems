@@ -9,21 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 14:21 UTC
+## Latest list — 2026-12-22 15:19 UTC
 
-New gems created between 2026-12-22 13:20 UTC and 2026-12-22 14:21 UTC.
+New gems created between 2026-12-22 14:21 UTC and 2026-12-22 15:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T14-21-59-911256Z.csv)
+[Full CSV](data/new-gems-2026-12-22T15-19-46-280223Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 13:45:02 | [managed_queues](https://rubygems.org/gems/managed_queues) | 0.0.1 | Igor Platonov, Vladimir Demen… | MIT | Run Rails Active Job jobs with Laravel Cloud Managed Queues |
-| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 13:47:19 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.13 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 14:19:42 | [lettermint-ruby](https://rubygems.org/gems/lettermint-ruby) | 0.1.0 | Ixly | MIT | An ActionMailer delivery method, a Sending and Team API client and webhook veri… |
+| 2026-12-22 14:34:11 | [stimulus-svelte-overlays](https://rubygems.org/gems/stimulus-svelte-overlays) | 6.1.1 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/stimulus-svelte-overlays |
+| 2026-12-22 14:35:18 | [rashirekha-vedic-astrology](https://rubygems.org/gems/rashirekha-vedic-astrology) | 0.1.0 | RashiRekha Team | MIT | RashiRekha team - free Vedic astrology tools for India: kundli https://www.rash… |
+| 2026-12-22 14:55:21 | [pr_score](https://rubygems.org/gems/pr_score) | 0.1.0 | Elia Schito | MIT | Computes an effective diff size that discounts noise, moved code and repeated m… |
+| 2026-12-22 15:08:17 | [cpm-2-cheat](https://rubygems.org/gems/cpm-2-cheat) | 1.0.0 | CPM 2 Trainer Project | MIT | CPM 2 trainer / cheat built as a Windows overlay control panel, with tabbed mod… |
+| 2026-12-22 15:12:31 | [logika-otel](https://rubygems.org/gems/logika-otel) | 1.0.0 | Logika | MIT | Standard OpenTelemetry traces, logs and metrics, sent to Logika with what it ne… |
+| 2026-12-22 15:18:52 | [eikogram-svg](https://rubygems.org/gems/eikogram-svg) | 0.14.0 | Ribose Inc. | BSD-3-Clause | Eikogram::Svg is the SVG model and manipulation library: parse, serialize and t… |
 
 ## Data source
 
