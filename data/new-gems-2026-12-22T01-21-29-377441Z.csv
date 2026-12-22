@@ -1,0 +1,10 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T00:22:12.607Z,ruby-mutation-testing,0.2.3,44,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T00:22:12.607Z,ruby-mutation-testing,0.2.3,44,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T00:22:12.607Z,ruby-mutation-testing,0.2.3,44,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T00:22:12.607Z,ruby-mutation-testing,0.2.3,44,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T00:22:12.607Z,ruby-mutation-testing,0.2.3,44,yknx4,LicenseRef-MITNC-1.0,Mutation testing for Ruby and Rails with Minitest and RSpec
+2026-12-22T00:39:59.419Z,datacore-companion,0.1.1,103,Sean Mikkelsen,,"Serves an app's build, resource and tenant report to Datacore."
+2026-12-22T00:48:18.691Z,multifactor,0.0.1,72,Multifactor,MIT,Multifactor SDK
+2026-12-22T00:56:14.923Z,index_by,1.0.0,58,akuhn,None,Enumerable#index_by
+2026-12-22T01:19:04.306Z,b4n1-enc,0.2.1,0,Bani Montoya,BUSL-1.1,Seal a file with a passphrase and open it anywhere: thin Ruby wrapper around the b4n1-enc binary.
