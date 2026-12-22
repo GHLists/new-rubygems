@@ -9,28 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 10:19 UTC
+## Latest list — 2026-12-22 11:19 UTC
 
-New gems created between 2026-12-22 09:21 UTC and 2026-12-22 10:19 UTC.
+New gems created between 2026-12-22 10:19 UTC and 2026-12-22 11:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T10-19-40-322497Z.csv)
+[Full CSV](data/new-gems-2026-12-22T11-19-06-339411Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 09:33:40 | [eikopixel-png](https://rubygems.org/gems/eikopixel-png) | 0.2.0 | Ribose Inc. | BSD-3-Clause | Eikopixel::Png provides a comprehensive PNG, MNG, and JNG file validation libra… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 09:41:00 | [eikogram-emf](https://rubygems.org/gems/eikogram-emf) | 0.2.2 | Ribose Inc. | BSD-3-Clause | Parser for Windows Metafile (WMF), Enhanced Metafile (EMF), and EMF+ binary for… |
-| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 10:01:13 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.9 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:23:12 | [signsecure](https://rubygems.org/gems/signsecure) | 1.0.0 | SignSecure | MIT | The official Ruby client library for the SignSecure e-signature REST API. Creat… |
+| 2026-12-22 10:30:33 | [kudamono](https://rubygems.org/gems/kudamono) | 0.1.0 | Kaíque Kandy Koga | BSD-3-Clause | Build terminal apps by declaring state, key bindings, timers and a view. |
+| 2026-12-22 10:32:54 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.11 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:32:54 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.11 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:32:54 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.11 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:32:54 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.11 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:32:54 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.11 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 10:36:05 | [imnene_vsepr_3d_lab](https://rubygems.org/gems/imnene_vsepr_3d_lab) | 0.1.0 | tengbot | MIT | Explore interactive 3D VSEPR modeling across all 13 AX2–AX6 shapes with lone pa… |
 
 ## Data source
 
