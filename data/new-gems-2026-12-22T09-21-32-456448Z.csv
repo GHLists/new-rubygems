@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T08:41:09.089Z,nene_saas_demo_video,0.1.0,66,tengbot,MIT,"Turn product URLs, up to 4 UI screenshots, and KPI metrics into crisp 4K 60fps B2B SaaS demo videos in your browser with no subscription."
+2026-12-22T08:44:25.407Z,dwar,0.1.0,69,Nitin Tandukar,MIT,"A reusable, open-source, mountable Rails engine that gives any Rails application managed feature flags - full enable/disable, deterministic percentage rollouts, and group-based user targeting - administered through a server-rendered Rails-Admin-style web UI and queried through a simple developer AP…"
