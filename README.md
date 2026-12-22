@@ -9,23 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 04:20 UTC
+## Latest list — 2026-12-22 07:22 UTC
 
-New gems created between 2026-12-22 03:19 UTC and 2026-12-22 04:20 UTC.
+New gems created between 2026-12-22 06:20 UTC and 2026-12-22 07:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T04-20-32-29321Z.csv)
+[Full CSV](data/new-gems-2026-12-22T07-22-43-373502Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 03:22:35 | [tarstore](https://rubygems.org/gems/tarstore) | 1.0.0 | himotoyoshi | MIT | tarstore is a set of tools to pack many small files into plain tar archives, in… |
-| 2026-12-22 03:27:01 | [solid_queue_minimum_heroku](https://rubygems.org/gems/solid_queue_minimum_heroku) | 0.1.0 | Mufid | MIT | Scales the Heroku `queue` process type to 1 when a Solid Queue job is enqueued,… |
-| 2026-12-22 03:48:52 | [silt-search](https://rubygems.org/gems/silt-search) | 0.6.0 | shiroemons | MIT; Apache-2.0 | Loads libsilt.so / libsilt.dylib into sqlite3-ruby (or ActiveRecord SQLite3) an… |
-| 2026-12-22 03:58:05 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.6 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 03:58:05 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.6 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 03:58:05 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.6 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 03:58:05 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.6 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 03:58:05 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.6 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
-| 2026-12-22 04:03:05 | [vezapi-voice-matrix](https://rubygems.org/gems/vezapi-voice-matrix) | 0.1.0 | Zhang Bo | MIT | Validate translated prompts and named fields, count Unicode code points after s… |
+| 2026-12-22 06:25:06 | [image_editor_ai_prompts](https://rubygems.org/gems/image_editor_ai_prompts) | 0.1.0 | ImageEditor AI | MIT | Small helper for constructing natural-language prompts for image editing tasks… |
+| 2026-12-22 06:38:00 | [ourapayment](https://rubygems.org/gems/ourapayment) | 0.1.0 | OuraPayment | MIT | Server-side Ruby client for the OuraPayment API: payments, refunds, webhook and… |
+| 2026-12-22 06:53:49 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.7 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 06:53:49 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.7 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 06:53:49 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.7 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 06:53:49 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.7 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 06:53:49 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.7 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
 
 ## Data source
 
