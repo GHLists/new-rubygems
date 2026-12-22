@@ -9,20 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 15:19 UTC
+## Latest list — 2026-12-22 16:23 UTC
 
-New gems created between 2026-12-22 14:21 UTC and 2026-12-22 15:19 UTC.
+New gems created between 2026-12-22 15:19 UTC and 2026-12-22 16:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T15-19-46-280223Z.csv)
+[Full CSV](data/new-gems-2026-12-22T16-23-05-064655Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 14:34:11 | [stimulus-svelte-overlays](https://rubygems.org/gems/stimulus-svelte-overlays) | 6.1.1 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/stimulus-svelte-overlays |
-| 2026-12-22 14:35:18 | [rashirekha-vedic-astrology](https://rubygems.org/gems/rashirekha-vedic-astrology) | 0.1.0 | RashiRekha Team | MIT | RashiRekha team - free Vedic astrology tools for India: kundli https://www.rash… |
-| 2026-12-22 14:55:21 | [pr_score](https://rubygems.org/gems/pr_score) | 0.1.0 | Elia Schito | MIT | Computes an effective diff size that discounts noise, moved code and repeated m… |
-| 2026-12-22 15:08:17 | [cpm-2-cheat](https://rubygems.org/gems/cpm-2-cheat) | 1.0.0 | CPM 2 Trainer Project | MIT | CPM 2 trainer / cheat built as a Windows overlay control panel, with tabbed mod… |
-| 2026-12-22 15:12:31 | [logika-otel](https://rubygems.org/gems/logika-otel) | 1.0.0 | Logika | MIT | Standard OpenTelemetry traces, logs and metrics, sent to Logika with what it ne… |
-| 2026-12-22 15:18:52 | [eikogram-svg](https://rubygems.org/gems/eikogram-svg) | 0.14.0 | Ribose Inc. | BSD-3-Clause | Eikogram::Svg is the SVG model and manipulation library: parse, serialize and t… |
+| 2026-12-22 15:44:34 | [mcp-rspec](https://rubygems.org/gems/mcp-rspec) | 0.1.1 | nevrfl | MIT | Exercise MCP tools and assert their input and output contracts with RSpec. |
+| 2026-12-22 16:05:09 | [railtree](https://rubygems.org/gems/railtree) | 0.1.0 | Justin Ko | MIT | Railtree gives each Git worktree its own databases, session cookies, and local… |
+| 2026-12-22 16:06:58 | [bloomfx](https://rubygems.org/gems/bloomfx) | 0.0.0 | Marco Roth | MIT | Placeholder release reserving the name for the Ruby bindings of bloom. The firs… |
+| 2026-12-22 16:08:39 | [stimulus-svelte-overlays](https://rubygems.org/gems/stimulus-svelte-overlays) | 7.0.0 | Christian Sedlmair | MIT | View helpers for the npm package @csedl/stimulus-svelte-overlays |
 
 ## Data source
 
