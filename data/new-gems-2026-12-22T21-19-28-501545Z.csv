@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T20:28:12.573Z,env_file_checker,0.1.0,76,jasonfieldkit,MIT,".env file checker tool that lints dotenv files and finds missing variables without printing values. The command and library report duplicate keys, quoting mistakes and differences from an example file. Experimental."
+2026-12-22T20:32:03.844Z,rails-poppy,0.1.0,79,Switchfrog,MIT,Serves Personal Agent Protocol discovery and OAuth protected resource metadata from Rails or Rack.
+2026-12-22T20:41:58.487Z,railtree,0.1.1,98,Justin Ko,MIT,"Railtree gives each Git worktree its own databases, session cookies, and local URL. It automates setup for Orca, Claude Code, and Codex."
+2026-12-22T20:49:22.013Z,vein,0.1.0,67,Dan Frenette,,Run Blood CLI commands from Ruby and capture their output and exit status.
+2026-12-22T20:49:23.255Z,gore,0.1.0,58,Dan Frenette,,Adds blood:check and blood:test tasks to your Rakefile.
+2026-12-22T20:53:01.426Z,pagesfoundry,0.1.0,51,Kitewright Technologies Private Limited,MIT,"Render HTML or versioned templates to print-ready PDFs and validated Factur-X / ZUGFeRD / XRechnung e-invoices with retries, idempotency, and webhook signature verification."
+2026-12-22T20:57:57.886Z,rubygems-credential_store-backends-gcp,0.3.0,63,Caius Durling,MIT,Authenticates RubyGems and Bundler to Google Artifact Registry using access tokens from gcloud.
+2026-12-22T20:58:32.677Z,sungakopay,0.2.1,52,Sungako Technologies,Apache-2.0,"Official SungakoPay Ruby SDK, generated from the Partner API OpenAPI contract. Works with Rails, Sinatra and plain Ruby."
