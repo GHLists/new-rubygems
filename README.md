@@ -9,18 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 02:20 UTC
+## Latest list — 2026-12-22 03:19 UTC
 
-New gems created between 2026-12-22 01:21 UTC and 2026-12-22 02:20 UTC.
+New gems created between 2026-12-22 02:20 UTC and 2026-12-22 03:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T02-20-29-148713Z.csv)
+[Full CSV](data/new-gems-2026-12-22T03-19-07-913827Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 01:27:09 | [teletraff_storm_index](https://rubygems.org/gems/teletraff_storm_index) | 1.0.1 | TeleTraff Engineering | MIT | TeleTraff cloud Telegram automation (9 modules, unlimited accounts, flat $29/$5… |
-| 2026-12-22 01:29:40 | [b4n1-regex](https://rubygems.org/gems/b4n1-regex) | 0.1.1 | Bani Montoya | BUSL-1.1 | A regular-expression engine that cannot hang: thin Ruby wrapper around the b4n1… |
-| 2026-12-22 02:03:47 | [japan_concert_venues](https://rubygems.org/gems/japan_concert_venues) | 0.1.0 | TIXVOY Research | MIT | Structured Ruby lookup module covering Tokyo Dome, Kyocera Dome Osaka, Vantelin… |
-| 2026-12-22 02:19:48 | [aethor](https://rubygems.org/gems/aethor) | 0.1.0 | Aethor Framework | Apache-2.0 | Describe your services and the shared infrastructure in a workspace pack; aetho… |
+| 2026-12-22 02:22:03 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.4 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 02:22:03 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.4 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 02:22:03 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.4 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 02:22:03 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.4 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 02:22:03 | [ruby-mutation-testing](https://rubygems.org/gems/ruby-mutation-testing) | 0.2.4 | yknx4 | LicenseRef-MITNC-1.0 | Mutation testing for Ruby and Rails with Minitest and RSpec |
+| 2026-12-22 02:55:02 | [ua_fop_tax_2026](https://rubygems.org/gems/ua_fop_tax_2026) | 1.0.0 | Alla Herasymenko (Credo Accou… | MIT | Ukrainian FOP 2nd and 3rd group 2026 tax, military levy, mandatory ESV (1,902.3… |
 
 ## Data source
 
