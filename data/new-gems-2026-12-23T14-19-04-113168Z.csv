@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T13:23:06.94Z,ljack,0.9.0,110,kyuuri1791,MIT,"Intercepts Anthropic Messages SSE/JSON responses via ANTHROPIC_BASE_URL and naturalizes Japanese prose across chat responses, MCP tools (e.g. esa, Slack, Notion, GitHub), Markdown file writes/edits, and gh/git descriptions in real time using a local llama-server (Metal / CUDA) with a fine-tuned LoR…"
