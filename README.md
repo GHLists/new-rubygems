@@ -9,16 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 03:23 UTC
+## Latest list — 2026-12-23 04:18 UTC
 
-New gems created between 2026-12-23 02:19 UTC and 2026-12-23 03:23 UTC.
+New gems created between 2026-12-23 03:23 UTC and 2026-12-23 04:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T03-23-14-529739Z.csv)
+[Full CSV](data/new-gems-2026-12-23T04-18-58-466604Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 03:02:00 | [rallywithai](https://rubygems.org/gems/rallywithai) | 1.0.0 | Juno AI Labs Inc | MIT | Rally::Client for Rally's stateless responses and stateful sessions, with typed… |
-| 2026-12-23 03:04:48 | [rhapsode](https://rubygems.org/gems/rhapsode) | 0.2.0 | LUPUM | MIT; Apache-2.0 | Edit replicas independently, exchange immutable bytes and converge. Backed by R… |
+| 2026-12-23 04:17:21 | [commonssl](https://rubygems.org/gems/commonssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of CommonSSL through Fiddle. The native library is insi… |
+| 2026-12-23 04:17:21 | [commonssl](https://rubygems.org/gems/commonssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of CommonSSL through Fiddle. The native library is insi… |
+| 2026-12-23 04:17:21 | [commonssl](https://rubygems.org/gems/commonssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of CommonSSL through Fiddle. The native library is insi… |
+| 2026-12-23 04:17:21 | [commonssl](https://rubygems.org/gems/commonssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of CommonSSL through Fiddle. The native library is insi… |
+| 2026-12-23 04:17:21 | [commonssl](https://rubygems.org/gems/commonssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of CommonSSL through Fiddle. The native library is insi… |
+| 2026-12-23 04:17:30 | [tinyssl](https://rubygems.org/gems/tinyssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of TinySSL through Fiddle. The native library is inside… |
+| 2026-12-23 04:17:30 | [tinyssl](https://rubygems.org/gems/tinyssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of TinySSL through Fiddle. The native library is inside… |
+| 2026-12-23 04:17:30 | [tinyssl](https://rubygems.org/gems/tinyssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of TinySSL through Fiddle. The native library is inside… |
+| 2026-12-23 04:17:30 | [tinyssl](https://rubygems.org/gems/tinyssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of TinySSL through Fiddle. The native library is inside… |
+| 2026-12-23 04:17:30 | [tinyssl](https://rubygems.org/gems/tinyssl) | 0.0.3 | QudsLab | Apache-2.0 | Calls the NextSSL C ABI of TinySSL through Fiddle. The native library is inside… |
 
 ## Data source
 
