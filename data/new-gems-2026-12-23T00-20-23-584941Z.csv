@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-22T23:25:44.129Z,railtree,0.2.0,138,Justin Ko,MIT,"Railtree gives each Git worktree its own databases, session cookies, and local URL. It automates setup for Orca, Claude Code, and Codex."
+2026-12-22T23:50:17.412Z,liin,1.0.0,62,Sa94jad,,A gem for do fast works!
+2026-12-23T00:00:49.688Z,managed_queues,0.0.2,63,"Igor Platonov, Vladimir Dementyev",MIT,Run Rails Active Job jobs with Laravel Cloud Managed Queues
+2026-12-23T00:11:20.967Z,duel-ruby-bench,0.5.0,19,Erik Berlin,MIT,"A Duel plugin: `duel ruby-bench` fetches ruby-bench, the benchmark suite that YJIT and ZJIT are measured on, and compares the runtimes it's given (CRuby's JITs, JRuby, TruffleRuby or any other Ruby) on the benchmarks that need no gems, as surely as `duel runtimes` compares them on yours."

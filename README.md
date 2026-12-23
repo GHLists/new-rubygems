@@ -9,16 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-22 23:20 UTC
+## Latest list — 2026-12-23 00:20 UTC
 
-New gems created between 2026-12-22 22:21 UTC and 2026-12-22 23:20 UTC.
+New gems created between 2026-12-22 23:20 UTC and 2026-12-23 00:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-22T23-20-33-85035Z.csv)
+[Full CSV](data/new-gems-2026-12-23T00-20-23-584941Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-22 23:00:53 | [tract](https://rubygems.org/gems/tract) | 0.1.0 | Kitaiti Makoto | MIT; Apache-2.0 | This gem wraps tract, a neural network inference library written in Rust. It lo… |
-| 2026-12-22 23:16:47 | [deskline](https://rubygems.org/gems/deskline) | 0.1.0 | Deskline LLC | MIT | Ruby SDK for Deskline unified API: connectors, Vault, REST dispatch, Enterprise… |
+| 2026-12-22 23:25:44 | [railtree](https://rubygems.org/gems/railtree) | 0.2.0 | Justin Ko | MIT | Railtree gives each Git worktree its own databases, session cookies, and local… |
+| 2026-12-22 23:50:17 | [liin](https://rubygems.org/gems/liin) | 1.0.0 | Sa94jad |  | A gem for do fast works! |
+| 2026-12-23 00:00:49 | [managed_queues](https://rubygems.org/gems/managed_queues) | 0.0.2 | Igor Platonov, Vladimir Demen… | MIT | Run Rails Active Job jobs with Laravel Cloud Managed Queues |
+| 2026-12-23 00:11:20 | [duel-ruby-bench](https://rubygems.org/gems/duel-ruby-bench) | 0.5.0 | Erik Berlin | MIT | A Duel plugin: `duel ruby-bench` fetches ruby-bench, the benchmark suite that Y… |
 
 ## Data source
 
