@@ -9,18 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 12:19 UTC
+## Latest list — 2026-12-23 13:19 UTC
 
-New gems created between 2026-12-23 11:21 UTC and 2026-12-23 12:19 UTC.
+New gems created between 2026-12-23 12:19 UTC and 2026-12-23 13:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T12-19-24-393639Z.csv)
+[Full CSV](data/new-gems-2026-12-23T13-19-30-568533Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 11:37:32 | [spree_paymos](https://rubygems.org/gems/spree_paymos) | 1.0.0 | Paymos Labs | MIT | Accept 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mai… |
-| 2026-12-23 11:37:33 | [sequel-paymos](https://rubygems.org/gems/sequel-paymos) | 1.0.0 | Alex Volkov, Paymos Labs | MIT | Genuine Sequel 5 model plugins (:paymos_invoice_state and :paymos_payment_chann… |
-| 2026-12-23 12:11:12 | [receiptedit](https://rubygems.org/gems/receiptedit) | 1.0.0 | ReceiptEdit | MIT | Make invoices, quotes, credit notes and receipts as PDF or PNG, make and check… |
-| 2026-12-23 12:16:47 | [rbtorchrl_ai](https://rubygems.org/gems/rbtorchrl_ai) | 1.0.0 | Łukasz Fuszara | GPL-3.0-only | TensorDict, środowiska z transformacjami, bufory powtórek, polityki, 38 funkcji… |
+| 2026-12-23 12:20:04 | [nene_orbit_sim_spec](https://rubygems.org/gems/nene_orbit_sim_spec) | 0.1.0 | tengbot | MIT | MIT reference spec for the free browser Orbit Simulator game (RK4 gravity integ… |
+| 2026-12-23 12:20:37 | [nene_engine_sim_spec](https://rubygems.org/gems/nene_engine_sim_spec) | 0.1.0 | tengbot | MIT | MIT reference spec for the free, zero-login 4-stroke engine simulator (600-6000… |
+| 2026-12-23 12:25:48 | [nene_biology_sim_spec](https://rubygems.org/gems/nene_biology_sim_spec) | 0.1.0 | tengbot | MIT | MIT reference spec for the free, zero-login biology simulator (Plant & Animal C… |
+| 2026-12-23 12:26:02 | [nene_tsunami_sim_spec](https://rubygems.org/gems/nene_tsunami_sim_spec) | 0.1.0 | tengbot | MIT | MIT reference spec for the free educational tsunami simulator: c = sqrt(g * h)… |
+| 2026-12-23 12:26:51 | [zjail](https://rubygems.org/gems/zjail) | 1.2.0 | Ziad Salah | MIT | Runs native targets inside Z-Jail's seven-layer sandbox (namespaces, pivot_root… |
+| 2026-12-23 12:55:48 | [ringpine-client](https://rubygems.org/gems/ringpine-client) | 0.1.2 | Milvasoft | Apache-2.0 | Logger that sends to the Ringpine log server. |
+| 2026-12-23 13:05:22 | [task-bar-and-dragons-cheat](https://rubygems.org/gems/task-bar-and-dragons-cheat) | 1.0.0 | Task Bar & Dragons Trainer Pr… | MIT | Task Bar & Dragons trainer / cheat for Windows — a tabbed overlay control panel… |
 
 ## Data source
 
