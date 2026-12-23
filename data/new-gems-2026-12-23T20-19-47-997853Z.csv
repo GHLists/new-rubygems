@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T20:01:26.294Z,rdoc-html-lint,0.1.0,46,BurdetteLamar,MIT,Checks pages in official Ruby documentation or local RDoc output.
+2026-12-23T20:02:28.533Z,kemypay,0.1.0,45,KemyPay Team,MIT,"Get paid in crypto by customers anywhere in the world, and by mobile money where that is how they pay. Payment sessions, crypto payments, mobile money and verified webhooks, from your Ruby or Rails server. No runtime dependency."
