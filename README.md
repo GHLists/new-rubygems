@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 16:21 UTC
+## Latest list — 2026-12-23 17:21 UTC
 
-New gems created between 2026-12-23 15:23 UTC and 2026-12-23 16:21 UTC.
+New gems created between 2026-12-23 16:21 UTC and 2026-12-23 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T16-21-03-813965Z.csv)
+[Full CSV](data/new-gems-2026-12-23T17-21-15-646243Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 15:28:09 | [orrery](https://rubygems.org/gems/orrery) | 0.1.0 | INDUSTRIALIST | MIT | Read and call Stellar smart contracts, build and sign transactions, and follow… |
-| 2026-12-23 16:12:24 | [ezcat](https://rubygems.org/gems/ezcat) | 0.1.1 | Zac | MIT | Look up postal codes, create and download waybills, request pickups, handle ret… |
+| 2026-12-23 17:09:42 | [orrery](https://rubygems.org/gems/orrery) | 0.4.0 | INDUSTRIALIST | MIT | Read and call Stellar smart contracts, build and sign transactions, and follow… |
 
 ## Data source
 

@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T17:09:42.581Z,orrery,0.4.0,39,INDUSTRIALIST,MIT,"Read and call Stellar smart contracts, build and sign transactions, and follow events. Contract functions, types and error names are read from the contract itself. Reads history from Horizon, signs people in with SEP-10, and makes payment links with QR codes."
