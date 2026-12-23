@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T09:24:19.322Z,devpulse-rb,1.0.0,85,RitualDev Lab,MIT,"Zero-dependency Ruby telemetry SDK for Rails, Sinatra, Sidekiq, and Rack"
+2026-12-23T09:28:28.706Z,grokvideo_kling_anime_cli,0.1.0,85,tengbot,MIT,"Generate 1 free daily 2D cel-shaded anime portrait keyframe (0 cr, no login), then animate 5s (88 cr), 10s (175 cr), or 15s (260 cr) shots with anti-3D linework lock."
+2026-12-23T09:42:42.987Z,rbtransformersrl_ai,1.1.0,68,RbTransformersRL_AI contributors,GPL-3.0-only,"A Ruby port of the trainers of Hugging Face TRL on top of RbTorch_AI (LibTorch): supervised fine-tuning, preference optimization with DPO, KTO, ORPO and CPO, reinforcement learning with GRPO and RLOO, distillation and reward modeling of Llama, Qwen2 and Qwen3 models in the Hugging Face format, with…"
+2026-12-23T10:17:01.325Z,ringpine-client,0.1.0,0,Milvasoft,Apache-2.0,Logger that sends to the Ringpine log server.
+2026-12-23T10:18:34.556Z,ljack,0.8.3,0,kyuuri1791,MIT,Intercepts Anthropic SSE streams via ANTHROPIC_BASE_URL and naturalizes English-translated Japanese text in real time using a local llama-server (Apple Silicon Metal / NVIDIA CUDA) with a fine-tuned LoRA adapter.
