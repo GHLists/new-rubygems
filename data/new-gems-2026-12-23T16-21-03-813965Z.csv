@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T15:28:09.236Z,orrery,0.1.0,85,INDUSTRIALIST,MIT,"Read and call Stellar smart contracts, build and sign transactions, and follow events. Contract functions, types and error names are read from the contract itself. No dependencies."
+2026-12-23T16:12:24.582Z,ezcat,0.1.1,12,Zac,MIT,"Look up postal codes, create and download waybills, request pickups, handle returns and track parcels through the waybill API that T-Cat offers its contract customers. Unofficial: not affiliated with President Transnet Corp. or its ezcat desktop software."
