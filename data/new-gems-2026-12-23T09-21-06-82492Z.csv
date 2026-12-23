@@ -1,0 +1,15 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T08:29:40.787Z,rubygems-credential_store-backends-gcp,0.4.0,86,Caius Durling,MIT,Authenticates RubyGems and Bundler to Google Artifact Registry using access tokens from gcloud.
+2026-12-23T08:37:55.705Z,rbtransformersrl_ai,1.0.0,65,RbTransformersRL_AI contributors,GPL-3.0-only,"A Ruby port of the trainers of Hugging Face TRL on top of RbTorch_AI (LibTorch): supervised fine-tuning, preference optimization with DPO, KTO, ORPO and CPO, reinforcement learning with GRPO and RLOO, distillation and reward modeling of Llama, Qwen2 and Qwen3 models in the Hugging Face format, with…"
+2026-12-23T08:57:22.488Z,braillify,0.3.2,33,JeongMin Oh,Apache-2.0,한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다.
+2026-12-23T08:57:22.488Z,braillify,0.3.2,33,JeongMin Oh,Apache-2.0,한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다.
+2026-12-23T08:57:22.488Z,braillify,0.3.2,33,JeongMin Oh,Apache-2.0,한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다.
+2026-12-23T08:57:22.488Z,braillify,0.3.2,33,JeongMin Oh,Apache-2.0,한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다.
+2026-12-23T08:57:22.488Z,braillify,0.3.2,33,JeongMin Oh,Apache-2.0,한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다.
+2026-12-23T08:57:22.488Z,braillify,0.3.2,33,JeongMin Oh,Apache-2.0,한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다.
+2026-12-23T09:11:39.032Z,tuber-rails,0.1.0,20,Dan Milne,MIT,"Runs a Rails app's jobs on Tuber: an ActiveJob adapter, with Tuber's unique jobs, concurrency and rate limits and job groups as options on a job."
+2026-12-23T09:17:46.581Z,nene_product_launch_cli,0.1.0,0,tengbot,MIT,"MIT spec CLI for the free browser Product Launch Video Maker (no sign-up): 4 60fps Canvas templates, 1-3 local screenshots, free 720p watermarked WebM/MP4 draft, optional $9.90 one-time clean 1080p unlock with 150 credits."
+2026-12-23T09:19:08.799Z,vibeaha_muse_video_2,0.1.0,0,tengbot,MIT,Create 5s-20s 720p AI video clips with native synced stereo audio and up to 4 reference images. Test framing with 1 free daily storyboard preview frame (no login).
+2026-12-23T09:19:26.24Z,image2_nb3_compare_cli,0.1.0,0,tengbot,MIT,"Free daily Nano Banana 3 preview (0 cr, no login) plus GPT Image 2.6 side-by-side comparison on one prompt with upfront credit rates."
+2026-12-23T09:20:19.141Z,musictovideo_ai_song_cli,0.1.0,0,tengbot,MIT,"Audition chord progressions, drum grooves, and BPM free in your browser ($0, no login), then render stereo vocal or instrumental songs (6 credits per track, packs from $4.90)."
+2026-12-23T09:20:49.008Z,grokimage_muse_image_2,0.1.0,0,tengbot,MIT,"Free daily preview (0 cr, no sign-in) plus Muse Image 2 AI generator and 4-reference photo studio starting at 4 credits (~$0.40/image)."
