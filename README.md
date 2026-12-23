@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 20:19 UTC
+## Latest list — 2026-12-23 21:21 UTC
 
-New gems created between 2026-12-23 19:19 UTC and 2026-12-23 20:19 UTC.
+New gems created between 2026-12-23 20:19 UTC and 2026-12-23 21:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T20-19-47-997853Z.csv)
+[Full CSV](data/new-gems-2026-12-23T21-21-20-949471Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 20:01:26 | [rdoc-html-lint](https://rubygems.org/gems/rdoc-html-lint) | 0.1.0 | BurdetteLamar | MIT | Checks pages in official Ruby documentation or local RDoc output. |
-| 2026-12-23 20:02:28 | [kemypay](https://rubygems.org/gems/kemypay) | 0.1.0 | KemyPay Team | MIT | Get paid in crypto by customers anywhere in the world, and by mobile money wher… |
+| 2026-12-23 20:34:34 | [hybrid_load](https://rubygems.org/gems/hybrid_load) | 0.1.0 | HybridLoad contributors | MIT | Maps application constants at build time, preloads selected boot-critical files… |
 
 ## Data source
 

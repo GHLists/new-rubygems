@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T20:34:34.609Z,hybrid_load,0.1.0,80,HybridLoad contributors,MIT,"Maps application constants at build time, preloads selected boot-critical files, and loads the rest on demand."
