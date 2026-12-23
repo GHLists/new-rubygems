@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T03:02:00.582Z,rallywithai,1.0.0,67,Juno AI Labs Inc,MIT,"Rally::Client for Rally's stateless responses and stateful sessions, with typed items and events and server-sent event streaming. Standard library only."
+2026-12-23T03:04:48.219Z,rhapsode,0.2.0,45,LUPUM,MIT; Apache-2.0,"Edit replicas independently, exchange immutable bytes and converge. Backed by Rust and compiled on installation."

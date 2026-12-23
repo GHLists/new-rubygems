@@ -9,20 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 01:20 UTC
+## Latest list — 2026-12-23 03:23 UTC
 
-New gems created between 2026-12-23 00:20 UTC and 2026-12-23 01:20 UTC.
+New gems created between 2026-12-23 02:19 UTC and 2026-12-23 03:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T01-20-21-127897Z.csv)
+[Full CSV](data/new-gems-2026-12-23T03-23-14-529739Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 00:41:50 | [lca_matrix](https://rubygems.org/gems/lca_matrix) | 0.1.0 | Earthster | MIT | Solves sparse LCA models (technosphere, ecosphere, characterization) for a dema… |
-| 2026-12-23 00:41:50 | [lca_matrix](https://rubygems.org/gems/lca_matrix) | 0.1.0 | Earthster | MIT | Solves sparse LCA models (technosphere, ecosphere, characterization) for a dema… |
-| 2026-12-23 00:41:50 | [lca_matrix](https://rubygems.org/gems/lca_matrix) | 0.1.0 | Earthster | MIT | Solves sparse LCA models (technosphere, ecosphere, characterization) for a dema… |
-| 2026-12-23 00:41:50 | [lca_matrix](https://rubygems.org/gems/lca_matrix) | 0.1.0 | Earthster | MIT | Solves sparse LCA models (technosphere, ecosphere, characterization) for a dema… |
-| 2026-12-23 00:41:50 | [lca_matrix](https://rubygems.org/gems/lca_matrix) | 0.1.0 | Earthster | MIT | Solves sparse LCA models (technosphere, ecosphere, characterization) for a dema… |
-| 2026-12-23 00:46:11 | [entityid](https://rubygems.org/gems/entityid) | 1.2.1 | Deliberately Generic | Apache-2.0 | Prefixed, sortable, 63-bit unique IDs such as user_0JEZkG9znAe, and secret IDs… |
+| 2026-12-23 03:02:00 | [rallywithai](https://rubygems.org/gems/rallywithai) | 1.0.0 | Juno AI Labs Inc | MIT | Rally::Client for Rally's stateless responses and stateful sessions, with typed… |
+| 2026-12-23 03:04:48 | [rhapsode](https://rubygems.org/gems/rhapsode) | 0.2.0 | LUPUM | MIT; Apache-2.0 | Edit replicas independently, exchange immutable bytes and converge. Backed by R… |
 
 ## Data source
 
