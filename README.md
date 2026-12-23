@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 10:21 UTC
+## Latest list — 2026-12-23 12:19 UTC
 
-New gems created between 2026-12-23 09:21 UTC and 2026-12-23 10:21 UTC.
+New gems created between 2026-12-23 11:21 UTC and 2026-12-23 12:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T10-21-20-32768Z.csv)
+[Full CSV](data/new-gems-2026-12-23T12-19-24-393639Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 09:24:19 | [devpulse-rb](https://rubygems.org/gems/devpulse-rb) | 1.0.0 | RitualDev Lab | MIT | Zero-dependency Ruby telemetry SDK for Rails, Sinatra, Sidekiq, and Rack |
-| 2026-12-23 09:28:28 | [grokvideo_kling_anime_cli](https://rubygems.org/gems/grokvideo_kling_anime_cli) | 0.1.0 | tengbot | MIT | Generate 1 free daily 2D cel-shaded anime portrait keyframe (0 cr, no login), t… |
-| 2026-12-23 09:42:42 | [rbtransformersrl_ai](https://rubygems.org/gems/rbtransformersrl_ai) | 1.1.0 | RbTransformersRL_AI contribut… | GPL-3.0-only | A Ruby port of the trainers of Hugging Face TRL on top of RbTorch_AI (LibTorch)… |
-| 2026-12-23 10:17:01 | [ringpine-client](https://rubygems.org/gems/ringpine-client) | 0.1.0 | Milvasoft | Apache-2.0 | Logger that sends to the Ringpine log server. |
-| 2026-12-23 10:18:34 | [ljack](https://rubygems.org/gems/ljack) | 0.8.3 | kyuuri1791 | MIT | Intercepts Anthropic SSE streams via ANTHROPIC_BASE_URL and naturalizes English… |
+| 2026-12-23 11:37:32 | [spree_paymos](https://rubygems.org/gems/spree_paymos) | 1.0.0 | Paymos Labs | MIT | Accept 4 stablecoins (USDT, USDC, USD1, DAI) and gold-backed XAUT across 13 mai… |
+| 2026-12-23 11:37:33 | [sequel-paymos](https://rubygems.org/gems/sequel-paymos) | 1.0.0 | Alex Volkov, Paymos Labs | MIT | Genuine Sequel 5 model plugins (:paymos_invoice_state and :paymos_payment_chann… |
+| 2026-12-23 12:11:12 | [receiptedit](https://rubygems.org/gems/receiptedit) | 1.0.0 | ReceiptEdit | MIT | Make invoices, quotes, credit notes and receipts as PDF or PNG, make and check… |
+| 2026-12-23 12:16:47 | [rbtorchrl_ai](https://rubygems.org/gems/rbtorchrl_ai) | 1.0.0 | Łukasz Fuszara | GPL-3.0-only | TensorDict, środowiska z transformacjami, bufory powtórek, polityki, 38 funkcji… |
 
 ## Data source
 
