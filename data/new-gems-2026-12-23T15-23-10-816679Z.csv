@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-23T14:41:36.736Z,rbmujocogym_ai,1.0.0,78,Łukasz Fuszara,GPL-3.0-only; MIT; Apache-2.0,"Fetch, Shadow Hand, Adroit Hand, Franka Kitchen, labirynty i MaMuJoCo z interfejsem Gymnasium. Symulację liczy gem rb_mujoco, a obserwacje i nagrody są tensorami rbtorch_ai. Opcjonalnie: uczenie z rbtorchrl_ai i węzeł ROS 2 z rbros2."
+2026-12-23T14:57:03.509Z,sunat_emision,0.1.0,68,Ruben Paz,MIT,"Valida, genera (UBL 2.1), firma y envía facturas, boletas y notas de crédito a SUNAT. El mismo comprobante sale directo a SUNAT, por un OSE o por NubeFacT, cambiando solo el adaptador."
+2026-12-23T15:15:34.348Z,license-downloader,0.2.0,24,mkr1k,,Flexibly Download Specified License
+2026-12-23T15:17:52.655Z,ezcat,0.1.0,8,Zac,MIT,黑貓宅急便（統一速達）契客「印單 API 平台」的非官方 Ruby client：查郵號、開立與下載託運單、呼叫黑貓、逆物流、查貨態。與統一速達的 ezcat 印單軟體無關。
