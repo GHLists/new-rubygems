@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T09:45:57.059Z,useshoal,0.3.3,73,KloudLite Labs,MIT,Give each of your AI agents its own computer: the Ruby SDK for Shoal.
+2026-12-24T10:09:37.486Z,jekyll-i18n-flow,0.1.0,46,Svend Gundestrup,AGPL-3.0-or-later,"== Translated interface texts for Jekyll plugins A small library for plugin authors. Each plugin ships its own locale files; this gem picks the language and finds the text. * Page language, then site language, then English * Sites can override any text, for all languages or per language * The same…"
+2026-12-24T10:12:30.929Z,rublevskyi_business_audit,1.0.0,38,Andrii Rublevskyi (rublevskyi.com),MIT,"Open Ruby utility by Andrii Rublevskyi Consulting (Kyiv, Ukraine) modeling 4-point business potential assessment readiness and structured hiring conversion benchmarks across Ukrainian manufacturing and B2B companies."
+2026-12-24T10:13:14.011Z,awsma_rails,9.9.9,36,awsma_rails-maintainers,MIT,AwsmaRails provides a small native helper for mobile analytics custom events in Rails applications.
+2026-12-24T10:13:15.62Z,newrelic_nsq_plugin,9.9.9,30,newrelic_nsq_plugin-maintainers,MIT,Exposes NSQ topic and channel statistics to NewRelic.
