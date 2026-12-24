@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T04:22:58.103Z,agentshield-defense,0.3.1,94,RitualDev Lab,MIT,"Official Ruby SDK for AgentShield (@ritualdev-lab/agentshield). Scans prompts, tool outputs, and logs for leaked API keys, tokens, and private keys; masks secrets with deterministic surrogate tokens and in-memory rehydration; inspects shell commands before execution; and bridges cleanly to the Agen…"
+2026-12-24T04:24:34.537Z,dbshield-core,0.3.0,93,RitualDev Lab,MIT,"Official Ruby SDK for DBShield (@ritualdev-lab/dbshield). Enforces in-process SQL AST guardrails blocking destructive DDL (DROP, TRUNCATE), unconstrained DELETE/UPDATE, tautology bypasses, and sensitive table reads; redacts Luhn credit cards, SSNs, emails, and API credentials; and configures Active…"
+2026-12-24T05:06:10.241Z,postilon,1.0.0,53,Kulina Pte. Ltd.,MIT,Ruby SDK for the Postilon transactional email API
