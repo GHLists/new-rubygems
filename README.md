@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 14:18 UTC
+## Latest list — 2026-12-24 15:20 UTC
 
-New gems created between 2026-12-24 13:21 UTC and 2026-12-24 14:18 UTC.
+New gems created between 2026-12-24 14:18 UTC and 2026-12-24 15:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-24T14-18-58-989436Z.csv)
+[Full CSV](data/new-gems-2026-12-24T15-20-33-948106Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-24 13:22:03 | [action_controller-open_api](https://rubygems.org/gems/action_controller-open_api) | 0.1.0 | fsubal | MIT | A Rails plugin that generates OpenAPI documentation from schema files placed al… |
-| 2026-12-24 13:32:41 | [useshoal](https://rubygems.org/gems/useshoal) | 0.3.5 | KloudLite Labs | MIT | Give each of your AI agents its own computer: the Ruby SDK for Shoal. |
-| 2026-12-24 13:53:03 | [aethor-design-system](https://rubygems.org/gems/aethor-design-system) | 0.1.0 | Aethor Framework | Apache-2.0 | Shared design tokens and brand assets for the pages the Aethor tools generate,… |
+| 2026-12-24 14:46:41 | [useshoal](https://rubygems.org/gems/useshoal) | 0.3.6 | KloudLite Labs | MIT | Give each of your AI agents its own computer: the Ruby SDK for Shoal. |
 
 ## Data source
 
