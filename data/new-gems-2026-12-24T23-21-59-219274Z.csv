@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T22:27:12.972Z,huginn_fileferry_agent,1.0.0,75,Mikando,MIT,"Huginn agents for sharing signed file pointers, UTF-8 text and Base64 content through FileFerry and monitoring storage and download balances."
