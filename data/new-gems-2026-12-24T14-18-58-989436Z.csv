@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T13:22:03.551Z,action_controller-open_api,0.1.0,75,fsubal,MIT,"A Rails plugin that generates OpenAPI documentation from schema files placed alongside your views, and validates requests and responses against those schemas at runtime."
+2026-12-24T13:32:41.51Z,useshoal,0.3.5,90,KloudLite Labs,MIT,Give each of your AI agents its own computer: the Ruby SDK for Shoal.
+2026-12-24T13:53:03.887Z,aethor-design-system,0.1.0,54,Aethor Framework,Apache-2.0,"Shared design tokens and brand assets for the pages the Aethor tools generate, delivered as plain files that a tool copies into what it writes, with nothing loaded from another host."
