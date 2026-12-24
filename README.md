@@ -9,18 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 21:22 UTC
+## Latest list — 2026-12-24 22:22 UTC
 
-New gems created between 2026-12-24 20:19 UTC and 2026-12-24 21:22 UTC.
+New gems created between 2026-12-24 21:22 UTC and 2026-12-24 22:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-24T21-22-31-10918Z.csv)
+[Full CSV](data/new-gems-2026-12-24T22-22-42-046428Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-24 20:33:47 | [duder](https://rubygems.org/gems/duder) | 0.2.4 | limadelic |  | The Dude abides |
-| 2026-12-24 20:48:40 | [elint](https://rubygems.org/gems/elint) | 0.0.1 | limadelic |  | An md linter for Claude skills and agents |
-| 2026-12-24 21:11:28 | [lasertag_arena_planner](https://rubygems.org/gems/lasertag_arena_planner) | 0.1.0 | Laser Tag Los Angeles | MIT | Calculate inflatable arena square footage, bunker counts, Falcon 7-sensor gear… |
-| 2026-12-24 21:17:27 | [termpresenter](https://rubygems.org/gems/termpresenter) | 2.0.0 | Hiroyuki Ikegami | MIT | Shows Markdown slides in a terminal, in letters large enough for the back row.… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:55:12 | [citeprocx](https://rubygems.org/gems/citeprocx) | 0.3.0 | Erich Seifert | MIT; Apache-2.0 | Turns references in CSL-JSON and a citation style into citations and bibliograp… |
+| 2026-12-24 21:56:58 | [citeprocx-locales](https://rubygems.org/gems/citeprocx-locales) | 0.3.0 | Erich Seifert | CC-BY-SA-3.0; MIT; Apache-2.0 | The locales of the Citation Style Language (CSL) for citeprocx |
+| 2026-12-24 22:00:31 | [packed_arena](https://rubygems.org/gems/packed_arena) | 0.1.0 | Lucas Carlson | MIT | Compact native expression storage and bounded structural rewrites, shared with… |
+| 2026-12-24 22:00:31 | [packed_arena](https://rubygems.org/gems/packed_arena) | 0.1.0 | Lucas Carlson | MIT | Compact native expression storage and bounded structural rewrites, shared with… |
+| 2026-12-24 22:00:31 | [packed_arena](https://rubygems.org/gems/packed_arena) | 0.1.0 | Lucas Carlson | MIT | Compact native expression storage and bounded structural rewrites, shared with… |
+| 2026-12-24 22:00:31 | [packed_arena](https://rubygems.org/gems/packed_arena) | 0.1.0 | Lucas Carlson | MIT | Compact native expression storage and bounded structural rewrites, shared with… |
+| 2026-12-24 22:00:31 | [packed_arena](https://rubygems.org/gems/packed_arena) | 0.1.0 | Lucas Carlson | MIT | Compact native expression storage and bounded structural rewrites, shared with… |
 
 ## Data source
 
