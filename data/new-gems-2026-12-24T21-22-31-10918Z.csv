@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T20:33:47.414Z,duder,0.2.4,73,limadelic,,The Dude abides
+2026-12-24T20:48:40.867Z,elint,0.0.1,70,limadelic,,An md linter for Claude skills and agents
+2026-12-24T21:11:28.972Z,lasertag_arena_planner,0.1.0,40,Laser Tag Los Angeles,MIT,"Calculate inflatable arena square footage, bunker counts, Falcon 7-sensor gear specs, and team round rotations for mobile outdoor and indoor tactical laser tag events in Los Angeles and Orange County."
+2026-12-24T21:17:27.004Z,termpresenter,2.0.0,4,Hiroyuki Ikegami,MIT,"Shows Markdown slides in a terminal, in letters large enough for the back row. Plain Ruby, no dependencies."
