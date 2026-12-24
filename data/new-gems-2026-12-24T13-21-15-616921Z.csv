@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T12:23:05.098Z,railsforge_inspector,0.2.0,78,Samuel Murphy,MIT,"Reads Rails and Sidekiq logs and reports slow endpoints, repeated queries, and failing jobs. Reports hold query shapes, never the values."
