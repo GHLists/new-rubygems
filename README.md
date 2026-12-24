@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 15:20 UTC
+## Latest list — 2026-12-24 17:21 UTC
 
-New gems created between 2026-12-24 14:18 UTC and 2026-12-24 15:20 UTC.
+New gems created between 2026-12-24 16:22 UTC and 2026-12-24 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-24T15-20-33-948106Z.csv)
+[Full CSV](data/new-gems-2026-12-24T17-21-06-259098Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-24 14:46:41 | [useshoal](https://rubygems.org/gems/useshoal) | 0.3.6 | KloudLite Labs | MIT | Give each of your AI agents its own computer: the Ruby SDK for Shoal. |
+| 2026-12-24 16:47:26 | [useshoal](https://rubygems.org/gems/useshoal) | 0.3.7 | KloudLite Labs | MIT | Give each of your AI agents its own computer: the Ruby SDK for Shoal. |
+| 2026-12-24 16:57:45 | [prawn-text-shaping](https://rubygems.org/gems/prawn-text-shaping) | 0.1.0 | Rukesh Khatri | MIT | Prawn puts letters next to each other one by one. That breaks every script whos… |
 
 ## Data source
 

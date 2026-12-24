@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T16:47:26.646Z,useshoal,0.3.7,116,KloudLite Labs,MIT,Give each of your AI agents its own computer: the Ruby SDK for Shoal.
+2026-12-24T16:57:45.429Z,prawn-text-shaping,0.1.0,63,Rukesh Khatri,MIT,"Prawn puts letters next to each other one by one. That breaks every script whose letters join, stack or change places, such as Devanagari, Bengali, Tamil, Arabic, Hebrew, Thai, Khmer and Burmese. This gem has HarfBuzz shape the text. Load it, and use Prawn as always."
