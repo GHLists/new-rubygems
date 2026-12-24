@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T07:49:08.176Z,skill_embed,0.2.0,80,Yudai Takada,MIT,"Adds a skill subcommand to your Ruby command. It installs, updates, checks and removes the agent skills packaged in your gem, for Claude Code, Codex, Cursor and other agents, without overwriting copies that users have edited."
+2026-12-24T08:02:54.396Z,devise-poppy,0.1.0,50,Switchfrog,MIT,Serve /.well-known/poppy.json and OAuth protected resource metadata for the Personal Agent Protocol. Join an approved browser session through Devise and Warden.

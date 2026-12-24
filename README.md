@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 06:22 UTC
+## Latest list — 2026-12-24 08:22 UTC
 
-New gems created between 2026-12-24 05:22 UTC and 2026-12-24 06:22 UTC.
+New gems created between 2026-12-24 07:22 UTC and 2026-12-24 08:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-24T06-22-25-052705Z.csv)
+[Full CSV](data/new-gems-2026-12-24T08-22-38-368415Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-24 06:11:41 | [hybrid_load](https://rubygems.org/gems/hybrid_load) | 0.2.0 | HybridLoad contributors | MIT | Maps application constants at build time, preloads selected boot-critical files… |
-| 2026-12-24 06:14:30 | [eikogram](https://rubygems.org/gems/eikogram) | 0.1.0 | Ribose Inc. | BSD-3-Clause | The eikogram umbrella gem for the vector family. It provides the `eikogram` com… |
-| 2026-12-24 06:14:44 | [eikopixel](https://rubygems.org/gems/eikopixel) | 0.1.0 | Ribose Inc. | BSD-3-Clause | The eikopixel umbrella gem for the eikopixel raster family. It provides the `ei… |
-| 2026-12-24 06:14:46 | [eikomatrix](https://rubygems.org/gems/eikomatrix) | 0.1.0 | Ribose Inc. | BSD-2-Clause | The eikomatrix umbrella gem and command: `eikomatrix validate FILE... [--json]`… |
+| 2026-12-24 07:49:08 | [skill_embed](https://rubygems.org/gems/skill_embed) | 0.2.0 | Yudai Takada | MIT | Adds a skill subcommand to your Ruby command. It installs, updates, checks and… |
+| 2026-12-24 08:02:54 | [devise-poppy](https://rubygems.org/gems/devise-poppy) | 0.1.0 | Switchfrog | MIT | Serve /.well-known/poppy.json and OAuth protected resource metadata for the Per… |
 
 ## Data source
 
