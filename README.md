@@ -9,25 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-24 11:20 UTC
+## Latest list — 2026-12-24 12:19 UTC
 
-New gems created between 2026-12-24 10:22 UTC and 2026-12-24 11:20 UTC.
+New gems created between 2026-12-24 11:20 UTC and 2026-12-24 12:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-24T11-20-05-810843Z.csv)
+[Full CSV](data/new-gems-2026-12-24T12-19-37-521676Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-24 10:25:40 | [useshoal](https://rubygems.org/gems/useshoal) | 0.3.4 | KloudLite Labs | MIT | Give each of your AI agents its own computer: the Ruby SDK for Shoal. |
-| 2026-12-24 10:27:03 | [awsma_rails](https://rubygems.org/gems/awsma_rails) | 9.9.12 | awsma_rails-maintainers | MIT | AwsmaRails provides a small native helper for mobile analytics custom events in… |
-| 2026-12-24 10:27:04 | [newrelic_nsq_plugin](https://rubygems.org/gems/newrelic_nsq_plugin) | 9.9.12 | newrelic_nsq_plugin-maintaine… | MIT | Exposes NSQ topic and channel statistics to NewRelic. |
-| 2026-12-24 10:27:56 | [postilon](https://rubygems.org/gems/postilon) | 1.1.0 | Kulina Pte. Ltd. | MIT | Ruby SDK for the Postilon transactional email API |
-| 2026-12-24 10:36:44 | [aisaascompass_erp_pos_tco](https://rubygems.org/gems/aisaascompass_erp_pos_tco) | 1.0.0 | Artem Varganich (AI SaaS Comp… | MIT | Open-source Ruby library and empirical 2026 pricing dataset for calculating 36-… |
-| 2026-12-24 10:43:24 | [rbmujocogym_ai](https://rubygems.org/gems/rbmujocogym_ai) | 1.0.3 | Łukasz Fuszara | GPL-3.0-only; MIT; Apache-2.0 | Fetch, Shadow Hand, Adroit Hand, Franka Kitchen, labirynty i MaMuJoCo z interfe… |
-| 2026-12-24 10:47:49 | [glm5_cost_meter](https://rubygems.org/gems/glm5_cost_meter) | 0.1.0 | GLM 5 Independent Tools | MIT | A zero-dependency Ruby CLI and library for estimating GLM 5.3 Pricing public AP… |
-| 2026-12-24 10:49:46 | [likert_reliability](https://rubygems.org/gems/likert_reliability) | 1.0.0 | The Academic Papers UK | MIT | Calculates Cronbach's alpha, item-rest correlations and alpha if an item is del… |
-| 2026-12-24 10:50:11 | [rubocop-rails-cqrs](https://rubygems.org/gems/rubocop-rails-cqrs) | 0.1.0 | se4weed | MIT | Flags explicit transactions and direct access to multiple models in Rails contr… |
-| 2026-12-24 10:51:06 | [imgframe_spec](https://rubygems.org/gems/imgframe_spec) | 0.1.0 | Vogoo Independent Tools | MIT | A zero-dependency Ruby CLI and library built for Vogoo creative pipelines: calc… |
-| 2026-12-24 10:52:49 | [rubric_gate_cli](https://rubygems.org/gems/rubric_gate_cli) | 0.1.0 | Jev AI Independent Tools | MIT | A zero-dependency Ruby CLI and library for structured evaluation pipelines (htt… |
+| 2026-12-24 11:24:07 | [geocodingapi](https://rubygems.org/gems/geocodingapi) | 0.1.0 | Abi Pal | MIT | Zero-dependency Ruby SDK for GeocodingAPI.dev v1 REST endpoints across 250+ cou… |
+| 2026-12-24 11:26:46 | [tencentcloud-sdk-adp](https://rubygems.org/gems/tencentcloud-sdk-adp) | 3.0.1407 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-24 11:45:19 | [fromhere](https://rubygems.org/gems/fromhere) | 0.1.0 | Rukesh Khatri | MIT | Reads the employer's own job post and the required questions of its application… |
+| 2026-12-24 11:45:58 | [rack-attack-honeypot](https://rubygems.org/gems/rack-attack-honeypot) | 0.1.0 | Rustam Sharshenov | MIT | A thin Rack::Attack add-on serving static PHP-stack trap pages on GET/HEAD and… |
+| 2026-12-24 12:05:05 | [queneau](https://rubygems.org/gems/queneau) | 0.1.0 | Queneau contributors | MIT | Verify RuboCop corrections with MRI and Prism for files, stdin and Git branches |
 
 ## Data source
 

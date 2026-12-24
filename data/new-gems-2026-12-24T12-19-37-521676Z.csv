@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T11:24:07.895Z,geocodingapi,0.1.0,81,Abi Pal,MIT,"Zero-dependency Ruby SDK for GeocodingAPI.dev v1 REST endpoints across 250+ countries, returning structured address components, calibrated confidence (0..1), and match_quality ('primary' vs 'coarse_fallback')."
+2026-12-24T11:26:46.256Z,tencentcloud-sdk-adp,3.0.1407,82,Tencent Cloud,Apache-2.0,"Tencent Cloud Ruby SDK is the official software development kit, which allows Ruby developers to write software that makes use of Tencent Cloud service ADP."
+2026-12-24T11:45:19.322Z,fromhere,0.1.0,79,Rukesh Khatri,MIT,"Reads the employer's own job post and the required questions of its application form, and answers yes, no or maybe for the country you live in, with the lines that say so. Works with Ashby, BambooHR, Greenhouse, Lever, Recruitee, Rippling, SmartRecruiters, Workable and most other job pages."
+2026-12-24T11:45:58.083Z,rack-attack-honeypot,0.1.0,76,Rustam Sharshenov,MIT,A thin Rack::Attack add-on serving static PHP-stack trap pages on GET/HEAD and exposing predicates for banning scanner interactions without capturing credentials.
+2026-12-24T12:05:05.046Z,queneau,0.1.0,43,Queneau contributors,MIT,"Verify RuboCop corrections with MRI and Prism for files, stdin and Git branches"
