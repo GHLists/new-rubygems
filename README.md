@@ -9,21 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-23 23:22 UTC
+## Latest list — 2026-12-24 01:20 UTC
 
-New gems created between 2026-12-23 22:19 UTC and 2026-12-23 23:22 UTC.
+New gems created between 2026-12-24 00:19 UTC and 2026-12-24 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-23T23-22-49-415253Z.csv)
+[Full CSV](data/new-gems-2026-12-24T01-20-40-077958Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-23 23:07:57 | [braillify](https://rubygems.org/gems/braillify) | 0.4.0 | JeongMin Oh | Apache-2.0 | 한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다. |
-| 2026-12-23 23:07:57 | [braillify](https://rubygems.org/gems/braillify) | 0.4.0 | JeongMin Oh | Apache-2.0 | 한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다. |
-| 2026-12-23 23:07:57 | [braillify](https://rubygems.org/gems/braillify) | 0.4.0 | JeongMin Oh | Apache-2.0 | 한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다. |
-| 2026-12-23 23:07:57 | [braillify](https://rubygems.org/gems/braillify) | 0.4.0 | JeongMin Oh | Apache-2.0 | 한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다. |
-| 2026-12-23 23:07:57 | [braillify](https://rubygems.org/gems/braillify) | 0.4.0 | JeongMin Oh | Apache-2.0 | 한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다. |
-| 2026-12-23 23:07:57 | [braillify](https://rubygems.org/gems/braillify) | 0.4.0 | JeongMin Oh | Apache-2.0 | 한국어 텍스트를 한국 점자(2024 개정 한국 점자 규정)로 변환하는 라이브러리. Rust 네이티브 확장으로 동작한다. |
-| 2026-12-23 23:17:19 | [stablecoin-hot-submit](https://rubygems.org/gems/stablecoin-hot-submit) | 0.1.0 | stablecoin.hot | MIT | Ruby SDK for POST https://stablecoin.hot/api/v1/submit. No browser or Turnstile… |
+| 2026-12-24 01:16:44 | [nene_lunar_phases_spec](https://rubygems.org/gems/nene_lunar_phases_spec) | 0.1.0 | tengbot | MIT | MIT reference spec for the free, browser-based Interactive Moon Phases Simulato… |
 
 ## Data source
 
