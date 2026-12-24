@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-24T19:57:04.694Z,wt-sync,0.3.1,76,ichelema,MIT,"wt extends git worktree: it keeps files that Git does not track, such as CLAUDE.md, handoff.md and memory/, in sync between the main checkout and its worktrees, using Unison."
