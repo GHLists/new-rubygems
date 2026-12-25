@@ -9,19 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 22:21 UTC
+## Latest list — 2026-12-25 23:22 UTC
 
-New gems created between 2026-12-25 21:19 UTC and 2026-12-25 22:21 UTC.
+New gems created between 2026-12-25 22:21 UTC and 2026-12-25 23:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-25T22-21-08-581907Z.csv)
+[Full CSV](data/new-gems-2026-12-25T23-22-00-031709Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-25 21:25:36 | [payzu-onboarding](https://rubygems.org/gems/payzu-onboarding) | 0.4.0 | PayZu | MIT | Propostas, jornada por link ou embutida e callbacks da API de abertura de conta… |
-| 2026-12-25 21:34:35 | [payzu-exchange](https://rubygems.org/gems/payzu-exchange) | 0.1.0 | PayZu | MIT | SDK oficial Ruby da API PayZu Câmbio: compra de USDT, carteiras, retiradas, sal… |
-| 2026-12-25 21:34:35 | [payzu-gateway](https://rubygems.org/gems/payzu-gateway) | 0.1.0 | PayZu | MIT | SDK oficial Ruby da API PayZu Gateway: faturas, assinaturas, planos, clientes,… |
-| 2026-12-25 21:34:38 | [payzu-hub](https://rubygems.org/gems/payzu-hub) | 0.1.0 | PayZu | MIT | SDK oficial Ruby da API PayZu Conta Hub: cobranças e saques Pix, chaves, transf… |
-| 2026-12-25 22:09:47 | [sesam](https://rubygems.org/gems/sesam) | 0.4.0 | Stéphane D'Alu | MIT | Who may use a small Rack application and how they prove it: passwords kept as s… |
+| 2026-12-25 22:53:20 | [payzucell](https://rubygems.org/gems/payzucell) | 0.1.0 | PayzuCell | MIT | SDK oficial Ruby da API PayzuCell: planos, linhas, eSIM, portabilidade, cobranç… |
 
 ## Data source
 
