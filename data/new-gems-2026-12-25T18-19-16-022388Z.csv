@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T17:21:08.822Z,mertz,0.1.0,92,Brandon Weaver,MIT,"Makes fingered classical guitar tab from MIDI files, MusicXML scores and recordings, and arranges piano music for guitar. Also finds chords and keys, and voices and connects chords."
+2026-12-25T17:55:42.553Z,errorwatch,1.0.0,69,Rahul,MIT,"Capture and group Rails errors in a mountable, database-backed dashboard."
