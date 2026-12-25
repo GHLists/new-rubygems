@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T13:39:55.447Z,jekyll-arteontools,1.0.0,71,ArteonTools,MIT,"Adds the arteontool Liquid tag, which puts one of more than 300 free tools from arteontools.com on a page: unit converters, a px to rem calculator, a color contrast checker, a word counter and more, in up to 18 languages."
+2026-12-25T14:09:00.065Z,aethor-docs-engine,0.1.0,2,Aethor Framework,Apache-2.0,"A mountable Rails engine for the API reference page: Scalar or RapiDoc as the viewer, the OpenAPI documents from files or any source, the Aethor brand from aethor-design-system, and a static export for hosts without an app. Nothing is loaded from another host."
