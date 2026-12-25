@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T19:50:12.605Z,box3d_bindings,0.1.0,69,Max Hatfull,MIT,A native extension exposing the raw Box3D C API to Ruby
