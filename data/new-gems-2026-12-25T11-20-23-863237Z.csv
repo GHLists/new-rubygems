@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T10:31:15.093Z,geotiff,0.1.0,90,"Mark Wilkinson, Germplasm.NET contributors",MIT,"Reads cell values from GeoTIFF files with nothing but Ruby's standard library: strips and tiles; no compression, deflate or LZW; the horizontal and floating point predictors; integer and float cells; either byte order; classic TIFF and BigTIFF. It reads only the blocks it needs, so large rasters ca…"
+2026-12-25T11:10:09.394Z,turbo-a11y,0.1.1,45,Nguyễn Văn Lộc,MIT,"Announces Turbo page changes to screen readers, moves and restores focus like a full page load, and adds a turbo_stream.announce action."
