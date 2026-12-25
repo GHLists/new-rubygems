@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T05:36:54.075Z,sitoanorma,0.1.0,82,Magazzini UFO,LicenseRef-PolyForm-Shield-1.0.0,"Adds the SitoANorma cookie banner (Garante privacy, GDPR) to Rack and Rails sites and blocks third-party scripts, iframes and pixels until consent. No dependencies, no external requests."

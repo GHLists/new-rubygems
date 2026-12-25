@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 05:22 UTC
+## Latest list — 2026-12-25 06:18 UTC
 
-New gems created between 2026-12-25 04:19 UTC and 2026-12-25 05:22 UTC.
+New gems created between 2026-12-25 05:22 UTC and 2026-12-25 06:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-25T05-22-32-807692Z.csv)
+[Full CSV](data/new-gems-2026-12-25T06-18-56-603241Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-25 04:19:16 | [rusp](https://rubygems.org/gems/rusp) | 0.0.1 | Rusp contributors | MIT | Rusp is a Rails-style full-stack web framework written in Ruby and compiled to… |
-| 2026-12-25 05:20:41 | [fido_mds](https://rubygems.org/gems/fido_mds) | 0.5.0 | nov | MIT | FIDO Metadata Service w/ Community List Fallback |
+| 2026-12-25 05:36:54 | [sitoanorma](https://rubygems.org/gems/sitoanorma) | 0.1.0 | Magazzini UFO | LicenseRef-PolyForm-Shield-1.… | Adds the SitoANorma cookie banner (Garante privacy, GDPR) to Rack and Rails sit… |
 
 ## Data source
 
