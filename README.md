@@ -9,31 +9,22 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 09:20 UTC
+## Latest list — 2026-12-25 10:20 UTC
 
-New gems created between 2026-12-25 08:20 UTC and 2026-12-25 09:20 UTC.
+New gems created between 2026-12-25 09:20 UTC and 2026-12-25 10:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-25T09-20-08-362766Z.csv)
+[Full CSV](data/new-gems-2026-12-25T10-20-23-578748Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-25 08:36:04 | [uk_property_due_diligence](https://rubygems.org/gems/uk_property_due_diligence) | 1.0.1 | UK Property Due Diligence | MIT | Comprehensive Ruby library for UK residential property due diligence across Eng… |
-| 2026-12-25 08:38:43 | [car_warning_lights_uk](https://rubygems.org/gems/car_warning_lights_uk) | 1.0.1 | CarWarningLights.co.uk | MIT | A lightweight, zero-dependency Ruby library for querying UK car warning lights… |
-| 2026-12-25 08:39:04 | [cngbunk_samruddhi](https://rubygems.org/gems/cngbunk_samruddhi) | 1.0.1 | CNGbunk.com | MIT | Comprehensive Ruby utility library for the 701 km Hindu Hrudaysamrat Balasaheb… |
-| 2026-12-25 09:08:29 | [uk_open_data](https://rubygems.org/gems/uk_open_data) | 0.1.0 | UK Open Data Directory | MIT | Offline-first Ruby utilities for UK public-sector open data: Food Standards Age… |
-| 2026-12-25 09:11:34 | [tokenizer_en](https://rubygems.org/gems/tokenizer_en) | 0.1.0 | anantone | MIT | Splits English text into words, numbers and punctuation marks, each with its po… |
-| 2026-12-25 09:13:09 | [tokenizer_fr](https://rubygems.org/gems/tokenizer_fr) | 0.1.0 | anantone | MIT | Découpe un texte français en mots, nombres et signes de ponctuation, chacun ave… |
-| 2026-12-25 09:13:24 | [textnorm_en](https://rubygems.org/gems/textnorm_en) | 0.1.0 | anantone | MIT | Normalizes English text before other NLP tools: Unicode form, spaces and apostr… |
-| 2026-12-25 09:13:39 | [textnorm_fr](https://rubygems.org/gems/textnorm_fr) | 0.1.0 | anantone | MIT | Normalise un texte français avant d’autres outils de TAL : forme Unicode, espac… |
-| 2026-12-25 09:13:53 | [stemmer_en](https://rubygems.org/gems/stemmer_en) | 0.1.0 | anantone | MIT; BSD-3-Clause | Gives the stem of an English word, following the Snowball algorithm (Porter2),… |
-| 2026-12-25 09:14:08 | [stemmer_fr](https://rubygems.org/gems/stemmer_fr) | 0.1.0 | anantone | MIT; BSD-3-Clause | Donne le radical d’un mot français, selon l’algorithme Snowball, en Ruby pur :… |
-| 2026-12-25 09:14:23 | [stopwords_en](https://rubygems.org/gems/stopwords_en) | 0.1.0 | anantone | MIT; BSD-3-Clause | Recognises and drops English stop words ("the", "of", "that", "is"…), from the… |
-| 2026-12-25 09:14:36 | [stopwords_fr](https://rubygems.org/gems/stopwords_fr) | 0.1.0 | anantone | MIT; BSD-3-Clause | Reconnaît et retire les mots vides du français (« le », « de », « que », « est… |
-| 2026-12-25 09:14:51 | [lemmatizer_en](https://rubygems.org/gems/lemmatizer_en) | 0.1.0 | anantone | MIT; WordNet | Gives the lemma of an English word, that is its dictionary form: “dogs” gives “… |
-| 2026-12-25 09:15:08 | [lemmatizer_fr](https://rubygems.org/gems/lemmatizer_fr) | 0.1.0 | anantone | MIT; CC-BY-SA-4.0 | Donne le lemme d’un mot français, c’est-à-dire sa forme de dictionnaire : « che… |
-| 2026-12-25 09:19:34 | [sentences_en](https://rubygems.org/gems/sentences_en) | 0.1.0 | anantone | MIT | Splits English text into sentences, each with its position in the text and its… |
-| 2026-12-25 09:19:47 | [sentences_fr](https://rubygems.org/gems/sentences_fr) | 0.1.0 | anantone | MIT | Découpe un texte français en phrases, chacune avec sa position dans le texte et… |
-| 2026-12-25 09:20:00 | [termfreq_en](https://rubygems.org/gems/termfreq_en) | 0.1.0 | anantone | MIT | Counts the words of an English text and gives the share of each, most frequent… |
+| 2026-12-25 09:20:16 | [termfreq_fr](https://rubygems.org/gems/termfreq_fr) | 0.1.0 | anantone | MIT | Compte les mots d’un texte français et donne la part de chacun, du plus fréquen… |
+| 2026-12-25 09:20:35 | [tagger_en](https://rubygems.org/gems/tagger_en) | 0.1.0 | anantone | MIT; CC-BY-SA-4.0 | Gives the part of speech of each word of an English sentence: in “They saw the… |
+| 2026-12-25 09:20:51 | [tagger_fr](https://rubygems.org/gems/tagger_fr) | 0.1.0 | anantone | MIT; CC-BY-SA-4.0 | Donne la catégorie grammaticale de chaque mot d’une phrase française : dans « J… |
+| 2026-12-25 09:23:44 | [nlp_tools_en](https://rubygems.org/gems/nlp_tools_en) | 0.1.0 | anantone | MIT | Installs a tokenizer, a sentence splitter, a text normalizer, a stemmer, a lemm… |
+| 2026-12-25 09:23:58 | [nlp_tools_fr](https://rubygems.org/gems/nlp_tools_fr) | 0.1.0 | anantone | MIT | Installe un tokeniseur, un découpeur de phrases, un normaliseur de texte, un ou… |
+| 2026-12-25 09:34:03 | [mailermine](https://rubygems.org/gems/mailermine) | 1.3.0 | MailerMine | MIT | Send transactional email, run campaigns, manage contacts and domains, and verif… |
+| 2026-12-25 09:50:32 | [bank_change_evidence](https://rubygems.org/gems/bank_change_evidence) | 0.1.0 | Chenghan Yang | MIT | Deterministic Ruby gate for accounts-payable bank-change requests: callback to… |
+| 2026-12-25 10:11:42 | [flac_spec_audit](https://rubygems.org/gems/flac_spec_audit) | 1.0.0 | Audio DSP Lab | MIT | Zero-dependency IETF RFC 9639 FLAC STREAMINFO & RIFF WAVE binary header auditor… |
 
 ## Data source
 
