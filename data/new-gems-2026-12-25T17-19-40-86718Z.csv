@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T16:51:00.982Z,poltavskaya_students,0.1.0,76,Анастасия Полтавская,,"Просмотр, добавление, изменение и удаление студентов в PostgreSQL через FXRuby."
+2026-12-25T17:01:51.662Z,botsms,0.1.0,53,"BotSMS, LLC",MIT,"Zero-dependency Ruby client for BotSMS (https://botsms.org): rent real US carrier SIM numbers, wake lines, and retrieve SMS verification codes."
