@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T07:53:43.81Z,rws,0.1.1,83,Ryosuke Uchida,MIT,"Gives coding agents (Claude Code, Codex, any agent with a shell) one command that runs Ruby in a persistent session per project, in a restricted Ruby::Box. Needs a CRuby built with rws's patches: the gem has the script that builds it. Experimental."
