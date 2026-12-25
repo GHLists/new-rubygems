@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 15:21 UTC
+## Latest list — 2026-12-25 16:19 UTC
 
-New gems created between 2026-12-25 14:22 UTC and 2026-12-25 15:21 UTC.
+New gems created between 2026-12-25 15:21 UTC and 2026-12-25 16:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-25T15-21-56-831318Z.csv)
+[Full CSV](data/new-gems-2026-12-25T16-19-21-38306Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-25 15:06:06 | [geotiff](https://rubygems.org/gems/geotiff) | 0.2.1 | Mark Wilkinson, Germplasm.NET… | MIT | Reads cell values from GeoTIFF files with nothing but Ruby's standard library:… |
-| 2026-12-25 15:06:36 | [fbtxt-nano](https://rubygems.org/gems/fbtxt-nano) | 0.0.1 | Gerald Bauer | Public Domain | fbtxt-nano - football.txt, the nano edition - (reference) lexer, parser & more |
+| 2026-12-25 15:32:10 | [aethor-docs-engine](https://rubygems.org/gems/aethor-docs-engine) | 0.1.1 | Aethor Framework | Apache-2.0 | A mountable Rails engine that serves the OpenAPI documents of an app or a works… |
+| 2026-12-25 15:33:06 | [eyeball](https://rubygems.org/gems/eyeball) | 0.1.0 | Rukesh Khatri | MIT | You changed a partial, a helper or a text. Which pages do you have to look at n… |
 
 ## Data source
 

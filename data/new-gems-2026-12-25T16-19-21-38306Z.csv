@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T15:32:10.238Z,aethor-docs-engine,0.1.1,115,Aethor Framework,Apache-2.0,A mountable Rails engine that serves the OpenAPI documents of an app or a workspace with the Aethor brand.
+2026-12-25T15:33:06.244Z,eyeball,0.1.0,86,Rukesh Khatri,MIT,"You changed a partial, a helper or a text. Which pages do you have to look at now? This command reads the git diff, follows the code from every route to its templates, helpers, components, texts, styles and scripts, and prints the few links that show all of it."
