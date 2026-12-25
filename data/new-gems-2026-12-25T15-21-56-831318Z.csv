@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T15:06:06.875Z,geotiff,0.2.1,59,"Mark Wilkinson, Germplasm.NET contributors",MIT,"Reads cell values from GeoTIFF files with nothing but Ruby's standard library: strips and tiles; no compression, deflate or LZW; the horizontal and floating point predictors; integer and float cells; either byte order; classic TIFF and BigTIFF. It reads only the blocks it needs, so large rasters ca…"
+2026-12-25T15:06:36.156Z,fbtxt-nano,0.0.1,43,Gerald Bauer,Public Domain,"fbtxt-nano - football.txt, the nano edition - (reference) lexer, parser & more"
