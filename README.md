@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-25 11:20 UTC
+## Latest list — 2026-12-25 13:19 UTC
 
-New gems created between 2026-12-25 10:20 UTC and 2026-12-25 11:20 UTC.
+New gems created between 2026-12-25 12:23 UTC and 2026-12-25 13:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-25T11-20-23-863237Z.csv)
+[Full CSV](data/new-gems-2026-12-25T13-19-17-808538Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-25 10:31:15 | [geotiff](https://rubygems.org/gems/geotiff) | 0.1.0 | Mark Wilkinson, Germplasm.NET… | MIT | Reads cell values from GeoTIFF files with nothing but Ruby's standard library:… |
-| 2026-12-25 11:10:09 | [turbo-a11y](https://rubygems.org/gems/turbo-a11y) | 0.1.1 | Nguyễn Văn Lộc | MIT | Announces Turbo page changes to screen readers, moves and restores focus like a… |
+| 2026-12-25 12:37:38 | [bundler-vcr-inspector](https://rubygems.org/gems/bundler-vcr-inspector) | 0.1.0 | Ndivhuwo | MIT | An offline network analyzer and dependency resolver simulator for Ruby Bundler… |
+| 2026-12-25 13:09:27 | [fido_mds](https://rubygems.org/gems/fido_mds) | 0.6.0 | nov | MIT | FIDO Metadata Service w/ Community List Fallback |
+| 2026-12-25 13:14:48 | [message_board](https://rubygems.org/gems/message_board) | 0.1.1 | David Chadderton | MIT | A mountable Rails engine that adds channels, messages, threads, and direct mess… |
 
 ## Data source
 

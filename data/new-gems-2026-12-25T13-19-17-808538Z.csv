@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T12:37:38.367Z,bundler-vcr-inspector,0.1.0,85,Ndivhuwo,MIT,"An offline network analyzer and dependency resolver simulator for Ruby Bundler real-world VCR test suites. Identifies redundant lookups, validates pairing integrity, and generates minimal air-gapped mirror manifests."
+2026-12-25T13:09:27.164Z,fido_mds,0.6.0,50,nov,MIT,FIDO Metadata Service w/ Community List Fallback
+2026-12-25T13:14:48.544Z,message_board,0.1.1,0,David Chadderton,MIT,"A mountable Rails engine that adds channels, messages, threads, and direct messages to an existing application without duplicating its authentication or user model."
