@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T00:02:10.11Z,spin-shogi,0.1.0,58,SpinShogi contributors,MIT,"Shogi boards, hands, legal moves, SFEN and USI, minishogi, fouls and jishogi. No dependencies. Compiles natively with Spinel."
+2026-12-25T00:10:04.366Z,photo_finder,0.3.0,43,Aivora Labs,MIT,"A task says what must be seen, the shape and the size; Pixabay, Openverse, Wikimedia Commons, museums, NASA and others are asked side by side, each photo is judged by its title and tags, its file is checked, and its author, licence and page are written beside it. When nothing is found, a calm gradi…"
