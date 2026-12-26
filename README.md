@@ -9,19 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 18:19 UTC
+## Latest list — 2026-12-26 19:21 UTC
 
-New gems created between 2026-12-26 17:21 UTC and 2026-12-26 18:19 UTC.
+New gems created between 2026-12-26 18:19 UTC and 2026-12-26 19:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T18-19-04-655623Z.csv)
+[Full CSV](data/new-gems-2026-12-26T19-21-29-508226Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 17:30:35 | [signup_blocklist](https://rubygems.org/gems/signup_blocklist) | 0.1.0 | Eloy Gomez | MIT | Rules of strings, arrays or callbacks to detect the sign ups of spam bots, so t… |
-| 2026-12-26 17:37:21 | [videogrid_ai](https://rubygems.org/gems/videogrid_ai) | 0.1.0 | Lyknj Harod | MIT | Independent AI video and image studio utility for Video Grid AI (https://videog… |
-| 2026-12-26 17:38:51 | [vidogrid_studio](https://rubygems.org/gems/vidogrid_studio) | 0.1.0 | Lyknj Harod | MIT | Independent studio utility for Vido Grid AI (https://vidogridai.video/), not af… |
-| 2026-12-26 17:53:27 | [xinmei_paper_cup_specs](https://rubygems.org/gems/xinmei_paper_cup_specs) | 1.4.1 | Edison Hu, Dongguan Xinmei Pa… | MIT | Verified 2026 paper cup, soup cup, and salad bowl rim-lid compatibility, 500 pc… |
-| 2026-12-26 18:02:40 | [biblioteca-de-tanna-toh](https://rubygems.org/gems/biblioteca-de-tanna-toh) | 2.0.0 | LuanGB, matheuzin | MIT | Ruby library providing ActiveRecord models backed by a bundled SQLite database… |
+| 2026-12-26 18:19:46 | [kaycue](https://rubygems.org/gems/kaycue) | 0.2.0 | The KayCue authors | Apache-2.0 | Lets an application's users query its database in Kusto Query Language (KQL) |
+| 2026-12-26 18:20:00 | [qrcode-barcode-scanner](https://rubygems.org/gems/qrcode-barcode-scanner) | 0.15.0 | QR Code AI | MIT; Apache-2.0; ISC | A QR code reader and barcode reader for photos, screenshots and uploads. Give i… |
+| 2026-12-26 18:20:00 | [qrcode-barcode-scanner](https://rubygems.org/gems/qrcode-barcode-scanner) | 0.15.0 | QR Code AI | MIT; Apache-2.0; ISC | A QR code reader and barcode reader for photos, screenshots and uploads. Give i… |
+| 2026-12-26 18:20:00 | [qrcode-barcode-scanner](https://rubygems.org/gems/qrcode-barcode-scanner) | 0.15.0 | QR Code AI | MIT; Apache-2.0; ISC | A QR code reader and barcode reader for photos, screenshots and uploads. Give i… |
+| 2026-12-26 18:20:00 | [qrcode-barcode-scanner](https://rubygems.org/gems/qrcode-barcode-scanner) | 0.15.0 | QR Code AI | MIT; Apache-2.0; ISC | A QR code reader and barcode reader for photos, screenshots and uploads. Give i… |
+| 2026-12-26 18:20:00 | [qrcode-barcode-scanner](https://rubygems.org/gems/qrcode-barcode-scanner) | 0.15.0 | QR Code AI | MIT; Apache-2.0; ISC | A QR code reader and barcode reader for photos, screenshots and uploads. Give i… |
+| 2026-12-26 18:22:07 | [delta-executor-roblox](https://rubygems.org/gems/delta-executor-roblox) | 1.0.0 | BloxGrim | MIT | Delta Executor Roblox — Windows 10/11 keyless download with a built-in script h… |
+| 2026-12-26 18:39:58 | [aidatabroker](https://rubygems.org/gems/aidatabroker) | 0.2.0 | AIData.Broker | MIT | Zero-network local readiness checker for commercial dataset owners auditing Ver… |
+| 2026-12-26 18:50:46 | [noglobe](https://rubygems.org/gems/noglobe) | 0.5.0 | noglobe | Apache-2.0 | Store files, send links that expire and administer noglobe, S3-compatible objec… |
+| 2026-12-26 19:06:15 | [dashamail-rails](https://rubygems.org/gems/dashamail-rails) | 1.0.0 | DashaMail | MIT | DashaMail REST API v2 client and native Action Mailer delivery method for Ruby… |
 
 ## Data source
 
