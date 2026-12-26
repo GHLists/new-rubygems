@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T02:41:33.71Z,mertz,0.3.0,85,Brandon Weaver,MIT,"Makes classical guitar tab, with fingerings, from MIDI files, MusicXML scores and recordings, and arranges piano music for guitar. Also finds chords and keys, and voices and connects chords."
+2026-12-26T02:57:21.756Z,agentmailer,0.1.0,64,Aadi Labs,MIT,The AgentMailer Ruby library provides convenient access to the AgentMailer API from Ruby.
+2026-12-26T03:04:46.666Z,barcodes-gg,0.1.0,57,Barcodes.gg,MIT,"Client for the Barcodes.gg API. It finds the sneaker or streetwear item, the style code and the size for a UPC, EAN or GTIN, the resale prices per size on StockX, Alias (GOAT) and other marketplaces, and the sold prices of any product on 16 eBay sites. The check digit and GTIN functions work offlin…"
