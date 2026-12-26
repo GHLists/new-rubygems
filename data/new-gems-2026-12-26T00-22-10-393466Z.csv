@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-25T23:32:55.414Z,payzu-hub,0.1.1,101,PayZu,MIT,"SDK oficial Ruby da API PayZu Conta Hub: cobranças e saques Pix, chaves, transferências, extrato, infrações e webhooks."
+2026-12-25T23:32:57.087Z,payzu-gateway,0.1.1,139,PayZu,MIT,"SDK oficial Ruby da API PayZu Gateway: faturas, assinaturas, planos, clientes, cartões, links de pagamento, contestações e webhooks."
+2026-12-26T00:14:05.643Z,diacritice-ro,1.0.0,7459,Andrei D,MIT,Utilitare pentru textul romanesc - normalizarea diacriticelor si conversia in ASCII.
