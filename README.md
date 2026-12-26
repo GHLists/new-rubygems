@@ -9,21 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 15:20 UTC
+## Latest list — 2026-12-26 16:20 UTC
 
-New gems created between 2026-12-26 14:20 UTC and 2026-12-26 15:20 UTC.
+New gems created between 2026-12-26 15:20 UTC and 2026-12-26 16:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T15-20-45-342204Z.csv)
+[Full CSV](data/new-gems-2026-12-26T16-20-11-43787Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
-| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
-| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
-| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
-| 2026-12-26 14:56:24 | [rewindly-rails](https://rubygems.org/gems/rewindly-rails) | 0.1.0 | Shu Masuda | MIT | Automatic test hooks and configuration for using Rewindly with Rails, RSpec, an… |
-| 2026-12-26 15:01:05 | [i10](https://rubygems.org/gems/i10) | 0.1.0 | i10 | MIT | The Ruby and Rails SDK for i10 |
-| 2026-12-26 15:05:06 | [cregis-cdk-openplatform](https://rubygems.org/gems/cregis-cdk-openplatform) | 0.1.0 | Cregis | MIT | Official Ruby SDK for the Cregis Custody OpenPlatform API: request signing, HTT… |
+| 2026-12-26 15:31:49 | [paidwork-connect](https://rubygems.org/gems/paidwork-connect) | 1.0.0 | Paidwork | MIT | Paidwork Connect for Ruby servers: verify signed calls, build connect links. |
 
 ## Data source
 
