@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T01:02:30.328Z,snappy-rails,0.1.0,57,Get Snappy,MIT,"Zero-dependency Ruby gem for capturing HTML snapshots from Rails request specs, Minitest integration tests, ViewComponent, Phlex, and Capybara and sending them to the local @get-snappy/cli capture server."
