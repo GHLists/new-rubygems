@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 06:21 UTC
+## Latest list — 2026-12-26 07:19 UTC
 
-New gems created between 2026-12-26 05:20 UTC and 2026-12-26 06:21 UTC.
+New gems created between 2026-12-26 06:21 UTC and 2026-12-26 07:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T06-21-34-767372Z.csv)
+[Full CSV](data/new-gems-2026-12-26T07-19-42-487643Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 06:03:48 | [sublex](https://rubygems.org/gems/sublex) | 0.1.1 | jeanpmodev | MIT | Pure-Ruby library, CLI tool, and static world map generator that turns ISO 3166… |
-| 2026-12-26 06:12:28 | [bloodshot](https://rubygems.org/gems/bloodshot) | 0.1.1 | Spaceghost |  | A standalone Ruby scene compiler for Bloodshot. Write timed shots, animated typ… |
+| 2026-12-26 06:38:29 | [spin-turbo](https://rubygems.org/gems/spin-turbo) | 0.1.0 | SpinTurbo contributors | MIT | Purpose-scoped signed stream names, Turbo Stream broadcasts, form responses, or… |
+| 2026-12-26 06:42:00 | [todayaimail](https://rubygems.org/gems/todayaimail) | 0.1.0 | Yuurisan | AGPL-3.0-or-later | A thin standard library client for a running TodayAI Mail server. It speaks the… |
+| 2026-12-26 07:11:38 | [sqs_bulk_consumer](https://rubygems.org/gems/sqs_bulk_consumer) | 0.1.1 | Yuhei Okazaki | MIT | Collects hundreds of messages from an SQS standard queue and hands them to one… |
 
 ## Data source
 

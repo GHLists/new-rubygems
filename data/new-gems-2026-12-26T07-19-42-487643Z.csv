@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T06:38:29.399Z,spin-turbo,0.1.0,82,SpinTurbo contributors,MIT,"Purpose-scoped signed stream names, Turbo Stream broadcasts, form responses, origin-checked Action Cable connections, and compiled-in Turbo assets for Spin Road. Runs on CRuby and compiles natively with Spinel."
+2026-12-26T06:42:00.841Z,todayaimail,0.1.0,87,Yuurisan,AGPL-3.0-or-later,"A thin standard library client for a running TodayAI Mail server. It speaks the server API with your api key attached and hands back plain hashes exactly as the server sends them, including the otp and urls extracted from every message."
+2026-12-26T07:11:38.353Z,sqs_bulk_consumer,0.1.1,35,Yuhei Okazaki,MIT,Collects hundreds of messages from an SQS standard queue and hands them to one handler call
