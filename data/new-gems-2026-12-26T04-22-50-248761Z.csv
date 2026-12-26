@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T03:54:27.528Z,sqs_bulk_consumer,0.1.0,0,Yuhei Okazaki,MIT,Collects hundreds of messages from an SQS standard queue and hands them to one handler call
