@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T12:19:30.884Z,spin-cast,0.1.1,98,SpinCast contributors,MIT,"Broadcasts live updates from separate job workers, across Puma workers, and across servers sharing a PostgreSQL database using Spinoff and Road.broadcast. Runs on CRuby and compiles natively with Spinel."
+2026-12-26T12:25:01.97Z,arabic-match,0.7.1,91,Saad Alshamrani,MIT,"Match Arabic text whatever way it was written: hamza, diacritics, spelling mistakes, the wrong keyboard layout, and names in Latin letters."
+2026-12-26T12:52:22.052Z,sesam,0.7.0,93,Stéphane D'Alu,MIT,"Who may use a small Rack application and how they prove it: passwords kept as scrypt hashes, sessions as signed cookies holding no secret, the caller behind trusted proxies read from the Forwarded header, and failures counted over a window."
+2026-12-26T12:59:29.73Z,citri-server,0.1.8,89,citri-server contributors,MIT,"The citri entry gem: a control daemon, a Rack middleware that observes a Citri engine (citri >= 0.1.4) and serves /metrics JSON, an SSE stream, and a static monitoring dashboard."
