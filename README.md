@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 01:21 UTC
+## Latest list — 2026-12-26 02:21 UTC
 
-New gems created between 2026-12-26 00:22 UTC and 2026-12-26 01:21 UTC.
+New gems created between 2026-12-26 01:21 UTC and 2026-12-26 02:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T01-21-49-625493Z.csv)
+[Full CSV](data/new-gems-2026-12-26T02-21-55-352458Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 01:02:30 | [snappy-rails](https://rubygems.org/gems/snappy-rails) | 0.1.0 | Get Snappy | MIT | Zero-dependency Ruby gem for capturing HTML snapshots from Rails request specs,… |
+| 2026-12-26 01:29:45 | [sesam](https://rubygems.org/gems/sesam) | 0.5.0 | Stéphane D'Alu | MIT | Who may use a small Rack application and how they prove it: passwords kept as s… |
+| 2026-12-26 02:00:02 | [incrementally](https://rubygems.org/gems/incrementally) | 0.1.0 | Josh |  | Change a Ruby method in development without reloading your entire Rails app |
 
 ## Data source
 
