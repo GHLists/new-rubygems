@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T22:44:30.276Z,hadirchat,0.1.1,184,Hadir Chat,MIT,"Commerce and messaging for Hadir Chat: signing, safe retries with the same Idempotency-Key, webhook verification."
