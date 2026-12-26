@@ -9,18 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 17:21 UTC
+## Latest list — 2026-12-26 18:19 UTC
 
-New gems created between 2026-12-26 16:20 UTC and 2026-12-26 17:21 UTC.
+New gems created between 2026-12-26 17:21 UTC and 2026-12-26 18:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T17-21-05-816911Z.csv)
+[Full CSV](data/new-gems-2026-12-26T18-19-04-655623Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 16:47:48 | [colostrum_trial_design](https://rubygems.org/gems/colostrum_trial_design) | 1.0.0 | BIOMIXA | MIT | Offline dataset of 86 randomized human trials of bovine colostrum (PubMed, 1983… |
-| 2026-12-26 17:04:31 | [fastlane-plugin-color_contrast](https://rubygems.org/gems/fastlane-plugin-color_contrast) | 1.0.0 | ArteonTools | MIT | A fastlane action that reads named colors from an Xcode asset catalog or from A… |
-| 2026-12-26 17:05:31 | [clock_ahead](https://rubygems.org/gems/clock_ahead) | 0.1.0 | Vikash Agarwal | MIT | Some tests have a date in them and start to fail when that day comes, with no c… |
-| 2026-12-26 17:06:47 | [spin-kick](https://rubygems.org/gems/spin-kick) | 0.1.0 | SpinKick contributors | MIT | At-least-once Redis job queue using atomic Lua scripts, active lease tracking,… |
+| 2026-12-26 17:30:35 | [signup_blocklist](https://rubygems.org/gems/signup_blocklist) | 0.1.0 | Eloy Gomez | MIT | Rules of strings, arrays or callbacks to detect the sign ups of spam bots, so t… |
+| 2026-12-26 17:37:21 | [videogrid_ai](https://rubygems.org/gems/videogrid_ai) | 0.1.0 | Lyknj Harod | MIT | Independent AI video and image studio utility for Video Grid AI (https://videog… |
+| 2026-12-26 17:38:51 | [vidogrid_studio](https://rubygems.org/gems/vidogrid_studio) | 0.1.0 | Lyknj Harod | MIT | Independent studio utility for Vido Grid AI (https://vidogridai.video/), not af… |
+| 2026-12-26 17:53:27 | [xinmei_paper_cup_specs](https://rubygems.org/gems/xinmei_paper_cup_specs) | 1.4.1 | Edison Hu, Dongguan Xinmei Pa… | MIT | Verified 2026 paper cup, soup cup, and salad bowl rim-lid compatibility, 500 pc… |
+| 2026-12-26 18:02:40 | [biblioteca-de-tanna-toh](https://rubygems.org/gems/biblioteca-de-tanna-toh) | 2.0.0 | LuanGB, matheuzin | MIT | Ruby library providing ActiveRecord models backed by a bundled SQLite database… |
 
 ## Data source
 
