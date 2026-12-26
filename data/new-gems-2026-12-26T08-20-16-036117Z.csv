@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T07:28:33.631Z,strength_standards,1.0.0,78,DOTS Calculator,MIT,"Classify Squat, Bench Press, Deadlift, Overhead Press, and Powerlifting Total into Untrained, Novice, Intermediate, Advanced, and Elite tiers by bodyweight and sex."
+2026-12-26T07:34:35.371Z,doxa-guard,0.1.0,90,Doxa,Nonstandard,"Rack middleware (Doxa::Shield) that refuses attacks before they reach a Ruby app: rate limits, address blocks, bot and behaviour rules. It guards the whole site, lets requests through when it fails itself, and with an app key takes its rules and attack patterns from Doxa. Standard library only."
+2026-12-26T07:39:44.462Z,spin-cast,0.1.0,76,SpinCast contributors,MIT,"Broadcasts live updates from separate job workers, across Puma workers, and across servers sharing a PostgreSQL database using Spinoff and Road.broadcast. Runs on CRuby and compiles natively with Spinel."
+2026-12-26T07:40:29.115Z,spin-turbo,0.2.0,92,SpinTurbo contributors,MIT,"Purpose-scoped signed stream names, Turbo Stream broadcasts, form responses, origin-checked Action Cable connections, and compiled-in Turbo assets for Spin Road. Runs on CRuby and compiles natively with Spinel."
+2026-12-26T08:16:50.083Z,parinfinity,0.1.0,0,PAR Infinity,MIT,Ruby SDK for the PAR Infinity CPaaS API
