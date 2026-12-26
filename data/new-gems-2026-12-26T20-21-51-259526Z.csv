@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T19:36:20.686Z,citri-server,0.1.9,100,citri-server contributors,MIT,"The citri entry gem: a control daemon, a Rack middleware that observes a Citri engine (citri >= 0.1.4) and serves /metrics JSON, an SSE stream, and a static monitoring dashboard."
