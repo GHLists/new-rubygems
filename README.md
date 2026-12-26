@@ -9,19 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 09:19 UTC
+## Latest list — 2026-12-26 10:18 UTC
 
-New gems created between 2026-12-26 08:20 UTC and 2026-12-26 09:19 UTC.
+New gems created between 2026-12-26 09:19 UTC and 2026-12-26 10:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T09-19-15-251278Z.csv)
+[Full CSV](data/new-gems-2026-12-26T10-18-57-407876Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 08:27:41 | [musevideo2_timeline](https://rubygems.org/gems/musevideo2_timeline) | 0.1.0 | Yard Vicc | MIT | Lightweight Ruby utilities for validating 4-30s 720p 24fps AI video generation… |
-| 2026-12-26 08:28:19 | [everygenai_studio](https://rubygems.org/gems/everygenai_studio) | 0.1.0 | Lyknj Harod | MIT | Lightweight utility library for validating aspect ratios, reference image count… |
-| 2026-12-26 08:28:21 | [forgegfx_safezone](https://rubygems.org/gems/forgegfx_safezone) | 0.1.0 | Lyknj Harod | MIT | Resolution preset definitions, asymmetric mobile UI badge safe-zone checks, and… |
-| 2026-12-26 08:28:23 | [forgegui_presets](https://rubygems.org/gems/forgegui_presets) | 0.1.0 | Lyknj Harod | MIT | Normalized coordinate resolvers and genre visual style tokens (Obby, Simulator,… |
-| 2026-12-26 08:49:31 | [marsaa](https://rubygems.org/gems/marsaa) | 0.10.0 | Marsaa | MIT | Sign in with a CLI token, list projects, deploy and follow the build log, and r… |
+| 2026-12-26 09:19:18 | [quill_delta](https://rubygems.org/gems/quill_delta) | 0.1.0 | Abdul Moueed Alvi | MIT; BSD-3-Clause; Apache-2.0 | A Ruby port of quill-delta, the library Quill editors use for documents and cha… |
+| 2026-12-26 09:29:01 | [kaycue](https://rubygems.org/gems/kaycue) | 0.1.0 | The KayCue authors | Apache-2.0 | Lets an application's users query its database in Kusto Query Language (KQL) |
+| 2026-12-26 09:47:15 | [sesam](https://rubygems.org/gems/sesam) | 0.6.0 | Stéphane D'Alu | MIT | Who may use a small Rack application and how they prove it: passwords kept as s… |
+| 2026-12-26 09:51:47 | [obentou](https://rubygems.org/gems/obentou) | 0.3.0 | Kaíque Kandy Koga | BSD-3-Clause | A terminal emulator for macOS, Linux and BSD, configured and scripted in Ruby.… |
+| 2026-12-26 09:58:27 | [microphone](https://rubygems.org/gems/microphone) | 0.1.0 | Kevin Melchert | MIT | A small Ruby wrapper around ffmpeg's avfoundation input for listing microphones… |
 
 ## Data source
 
