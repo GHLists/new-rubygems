@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T14:53:21.217Z,rewindly,0.1.0,35,Shu Masuda,MIT,"Rewindly tracks table modifications during tests and cleans them up automatically, providing clean-state testing without transactions or manual cleanup."
+2026-12-26T14:53:21.217Z,rewindly,0.1.0,35,Shu Masuda,MIT,"Rewindly tracks table modifications during tests and cleans them up automatically, providing clean-state testing without transactions or manual cleanup."
+2026-12-26T14:53:21.217Z,rewindly,0.1.0,35,Shu Masuda,MIT,"Rewindly tracks table modifications during tests and cleans them up automatically, providing clean-state testing without transactions or manual cleanup."
+2026-12-26T14:53:21.217Z,rewindly,0.1.0,35,Shu Masuda,MIT,"Rewindly tracks table modifications during tests and cleans them up automatically, providing clean-state testing without transactions or manual cleanup."
+2026-12-26T14:56:24.876Z,rewindly-rails,0.1.0,69,Shu Masuda,MIT,"Automatic test hooks and configuration for using Rewindly with Rails, RSpec, and Minitest."
+2026-12-26T15:01:05.859Z,i10,0.1.0,57,i10,MIT,The Ruby and Rails SDK for i10
+2026-12-26T15:05:06.78Z,cregis-cdk-openplatform,0.1.0,52,Cregis,MIT,"Official Ruby SDK for the Cregis Custody OpenPlatform API: request signing, HTTP client, error mapping, callback verification and all third-party business endpoints."

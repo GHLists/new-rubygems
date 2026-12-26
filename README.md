@@ -9,17 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 14:20 UTC
+## Latest list — 2026-12-26 15:20 UTC
 
-New gems created between 2026-12-26 13:19 UTC and 2026-12-26 14:20 UTC.
+New gems created between 2026-12-26 14:20 UTC and 2026-12-26 15:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T14-20-56-681372Z.csv)
+[Full CSV](data/new-gems-2026-12-26T15-20-45-342204Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 13:51:05 | [shortify-sdk](https://rubygems.org/gems/shortify-sdk) | 0.1.0 | Shortify | Apache-2.0 | Shortify v1 server client for Ruby |
-| 2026-12-26 14:03:55 | [aidatabroker](https://rubygems.org/gems/aidatabroker) | 0.1.0 | AIData.Broker | MIT | Zero-network local readiness checker for enterprise dataset owners auditing Zen… |
-| 2026-12-26 14:05:08 | [noglobe](https://rubygems.org/gems/noglobe) | 0.4.0 | noglobe | Apache-2.0 | Buckets, users, access keys, policies, replication and the cluster of noglobe,… |
+| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
+| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
+| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
+| 2026-12-26 14:53:21 | [rewindly](https://rubygems.org/gems/rewindly) | 0.1.0 | Shu Masuda | MIT | Rewindly tracks table modifications during tests and cleans them up automatical… |
+| 2026-12-26 14:56:24 | [rewindly-rails](https://rubygems.org/gems/rewindly-rails) | 0.1.0 | Shu Masuda | MIT | Automatic test hooks and configuration for using Rewindly with Rails, RSpec, an… |
+| 2026-12-26 15:01:05 | [i10](https://rubygems.org/gems/i10) | 0.1.0 | i10 | MIT | The Ruby and Rails SDK for i10 |
+| 2026-12-26 15:05:06 | [cregis-cdk-openplatform](https://rubygems.org/gems/cregis-cdk-openplatform) | 0.1.0 | Cregis | MIT | Official Ruby SDK for the Cregis Custody OpenPlatform API: request signing, HTT… |
 
 ## Data source
 
