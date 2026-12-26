@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T06:03:48.505Z,sublex,0.1.1,55,jeanpmodev,MIT,"Pure-Ruby library, CLI tool, and static world map generator that turns ISO 3166-2 subdivision codes into dictionary words, JSON datasets, and SVG cards."
+2026-12-26T06:12:28.916Z,bloodshot,0.1.1,24,Spaceghost,,"A standalone Ruby scene compiler for Bloodshot. Write timed shots, animated typography, geometry and video layers in Ruby and emit a native Blood program."

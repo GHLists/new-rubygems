@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 04:22 UTC
+## Latest list — 2026-12-26 06:21 UTC
 
-New gems created between 2026-12-26 03:22 UTC and 2026-12-26 04:22 UTC.
+New gems created between 2026-12-26 05:20 UTC and 2026-12-26 06:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T04-22-50-248761Z.csv)
+[Full CSV](data/new-gems-2026-12-26T06-21-34-767372Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 03:54:27 | [sqs_bulk_consumer](https://rubygems.org/gems/sqs_bulk_consumer) | 0.1.0 | Yuhei Okazaki | MIT | Collects hundreds of messages from an SQS standard queue and hands them to one… |
+| 2026-12-26 06:03:48 | [sublex](https://rubygems.org/gems/sublex) | 0.1.1 | jeanpmodev | MIT | Pure-Ruby library, CLI tool, and static world map generator that turns ISO 3166… |
+| 2026-12-26 06:12:28 | [bloodshot](https://rubygems.org/gems/bloodshot) | 0.1.1 | Spaceghost |  | A standalone Ruby scene compiler for Bloodshot. Write timed shots, animated typ… |
 
 ## Data source
 
