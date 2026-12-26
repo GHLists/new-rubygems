@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 16:20 UTC
+## Latest list — 2026-12-26 17:21 UTC
 
-New gems created between 2026-12-26 15:20 UTC and 2026-12-26 16:20 UTC.
+New gems created between 2026-12-26 16:20 UTC and 2026-12-26 17:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T16-20-11-43787Z.csv)
+[Full CSV](data/new-gems-2026-12-26T17-21-05-816911Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 15:31:49 | [paidwork-connect](https://rubygems.org/gems/paidwork-connect) | 1.0.0 | Paidwork | MIT | Paidwork Connect for Ruby servers: verify signed calls, build connect links. |
+| 2026-12-26 16:47:48 | [colostrum_trial_design](https://rubygems.org/gems/colostrum_trial_design) | 1.0.0 | BIOMIXA | MIT | Offline dataset of 86 randomized human trials of bovine colostrum (PubMed, 1983… |
+| 2026-12-26 17:04:31 | [fastlane-plugin-color_contrast](https://rubygems.org/gems/fastlane-plugin-color_contrast) | 1.0.0 | ArteonTools | MIT | A fastlane action that reads named colors from an Xcode asset catalog or from A… |
+| 2026-12-26 17:05:31 | [clock_ahead](https://rubygems.org/gems/clock_ahead) | 0.1.0 | Vikash Agarwal | MIT | Some tests have a date in them and start to fail when that day comes, with no c… |
+| 2026-12-26 17:06:47 | [spin-kick](https://rubygems.org/gems/spin-kick) | 0.1.0 | SpinKick contributors | MIT | At-least-once Redis job queue using atomic Lua scripts, active lease tracking,… |
 
 ## Data source
 
