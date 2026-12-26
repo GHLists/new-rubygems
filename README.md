@@ -9,18 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 13:19 UTC
+## Latest list — 2026-12-26 14:20 UTC
 
-New gems created between 2026-12-26 12:18 UTC and 2026-12-26 13:19 UTC.
+New gems created between 2026-12-26 13:19 UTC and 2026-12-26 14:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T13-19-11-407708Z.csv)
+[Full CSV](data/new-gems-2026-12-26T14-20-56-681372Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 12:19:30 | [spin-cast](https://rubygems.org/gems/spin-cast) | 0.1.1 | SpinCast contributors | MIT | Broadcasts live updates from separate job workers, across Puma workers, and acr… |
-| 2026-12-26 12:25:01 | [arabic-match](https://rubygems.org/gems/arabic-match) | 0.7.1 | Saad Alshamrani | MIT | Match Arabic text whatever way it was written: hamza, diacritics, spelling mist… |
-| 2026-12-26 12:52:22 | [sesam](https://rubygems.org/gems/sesam) | 0.7.0 | Stéphane D'Alu | MIT | Who may use a small Rack application and how they prove it: passwords kept as s… |
-| 2026-12-26 12:59:29 | [citri-server](https://rubygems.org/gems/citri-server) | 0.1.8 | citri-server contributors | MIT | The citri entry gem: a control daemon, a Rack middleware that observes a Citri… |
+| 2026-12-26 13:51:05 | [shortify-sdk](https://rubygems.org/gems/shortify-sdk) | 0.1.0 | Shortify | Apache-2.0 | Shortify v1 server client for Ruby |
+| 2026-12-26 14:03:55 | [aidatabroker](https://rubygems.org/gems/aidatabroker) | 0.1.0 | AIData.Broker | MIT | Zero-network local readiness checker for enterprise dataset owners auditing Zen… |
+| 2026-12-26 14:05:08 | [noglobe](https://rubygems.org/gems/noglobe) | 0.4.0 | noglobe | Apache-2.0 | Buckets, users, access keys, policies, replication and the cluster of noglobe,… |
 
 ## Data source
 

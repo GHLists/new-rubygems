@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-26T13:51:05.283Z,shortify-sdk,0.1.0,69,Shortify,Apache-2.0,Shortify v1 server client for Ruby
+2026-12-26T14:03:55.313Z,aidatabroker,0.1.0,53,AIData.Broker,MIT,"Zero-network local readiness checker for enterprise dataset owners auditing Zendesk, Intercom, Freshdesk, Jira, CRM, CAD, BIM and PCB archives for PII, API secrets, PCI, HIPAA PHI, ITAR/EAR export controls and cross-system linkage before commercial AI licensing on AIData.Broker."
+2026-12-26T14:05:08.393Z,noglobe,0.4.0,50,noglobe,Apache-2.0,"Buckets, users, access keys, policies, replication and the cluster of noglobe, S3-compatible object storage for your own servers."
