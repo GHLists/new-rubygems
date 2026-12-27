@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T12:23:21.83Z,conveyance,0.2.7,44,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T12:23:21.83Z,conveyance,0.2.7,44,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T12:23:21.83Z,conveyance,0.2.7,44,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T12:23:21.83Z,conveyance,0.2.7,44,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T12:34:50.935Z,page_cache,1.0.0,80,Julik Tarkhanov,MIT,"Wraps a readable IO (a remote one, for instance) so that many small reads close together cost one read of the source. Pages are kept in memory or in an anonymous tempfile, optionally bounded with LRU eviction."
+2026-12-27T13:16:57.266Z,1lookup,0.1.0,17,1Lookup,MIT,"Official Ruby client for the 1Lookup API: phone validation, carrier and line type, HLR, caller name (CNAM), email verification, IP lookup, Do Not Call scrub, litigator check, signup check and whole lists. No other gem needed."
