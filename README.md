@@ -9,25 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 16:22 UTC
+## Latest list — 2026-12-27 17:19 UTC
 
-New gems created between 2026-12-27 15:18 UTC and 2026-12-27 16:22 UTC.
+New gems created between 2026-12-27 16:22 UTC and 2026-12-27 17:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T16-22-01-474466Z.csv)
+[Full CSV](data/new-gems-2026-12-27T17-19-06-136615Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 15:22:51 | [all-passengers-buckle-up-cheat](https://rubygems.org/gems/all-passengers-buckle-up-cheat) | 1.0.0 | All Passengers Buckle Up Trai… | MIT | All Passengers Buckle Up cheat / trainer, packaged as a Windows overlay with fi… |
-| 2026-12-27 15:31:04 | [camel_chat](https://rubygems.org/gems/camel_chat) | 0.0.0 | Florian Frank | MIT | The app provides a command-line interface (CLI) to an LLM engine, allowing user… |
-| 2026-12-27 15:31:51 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.8 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 15:31:51 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.8 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 15:31:51 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.8 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 15:31:51 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.8 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 15:43:38 | [peptide_mass](https://rubygems.org/gems/peptide_mass) | 1.0.0 | Peptide Assistant | MIT | Works out the formula, average mass, monoisotopic mass and m/z of a linear pept… |
-| 2026-12-27 15:57:48 | [coral-esim-client](https://rubygems.org/gems/coral-esim-client) | 0.1.0 | Mike Eirih | Nonstandard | OAuth, product search, order creation, status, cancellation and webhook signatu… |
-| 2026-12-27 16:21:05 | [airdna-client](https://rubygems.org/gems/airdna-client) | 0.1.0 | Guestit | Nonstandard | Search markets, compare monthly rental metrics, estimate property revenue and f… |
-| 2026-12-27 16:21:07 | [google-hotel-ads](https://rubygems.org/gems/google-hotel-ads) | 0.1.0 | Guestit | Nonstandard | Parse Google Hotel Ads queries and hint requests, and build hotel listing feeds… |
-| 2026-12-27 16:21:08 | [jev-client](https://rubygems.org/gems/jev-client) | 0.1.0 | Mike Eirih | Nonstandard | Evaluate JSON and image-based questions using the TypeSafe System One API. |
+| 2026-12-27 16:37:00 | [rails_image_annotation](https://rubygems.org/gems/rails_image_annotation) | 1.0.0 | SnapApp | Nonstandard | A form field for Rails whose pictures can be marked up. People draw arrows, box… |
+| 2026-12-27 16:56:54 | [gloo-desktop](https://rubygems.org/gems/gloo-desktop) | 1.0 | Eric Crane | MIT | Adds native desktop apps to Gloo, drawn with wxRuby3. |
+| 2026-12-27 17:16:23 | [foundry_map](https://rubygems.org/gems/foundry_map) | 0.2.0 | Neil Slater | MIT | Build a woodland encounter from a seed, a map configuration and a local artwork… |
 
 ## Data source
 

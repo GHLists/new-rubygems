@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T16:37:00.79Z,rails_image_annotation,1.0.0,73,SnapApp,Nonstandard,"A form field for Rails whose pictures can be marked up. People draw arrows, boxes, text and numbered steps on an uploaded photo or screenshot, crop it, and cover what is private. Active Storage stores the finished picture. Works with form_with, Simple Form, Active Admin, direct uploads, Turbo, Prop…"
+2026-12-27T16:56:54.266Z,gloo-desktop,1.0,62,Eric Crane,MIT,"Adds native desktop apps to Gloo, drawn with wxRuby3."
+2026-12-27T17:16:23.466Z,foundry_map,0.2.0,0,Neil Slater,MIT,"Build a woodland encounter from a seed, a map configuration and a local artwork pack. The foundry-map command and Ruby API export a WebP background, a Foundry VTT v12 Scene with walls and an optional difficult terrain overlay. The companion gem foundry_map-mixed_woodland supplies the woodland artwo…"
