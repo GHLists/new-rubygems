@@ -9,18 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 09:22 UTC
+## Latest list — 2026-12-27 11:21 UTC
 
-New gems created between 2026-12-27 08:20 UTC and 2026-12-27 09:22 UTC.
+New gems created between 2026-12-27 10:19 UTC and 2026-12-27 11:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T09-22-19-246011Z.csv)
+[Full CSV](data/new-gems-2026-12-27T11-21-26-254956Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 08:33:56 | [jekyll-theme-freshwater](https://rubygems.org/gems/jekyll-theme-freshwater) | 1.0.0 | Kuibin Lin | MIT | Freshwater theme for Jekyll. A clear home for your work, with five About page d… |
-| 2026-12-27 08:57:34 | [rubik-web](https://rubygems.org/gems/rubik-web) | 0.3.0 | Özgür Ulukır, Rubik Team | MIT | Pure-Ruby Web UI for the Rubik AI coding agent runtime built on Roda 3, Puma 8,… |
-| 2026-12-27 09:02:34 | [wardrik](https://rubygems.org/gems/wardrik) | 0.1.2 | Wardrik | Apache-2.0 | Talk to agents on a Wardrik server from Ruby and Rails: define agents, send mes… |
-| 2026-12-27 09:03:10 | [wilsontestgem9273](https://rubygems.org/gems/wilsontestgem9273) | 0.1.1 | Wilson |  | A benign test gem for security testing. |
+| 2026-12-27 10:29:53 | [reicon-rails](https://rubygems.org/gems/reicon-rails) | 1.0.0 | Dev Chauhan | MIT | Official Reicon helper for Ruby on Rails with 2,700+ handcrafted Outline and Fi… |
+| 2026-12-27 11:11:00 | [sparkray](https://rubygems.org/gems/sparkray) | 0.1.0 | SparkRay | MIT | Run image, video, audio, and language models behind one API with direct USD pay… |
 
 ## Data source
 
