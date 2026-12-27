@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 00:19 UTC
+## Latest list — 2026-12-27 01:21 UTC
 
-New gems created between 2026-12-26 23:18 UTC and 2026-12-27 00:19 UTC.
+New gems created between 2026-12-27 00:19 UTC and 2026-12-27 01:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T00-19-55-329515Z.csv)
+[Full CSV](data/new-gems-2026-12-27T01-21-31-854352Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 00:11:43 | [minitotp](https://rubygems.org/gems/minitotp) | 0.4.0 | Andy Jing | MIT | 纯 Ruby 标准库实现的 TOTP 后端 SDK，零运行时依赖；配套微信小程序 Mina令牌 或任意标准 TOTP 验证器使用。 |
+| 2026-12-27 01:06:42 | [mailvoidr](https://rubygems.org/gems/mailvoidr) | 0.1.0 | Mailvoidr | MIT | Send email, test in the sandbox, and manage audiences and campaigns with Mailvo… |
 
 ## Data source
 
