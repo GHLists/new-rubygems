@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T07:20:09.109Z,spin-esp32,0.1.1,0,SpinEsp32 contributors,MIT,"Compiles Ruby with Spinel, builds an ESP32-S3 image with the Arduino core, and runs it on the board or in QEMU."
