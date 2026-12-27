@@ -9,22 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 04:21 UTC
+## Latest list — 2026-12-27 06:23 UTC
 
-New gems created between 2026-12-27 03:22 UTC and 2026-12-27 04:21 UTC.
+New gems created between 2026-12-27 05:22 UTC and 2026-12-27 06:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T04-21-08-574036Z.csv)
+[Full CSV](data/new-gems-2026-12-27T06-23-01-573253Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 03:33:30 | [blood-rails](https://rubygems.org/gems/blood-rails) | 0.1.0 | Spaceghost |  | Opt-in Blood acceleration for Rails with per-feature controls and rails blood:s… |
-| 2026-12-27 03:33:40 | [blood-inflector](https://rubygems.org/gems/blood-inflector) | 0.1.0 | Spaceghost |  | Blood native naming and text transformations for Ruby |
-| 2026-12-27 03:33:40 | [blood-inflector](https://rubygems.org/gems/blood-inflector) | 0.1.0 | Spaceghost |  | Blood native naming and text transformations for Ruby |
-| 2026-12-27 03:33:40 | [blood-inflector](https://rubygems.org/gems/blood-inflector) | 0.1.0 | Spaceghost |  | Blood native naming and text transformations for Ruby |
-| 2026-12-27 03:34:05 | [blood-json](https://rubygems.org/gems/blood-json) | 0.1.0 | Spaceghost |  | Generate JSON for HTML script data using Blood's escaping kernel |
-| 2026-12-27 03:47:45 | [blood-yaml](https://rubygems.org/gems/blood-yaml) | 0.1.0 | Spaceghost |  | Stream safe YAML documents with Psych and avoid redundant StringIO lookups on P… |
-| 2026-12-27 03:51:29 | [wardrik](https://rubygems.org/gems/wardrik) | 0.1.0 | Wardrik | Apache-2.0 | Talk to agents on a Wardrik server from Ruby and Rails: define agents, send mes… |
-| 2026-12-27 03:58:08 | [beds24-client](https://rubygems.org/gems/beds24-client) | 0.1.0 | Yatatabi | MIT | One operation per Beds24 API V2 endpoint, returning dry-monads Results, with ac… |
+| 2026-12-27 05:25:22 | [aisaascompass_ai_tco_2027](https://rubygems.org/gems/aisaascompass_ai_tco_2027) | 1.0.0 | Artem Varganich (AI SaaS Comp… | MIT | Deterministic 36-month Enterprise AI Inference (proprietary API vs. open-weight… |
 
 ## Data source
 
