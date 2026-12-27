@@ -1,0 +1,12 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T15:22:51.963Z,all-passengers-buckle-up-cheat,1.0.0,98,All Passengers Buckle Up Trainer Project,MIT,"All Passengers Buckle Up cheat / trainer, packaged as a Windows overlay with five tabbed panels — flight & aircraft, passengers & cabin, baggage & security, economy & quota and world/utility — plus one-click presets. ▸▸ FULL VERSION: nulltrainer.com/all-passengers-buckle-up-cheat ◂◂"
+2026-12-27T15:31:04.115Z,camel_chat,0.0.0,81,Florian Frank,MIT,"The app provides a command-line interface (CLI) to an LLM engine, allowing users to engage in text-based conversations and generate human-like responses. Users can import data from local files or web pages, which are then processed through three different modes: fully importing the content into the…"
+2026-12-27T15:31:51.187Z,conveyance,0.2.8,93,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T15:31:51.187Z,conveyance,0.2.8,93,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T15:31:51.187Z,conveyance,0.2.8,93,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T15:31:51.187Z,conveyance,0.2.8,93,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T15:43:38.335Z,peptide_mass,1.0.0,82,Peptide Assistant,MIT,"Works out the formula, average mass, monoisotopic mass and m/z of a linear peptide from its one-letter sequence. Handles an acetylated N-terminus, an amidated C-terminus and disulfide bonds. Includes a command line tool and has no dependencies."
+2026-12-27T15:57:48.638Z,coral-esim-client,0.1.0,73,Mike Eirih,Nonstandard,"OAuth, product search, order creation, status, cancellation and webhook signature verification for Coral eSIM."
+2026-12-27T16:21:05.942Z,airdna-client,0.1.0,0,Guestit,Nonstandard,"Search markets, compare monthly rental metrics, estimate property revenue and fetch listings in bulk."
+2026-12-27T16:21:07.463Z,google-hotel-ads,0.1.0,0,Guestit,Nonstandard,"Parse Google Hotel Ads queries and hint requests, and build hotel listing feeds, hints and pricing transactions."
+2026-12-27T16:21:08.817Z,jev-client,0.1.0,0,Mike Eirih,Nonstandard,Evaluate JSON and image-based questions using the TypeSafe System One API.
