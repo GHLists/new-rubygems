@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 14:19 UTC
+## Latest list — 2026-12-27 15:18 UTC
 
-New gems created between 2026-12-27 13:23 UTC and 2026-12-27 14:19 UTC.
+New gems created between 2026-12-27 14:19 UTC and 2026-12-27 15:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T14-19-56-239093Z.csv)
+[Full CSV](data/new-gems-2026-12-27T15-18-48-850394Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 14:12:44 | [flarepayments](https://rubygems.org/gems/flarepayments) | 0.1.0 | Flare Payments | MIT | SDK Flare Payments para Ruby |
+| 2026-12-27 14:30:05 | [tronergy](https://rubygems.org/gems/tronergy) | 0.1.0 | Tronergy | MIT | Rent TRON energy before a USDT payout, relay transfers that your users signed,… |
+| 2026-12-27 15:18:37 | [emailchaser](https://rubygems.org/gems/emailchaser) | 0.1.0 | Emailchaser | MIT | Add leads to cold email campaigns, launch them and read the replies from your o… |
 
 ## Data source
 

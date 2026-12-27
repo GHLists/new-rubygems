@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T14:30:05.718Z,tronergy,0.1.0,81,Tronergy,MIT,"Rent TRON energy before a USDT payout, relay transfers that your users signed, and check webhook signatures. Live prices need no API key. Uses only the Ruby standard library. Orders run on TRON mainnet and are paid from a prepaid TRX balance."
+2026-12-27T15:18:37.259Z,emailchaser,0.1.0,0,Emailchaser,MIT,"Add leads to cold email campaigns, launch them and read the replies from your own code. Covers campaigns, leads, replies, mailboxes, webhooks, email verification and lead search."
