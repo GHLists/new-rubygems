@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T23:18:40.47Z,camel_chat,0.0.1,4,Florian Frank,MIT,"The app provides a command-line interface (CLI) to an LLM engine, allowing users to engage in text-based conversations and generate human-like responses. Users can import data from local files or web pages, which are then processed through three different modes: fully importing the content into the…"
