@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T21:28:06.125Z,peptide_mass,1.0.1,125,Peptide Assistant,MIT,"Works out the formula, average mass, monoisotopic mass and m/z of a linear peptide from its one-letter sequence. Handles an acetylated N-terminus, an amidated C-terminus and disulfide bonds. Includes a command line tool and has no dependencies."
+2026-12-27T21:54:35.054Z,foundry_map-mixed_woodland,0.2.0,74,Neil Slater,MIT; CC0-1.0,"Generate a forest junction, a bend in a trail or unbroken woodland with FoundryMap. The pack supplies terrain textures, trees, rocks, undergrowth, masks and wall data. The PNG images are CC0 1.0. Code, documentation and all JSON files are MIT-licensed."
+2026-12-27T21:56:17.123Z,stashcc,1.0.0,72,elkhaff,MIT,Ruby client for stash.cc.cd — free anonymous file sharing up to 50 MB with expiry and download limits. Client Ruby untuk stash.cc.cd — berbagi file anonim gratis hingga 50 MB dengan masa berlaku dan batas unduhan.
+2026-12-27T22:05:26.183Z,student-manager-s0196063,1.0.0,49,sergeyR,,MVC application for managing students using PostgreSQL and FXRuby.

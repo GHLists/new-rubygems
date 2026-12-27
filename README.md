@@ -9,19 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 21:22 UTC
+## Latest list — 2026-12-27 22:21 UTC
 
-New gems created between 2026-12-27 20:19 UTC and 2026-12-27 21:22 UTC.
+New gems created between 2026-12-27 21:22 UTC and 2026-12-27 22:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T21-22-01-005545Z.csv)
+[Full CSV](data/new-gems-2026-12-27T22-21-09-478923Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 20:45:19 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.9 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 20:45:19 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.9 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 20:45:19 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.9 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 20:45:19 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.9 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 20:57:44 | [best_tempmail](https://rubygems.org/gems/best_tempmail) | 1.0.1 | best-tempmail.com | MIT | Ruby client for the best-tempmail API. Create real throwaway inboxes on public… |
+| 2026-12-27 21:28:06 | [peptide_mass](https://rubygems.org/gems/peptide_mass) | 1.0.1 | Peptide Assistant | MIT | Works out the formula, average mass, monoisotopic mass and m/z of a linear pept… |
+| 2026-12-27 21:54:35 | [foundry_map-mixed_woodland](https://rubygems.org/gems/foundry_map-mixed_woodland) | 0.2.0 | Neil Slater | MIT; CC0-1.0 | Generate a forest junction, a bend in a trail or unbroken woodland with Foundry… |
+| 2026-12-27 21:56:17 | [stashcc](https://rubygems.org/gems/stashcc) | 1.0.0 | elkhaff | MIT | Ruby client for stash.cc.cd — free anonymous file sharing up to 50 MB with expi… |
+| 2026-12-27 22:05:26 | [student-manager-s0196063](https://rubygems.org/gems/student-manager-s0196063) | 1.0.0 | sergeyR |  | MVC application for managing students using PostgreSQL and FXRuby. |
 
 ## Data source
 
