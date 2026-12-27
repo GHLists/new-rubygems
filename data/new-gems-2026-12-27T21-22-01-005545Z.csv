@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T20:45:19.111Z,conveyance,0.2.9,45,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T20:45:19.111Z,conveyance,0.2.9,45,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T20:45:19.111Z,conveyance,0.2.9,45,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T20:45:19.111Z,conveyance,0.2.9,45,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-27T20:57:44.353Z,best_tempmail,1.0.1,108,best-tempmail.com,MIT,"Ruby client for the best-tempmail API. Create real throwaway inboxes on public domains, wait for a signup email, and extract the verification code or the link to click. Server-side search, webhooks with signature checking. No dependencies."
