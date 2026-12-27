@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-26 23:18 UTC
+## Latest list — 2026-12-27 00:19 UTC
 
-New gems created between 2026-12-26 22:22 UTC and 2026-12-26 23:18 UTC.
+New gems created between 2026-12-26 23:18 UTC and 2026-12-27 00:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-26T23-18-54-48517Z.csv)
+[Full CSV](data/new-gems-2026-12-27T00-19-55-329515Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-26 22:44:30 | [hadirchat](https://rubygems.org/gems/hadirchat) | 0.1.1 | Hadir Chat | MIT | Commerce and messaging for Hadir Chat: signing, safe retries with the same Idem… |
+| 2026-12-27 00:11:43 | [minitotp](https://rubygems.org/gems/minitotp) | 0.4.0 | Andy Jing | MIT | 纯 Ruby 标准库实现的 TOTP 后端 SDK，零运行时依赖；配套微信小程序 Mina令牌 或任意标准 TOTP 验证器使用。 |
 
 ## Data source
 

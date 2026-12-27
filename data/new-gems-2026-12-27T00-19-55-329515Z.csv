@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T00:11:43.421Z,minitotp,0.4.0,17,Andy Jing,MIT,纯 Ruby 标准库实现的 TOTP 后端 SDK，零运行时依赖；配套微信小程序 Mina令牌 或任意标准 TOTP 验证器使用。
