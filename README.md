@@ -9,18 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 08:20 UTC
+## Latest list — 2026-12-27 09:22 UTC
 
-New gems created between 2026-12-27 07:22 UTC and 2026-12-27 08:20 UTC.
+New gems created between 2026-12-27 08:20 UTC and 2026-12-27 09:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T08-20-52-730167Z.csv)
+[Full CSV](data/new-gems-2026-12-27T09-22-19-246011Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 07:28:06 | [wardrik](https://rubygems.org/gems/wardrik) | 0.1.1 | Wardrik | Apache-2.0 | Talk to agents on a Wardrik server from Ruby and Rails: define agents, send mes… |
-| 2026-12-27 07:46:23 | [spin-top](https://rubygems.org/gems/spin-top) | 0.1.0 | Ruby Spins | MIT | Write a 2D or low-poly 3D game in Ruby, and compile it with Spinel for the desk… |
-| 2026-12-27 08:14:44 | [camel](https://rubygems.org/gems/camel) | 0.0.0 | Florian Frank | MIT | Ruby client library for any OpenAI-compatible inference engine - llama.cpp, lla… |
-| 2026-12-27 08:15:45 | [fastlane-plugin-app_muster](https://rubygems.org/gems/fastlane-plugin-app_muster) | 1.0.0 | App Muster | MIT | Hands IPAs and AABs to App Muster, every flavour one Gradle call built in one s… |
+| 2026-12-27 08:33:56 | [jekyll-theme-freshwater](https://rubygems.org/gems/jekyll-theme-freshwater) | 1.0.0 | Kuibin Lin | MIT | Freshwater theme for Jekyll. A clear home for your work, with five About page d… |
+| 2026-12-27 08:57:34 | [rubik-web](https://rubygems.org/gems/rubik-web) | 0.3.0 | Özgür Ulukır, Rubik Team | MIT | Pure-Ruby Web UI for the Rubik AI coding agent runtime built on Roda 3, Puma 8,… |
+| 2026-12-27 09:02:34 | [wardrik](https://rubygems.org/gems/wardrik) | 0.1.2 | Wardrik | Apache-2.0 | Talk to agents on a Wardrik server from Ruby and Rails: define agents, send mes… |
+| 2026-12-27 09:03:10 | [wilsontestgem9273](https://rubygems.org/gems/wilsontestgem9273) | 0.1.1 | Wilson |  | A benign test gem for security testing. |
 
 ## Data source
 

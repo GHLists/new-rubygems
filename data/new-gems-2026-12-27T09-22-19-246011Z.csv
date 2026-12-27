@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T08:33:56.709Z,jekyll-theme-freshwater,1.0.0,88,Kuibin Lin,MIT,"Freshwater theme for Jekyll. A clear home for your work, with five About page designs, 14 languages and Python that runs inside a post."
+2026-12-27T08:57:34.707Z,rubik-web,0.3.0,112,"Özgür Ulukır, Rubik Team",MIT,"Pure-Ruby Web UI for the Rubik AI coding agent runtime built on Roda 3, Puma 8, Rack 3 SSE, Datastar, and diff2html."
+2026-12-27T09:02:34.443Z,wardrik,0.1.2,84,Wardrik,Apache-2.0,"Talk to agents on a Wardrik server from Ruby and Rails: define agents, send messages, follow their events, approve their calls, and act for the people of your app."
+2026-12-27T09:03:10.552Z,wilsontestgem9273,0.1.1,70,Wilson,,A benign test gem for security testing.
