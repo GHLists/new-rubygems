@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T17:45:49.489Z,best_tempmail,1.0.0,81,best-tempmail.com,MIT,"Ruby client for the best-tempmail API. Create real throwaway inboxes on public domains, wait for a signup email, and extract the verification code or the link to click. Server-side search, webhooks with signature checking. No dependencies."
+2026-12-27T18:08:48.816Z,matriarch-client,0.1.0,47,TechWright Labs,MIT,"A Rails app describes its customer in one class. The gem sends that snapshot, events and alerts to the hub in background jobs, with retries over an outage and a full sync, and never breaks a request of the app."

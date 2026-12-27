@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 17:19 UTC
+## Latest list — 2026-12-27 18:19 UTC
 
-New gems created between 2026-12-27 16:22 UTC and 2026-12-27 17:19 UTC.
+New gems created between 2026-12-27 17:19 UTC and 2026-12-27 18:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T17-19-06-136615Z.csv)
+[Full CSV](data/new-gems-2026-12-27T18-19-54-067161Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 16:37:00 | [rails_image_annotation](https://rubygems.org/gems/rails_image_annotation) | 1.0.0 | SnapApp | Nonstandard | A form field for Rails whose pictures can be marked up. People draw arrows, box… |
-| 2026-12-27 16:56:54 | [gloo-desktop](https://rubygems.org/gems/gloo-desktop) | 1.0 | Eric Crane | MIT | Adds native desktop apps to Gloo, drawn with wxRuby3. |
-| 2026-12-27 17:16:23 | [foundry_map](https://rubygems.org/gems/foundry_map) | 0.2.0 | Neil Slater | MIT | Build a woodland encounter from a seed, a map configuration and a local artwork… |
+| 2026-12-27 17:45:49 | [best_tempmail](https://rubygems.org/gems/best_tempmail) | 1.0.0 | best-tempmail.com | MIT | Ruby client for the best-tempmail API. Create real throwaway inboxes on public… |
+| 2026-12-27 18:08:48 | [matriarch-client](https://rubygems.org/gems/matriarch-client) | 0.1.0 | TechWright Labs | MIT | A Rails app describes its customer in one class. The gem sends that snapshot, e… |
 
 ## Data source
 
