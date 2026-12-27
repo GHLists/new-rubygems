@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T07:28:06.107Z,wardrik,0.1.1,137,Wardrik,Apache-2.0,"Talk to agents on a Wardrik server from Ruby and Rails: define agents, send messages, follow their events, approve their calls, and act for the people of your app."
+2026-12-27T07:46:23.863Z,spin-top,0.1.0,79,Ruby Spins,MIT,"Write a 2D or low-poly 3D game in Ruby, and compile it with Spinel for the desktop, the web, phones and Nintendo Switch homebrew."
+2026-12-27T08:14:44.309Z,camel,0.0.0,0,Florian Frank,MIT,"Ruby client library for any OpenAI-compatible inference engine - llama.cpp, llama-swap, vLLM, LM Studio, or a remote OpenAI endpoint. Speaks the OpenAI wire protocol and normalizes responses into a single flat shape for handlers and downstream consumers."
+2026-12-27T08:15:45.061Z,fastlane-plugin-app_muster,1.0.0,0,App Muster,MIT,"Hands IPAs and AABs to App Muster, every flavour one Gradle call built in one step, and puts a brand's icons into its project."
