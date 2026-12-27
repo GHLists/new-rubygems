@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-27T03:33:30.646Z,blood-rails,0.1.0,81,Spaceghost,,Opt-in Blood acceleration for Rails with per-feature controls and rails blood:status
+2026-12-27T03:33:40.243Z,blood-inflector,0.1.0,49,Spaceghost,,Blood native naming and text transformations for Ruby
+2026-12-27T03:33:40.243Z,blood-inflector,0.1.0,49,Spaceghost,,Blood native naming and text transformations for Ruby
+2026-12-27T03:33:40.243Z,blood-inflector,0.1.0,49,Spaceghost,,Blood native naming and text transformations for Ruby
+2026-12-27T03:34:05.296Z,blood-json,0.1.0,85,Spaceghost,,Generate JSON for HTML script data using Blood's escaping kernel
+2026-12-27T03:47:45.425Z,blood-yaml,0.1.0,72,Spaceghost,,Stream safe YAML documents with Psych and avoid redundant StringIO lookups on Psych 5.2.2
+2026-12-27T03:51:29.092Z,wardrik,0.1.0,77,Wardrik,Apache-2.0,"Talk to agents on a Wardrik server from Ruby and Rails: define agents, send messages, follow their events, approve their calls, and act for the people of your app."
+2026-12-27T03:58:08.517Z,beds24-client,0.1.0,66,Yatatabi,MIT,"One operation per Beds24 API V2 endpoint, returning dry-monads Results, with access token minting, credential slots, priority lanes, the credit limit and webhook key checks. Framework-free: the host injects credentials, token storage and the rate limiter."
