@@ -9,18 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 20:20 UTC
+## Latest list — 2026-12-28 21:20 UTC
 
-New gems created between 2026-12-28 19:19 UTC and 2026-12-28 20:20 UTC.
+New gems created between 2026-12-28 20:20 UTC and 2026-12-28 21:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T20-20-20-958201Z.csv)
+[Full CSV](data/new-gems-2026-12-28T21-20-51-800591Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 19:23:48 | [runguard-sdk](https://rubygems.org/gems/runguard-sdk) | 1.0.0 | Robion Systems BV | MIT | Send the errors of your Ruby app to RunGuard, where your own AI can read and fi… |
-| 2026-12-28 19:30:22 | [shiplico](https://rubygems.org/gems/shiplico) | 0.1.0 | Shiplico | MIT | Lists the carriers and the prices of a shop for its checkout, sends its orders… |
-| 2026-12-28 19:33:11 | [shiplico-rails](https://rubygems.org/gems/shiplico-rails) | 0.1.0 | Shiplico | MIT | Gives the client of Shiplico to a Rails application, checks its webhooks and ca… |
-| 2026-12-28 19:49:59 | [aws-sdk-kiroadmin](https://rubygems.org/gems/aws-sdk-kiroadmin) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for Kiro Admin. This gem is part of the AWS SDK for Ruby. |
+| 2026-12-28 20:26:53 | [ruby_langfuse](https://rubygems.org/gems/ruby_langfuse) | 0.1.0 | Kaíque Kandy Koga | BSD-3-Clause | Trace LLM applications with Langfuse from Ruby. Tracing is built on OpenTelemet… |
+| 2026-12-28 20:43:19 | [yampdf](https://rubygems.org/gems/yampdf) | 0.1.3 | Cartago | BSD-3-Clause | Render resolved HTML and CSS and work with PDFs through the shared native YamPd… |
+| 2026-12-28 21:03:12 | [acticons](https://rubygems.org/gems/acticons) | 0.1.0 | halo | MIT | Semantic and visual action icons with a compiled WOFF2 icon font. Immutable val… |
+| 2026-12-28 21:04:16 | [email-validation-rails](https://rubygems.org/gems/email-validation-rails) | 0.2.5 | email-validation.org | MIT | validates :email, deliverable_email: true checks the address with the email-val… |
+| 2026-12-28 21:04:33 | [email-validation-hanami](https://rubygems.org/gems/email-validation-hanami) | 1.0.4 | email-validation.org | MIT | rule(:email).validate(:deliverable_email) checks the address with the email-val… |
+| 2026-12-28 21:05:45 | [email-validation-solidus](https://rubygems.org/gems/email-validation-solidus) | 1.0.7 | email-validation.org | MIT | Checks the email of a Solidus store's orders (guest checkout, admin, API) and c… |
+| 2026-12-28 21:06:04 | [email-validation-spree](https://rubygems.org/gems/email-validation-spree) | 1.0.8 | email-validation.org | MIT | Checks the email of a Spree store's orders and carts (guest checkout, admin, AP… |
 
 ## Data source
 
