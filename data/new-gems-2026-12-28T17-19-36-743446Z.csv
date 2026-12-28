@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T16:52:43.814Z,form1099_checker,1.0.0,72,Storekit Desk,MIT,"Checks a 1099 file before you send it to a state: line lengths, line order, payee counts, all 18 payment totals, state tax totals, tax numbers and addresses. Reads payers and payees into Ruby objects or JSON, with tax numbers hidden by default. Command line: form1099-check FILE --json. Works offlin…"
+2026-12-28T17:03:45.748Z,nomenclator,0.0.1,51,Kinnell Shah,MIT,"Parses, formats, validates and compares person names. Functionality is in active development and nothing is usable yet."
+2026-12-28T17:12:38.869Z,rag_on_rails,0.1.0,9,"MD Abdul Barek, PhD",MIT,"Local-first RAG for Rails: hybrid search in Postgres, reranking, adaptive retrieval and cited answers, using your own model servers."
