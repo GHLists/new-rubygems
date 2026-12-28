@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T06:31:53.43Z,matriarch-client,0.2.0,112,TechWright Labs,MIT,"A Rails app describes its customer in one class. The gem sends that snapshot, events and alerts to the hub in background jobs, with retries over an outage and a full sync, and never breaks a request of the app."
+2026-12-28T07:12:08.208Z,spin-move,0.1.0,15,Ruby Spins,MIT,"Lightweight business operations with explicit success and failure results, plus optional Spinoff transaction rollback integration. Works on CRuby and Spinel."

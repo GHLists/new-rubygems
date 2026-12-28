@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 06:22 UTC
+## Latest list — 2026-12-28 07:21 UTC
 
-New gems created between 2026-12-28 05:20 UTC and 2026-12-28 06:22 UTC.
+New gems created between 2026-12-28 06:22 UTC and 2026-12-28 07:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T06-22-04-788153Z.csv)
+[Full CSV](data/new-gems-2026-12-28T07-21-11-704959Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 05:52:48 | [k8c](https://rubygems.org/gems/k8c) | 0.1.1 | Waldemar Quevedo | Apache-2.0 | client-go's behavior compiled into pure Ruby. |
-| 2026-12-28 05:54:17 | [rake-cross-compiler](https://rubygems.org/gems/rake-cross-compiler) | 0.0.0 | Marco Roth | MIT | Placeholder release without any code. The first usable version will be 0.0.1. |
-| 2026-12-28 06:17:42 | [mindthedragons](https://rubygems.org/gems/mindthedragons) | 0.1.0 | Mind the Dragons | Apache-2.0 | One line in an MCP server written in Ruby: a Rack middleware for a server on th… |
+| 2026-12-28 06:31:53 | [matriarch-client](https://rubygems.org/gems/matriarch-client) | 0.2.0 | TechWright Labs | MIT | A Rails app describes its customer in one class. The gem sends that snapshot, e… |
+| 2026-12-28 07:12:08 | [spin-move](https://rubygems.org/gems/spin-move) | 0.1.0 | Ruby Spins | MIT | Lightweight business operations with explicit success and failure results, plus… |
 
 ## Data source
 
