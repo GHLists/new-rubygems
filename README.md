@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-27 23:21 UTC
+## Latest list — 2026-12-28 00:21 UTC
 
-New gems created between 2026-12-27 22:21 UTC and 2026-12-27 23:21 UTC.
+New gems created between 2026-12-27 23:21 UTC and 2026-12-28 00:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-27T23-21-59-211909Z.csv)
+[Full CSV](data/new-gems-2026-12-28T00-21-08-781148Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 23:18:40 | [camel_chat](https://rubygems.org/gems/camel_chat) | 0.0.1 | Florian Frank | MIT | The app provides a command-line interface (CLI) to an LLM engine, allowing user… |
+| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
+| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
+| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
+| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
 
 ## Data source
 
