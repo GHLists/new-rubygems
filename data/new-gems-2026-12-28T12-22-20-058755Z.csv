@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T11:22:21.513Z,masonry_drying_tracker,1.0.0,85,nbkdevs,MIT,Ruby library and CLI using linear regression moisture-drop trends and stall detection for masonry and plaster structural drying.
+2026-12-28T11:22:28.467Z,brasil_interface-apis,1.1.0,114,Pietro Bondioli,MIT,"Network clients for Brazilian public data: BCB SGS, IBGE, BrasilAPI and CEP."
+2026-12-28T11:22:49.359Z,post_flood_mold_prevention,1.0.0,94,nbkdevs,MIT,"Ruby library and CLI for post-flood mold prevention planning with dew point, target RH, remaining 48h window, and drying equipment sizing."
+2026-12-28T11:33:55.494Z,maurograd-cuda,0.4.0,81,Mauro Tortonesi,MIT,"Adds a :cuda backend to Maurograd that runs tensors on NVIDIA GPUs, with kernels generated and compiled at runtime. Requires the CUDA toolkit (set CUDA_HOME if it isn't in /usr/local/cuda) before installing this gem. Select it with MAUROGRAD_BACKEND=cuda, Maurograd.backend = :cuda, or model.to(:cud…"
+2026-12-28T11:35:11.466Z,ruby-prune,0.2.0,98,Alexandr Zavgorodnev,MIT,"Report disk usage and suggest removal commands for mise, asdf, rbenv and RVM."
+2026-12-28T11:57:38.743Z,errtap,0.1.0,70,ErrTap,MIT,ErrTap error tracking for Ruby and Rails
+2026-12-28T12:12:20.549Z,blacksheep-hub,1.0.0,35,"StepStone Realty, LLC",MIT,The Black Sheep Hub API for Ruby
