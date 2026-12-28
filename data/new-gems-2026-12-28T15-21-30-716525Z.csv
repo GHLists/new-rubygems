@@ -1,0 +1,11 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T14:24:48.405Z,still_doing,0.2.0,97,Syed Aslam,MIT,"Reads a Rails app's Gemfile.lock and source, and lists the gems and code it still maintains that Rails, or a better-maintained gem, now does for it, with the cost of moving."
+2026-12-28T14:33:29.004Z,metanorma-iala,0.1.0,144,Ribose Inc.,BSD-2-Clause,"metanorma-iala provides the International Organization for Marine Aids to Navigation (IALA) document class for Metanorma: a direct Metanorma flavor converting through the IHO base flavor, with the IALA stylesheet, theme, templates, i18n, label styles and brand assets."
+2026-12-28T14:37:46.683Z,crawlora-kroger,0.1.0,79,Crawlora,MIT,"Ruby client for Crawlora's hosted Kroger API. Access product search, categories, product details, reviews, coupons and store details. Requires a Crawlora API key."
+2026-12-28T14:37:49.046Z,crawlora-shop-app,0.1.0,79,Crawlora,MIT,"Ruby client for Crawlora's hosted Shop.app API. Access cross-merchant product discovery, variants, reviews, shops and collections. Requires a Crawlora API key."
+2026-12-28T14:37:49.291Z,crawlora-mercari,0.1.0,86,Crawlora,MIT,"Ruby client for Crawlora's hosted Mercari API. Access public marketplace search, item details, categories and search suggestions. Requires a Crawlora API key."
+2026-12-28T14:37:53.534Z,crawlora-firstdibs,0.1.0,86,Crawlora,MIT,"Ruby client for Crawlora's hosted 1stDibs API. Access luxury marketplace search, categories, designers and product details. Requires a Crawlora API key."
+2026-12-28T14:37:55.38Z,crawlora-ikea,0.1.0,85,Crawlora,MIT,"Ruby client for Crawlora's hosted IKEA API. Access product search, product details, categories, availability and store discovery. Requires a Crawlora API key."
+2026-12-28T14:37:55.48Z,crawlora-vinted,0.1.0,87,Crawlora,MIT,"Ruby client for Crawlora's hosted Vinted API. Access marketplace catalog search, item details, brands and member listings. Requires a Crawlora API key."
+2026-12-28T14:38:00.064Z,crawlora-epicgames,0.1.0,86,Crawlora,MIT,"Ruby client for Crawlora's hosted Epic Games Store API. Access store catalog search, offers, editions, add-ons and achievements. Requires a Crawlora API key."
+2026-12-28T14:48:05.424Z,drb-nats,0.2.0,73,Artem Borodkin,,Plugs a drbnats URI into DRbProtocol and carries DRbMessage frames over a shared nats-async connection.

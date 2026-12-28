@@ -9,17 +9,24 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 14:20 UTC
+## Latest list — 2026-12-28 15:21 UTC
 
-New gems created between 2026-12-28 13:19 UTC and 2026-12-28 14:20 UTC.
+New gems created between 2026-12-28 14:20 UTC and 2026-12-28 15:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T14-20-43-904302Z.csv)
+[Full CSV](data/new-gems-2026-12-28T15-21-30-716525Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 13:46:19 | [ai_mention_tools_compare](https://rubygems.org/gems/ai_mention_tools_compare) | 1.0.0 | Josh | MIT | Dependency-free Ruby library and CLI comparing AI mention tracking tools on mon… |
-| 2026-12-28 13:46:20 | [ai_citation_audit_kit](https://rubygems.org/gems/ai_citation_audit_kit) | 1.0.0 | Josh | MIT | Dependency-free Ruby library and CLI that builds a 20-prompt AI citation audit… |
-| 2026-12-28 13:57:26 | [pocketalert](https://rubygems.org/gems/pocketalert) | 0.1.0 | Pocket Alert | MIT | Official Pocket Alert SDK. Send push notifications to iOS and Android from your… |
+| 2026-12-28 14:24:48 | [still_doing](https://rubygems.org/gems/still_doing) | 0.2.0 | Syed Aslam | MIT | Reads a Rails app's Gemfile.lock and source, and lists the gems and code it sti… |
+| 2026-12-28 14:33:29 | [metanorma-iala](https://rubygems.org/gems/metanorma-iala) | 0.1.0 | Ribose Inc. | BSD-2-Clause | metanorma-iala provides the International Organization for Marine Aids to Navig… |
+| 2026-12-28 14:37:46 | [crawlora-kroger](https://rubygems.org/gems/crawlora-kroger) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Kroger API. Access product search, categories… |
+| 2026-12-28 14:37:49 | [crawlora-shop-app](https://rubygems.org/gems/crawlora-shop-app) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Shop.app API. Access cross-merchant product d… |
+| 2026-12-28 14:37:49 | [crawlora-mercari](https://rubygems.org/gems/crawlora-mercari) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Mercari API. Access public marketplace search… |
+| 2026-12-28 14:37:53 | [crawlora-firstdibs](https://rubygems.org/gems/crawlora-firstdibs) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted 1stDibs API. Access luxury marketplace search… |
+| 2026-12-28 14:37:55 | [crawlora-ikea](https://rubygems.org/gems/crawlora-ikea) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted IKEA API. Access product search, product deta… |
+| 2026-12-28 14:37:55 | [crawlora-vinted](https://rubygems.org/gems/crawlora-vinted) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Vinted API. Access marketplace catalog search… |
+| 2026-12-28 14:38:00 | [crawlora-epicgames](https://rubygems.org/gems/crawlora-epicgames) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Epic Games Store API. Access store catalog se… |
+| 2026-12-28 14:48:05 | [drb-nats](https://rubygems.org/gems/drb-nats) | 0.2.0 | Artem Borodkin |  | Plugs a drbnats URI into DRbProtocol and carries DRbMessage frames over a share… |
 
 ## Data source
 
