@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T02:23:14.423Z,conveyance,0.2.11,62,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-28T02:23:14.423Z,conveyance,0.2.11,62,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-28T02:23:14.423Z,conveyance,0.2.11,62,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-28T02:23:14.423Z,conveyance,0.2.11,62,setdef,MIT,"Moves each doc comment onto the signature it documents, and keeps it there"
+2026-12-28T02:54:49.393Z,spin-lint,0.1.0,73,Ruby Spins contributors,MIT,"Shared RuboCop, reek and Civet clint rules, with a command that also runs shellcheck, actionlint and herb where they apply."
+2026-12-28T02:57:47.324Z,wardrik,0.1.3,91,Wardrik,Apache-2.0,"Talk to agents on a Wardrik server from Ruby and Rails: define agents, send messages, follow their events, approve their calls, and act for the people of your app."
+2026-12-28T03:19:14.878Z,brasil_interface,1.0.0,0,Pietro Bondioli,MIT,"Brazilian documents, municipalities, holidays, amounts in words, Pix codes and boletos, from one cited spec."
