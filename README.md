@@ -9,17 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 17:19 UTC
+## Latest list — 2026-12-28 20:20 UTC
 
-New gems created between 2026-12-28 16:21 UTC and 2026-12-28 17:19 UTC.
+New gems created between 2026-12-28 19:19 UTC and 2026-12-28 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T17-19-36-743446Z.csv)
+[Full CSV](data/new-gems-2026-12-28T20-20-20-958201Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 16:52:43 | [form1099_checker](https://rubygems.org/gems/form1099_checker) | 1.0.0 | Storekit Desk | MIT | Checks a 1099 file before you send it to a state: line lengths, line order, pay… |
-| 2026-12-28 17:03:45 | [nomenclator](https://rubygems.org/gems/nomenclator) | 0.0.1 | Kinnell Shah | MIT | Parses, formats, validates and compares person names. Functionality is in activ… |
-| 2026-12-28 17:12:38 | [rag_on_rails](https://rubygems.org/gems/rag_on_rails) | 0.1.0 | MD Abdul Barek, PhD | MIT | Local-first RAG for Rails: hybrid search in Postgres, reranking, adaptive retri… |
+| 2026-12-28 19:23:48 | [runguard-sdk](https://rubygems.org/gems/runguard-sdk) | 1.0.0 | Robion Systems BV | MIT | Send the errors of your Ruby app to RunGuard, where your own AI can read and fi… |
+| 2026-12-28 19:30:22 | [shiplico](https://rubygems.org/gems/shiplico) | 0.1.0 | Shiplico | MIT | Lists the carriers and the prices of a shop for its checkout, sends its orders… |
+| 2026-12-28 19:33:11 | [shiplico-rails](https://rubygems.org/gems/shiplico-rails) | 0.1.0 | Shiplico | MIT | Gives the client of Shiplico to a Rails application, checks its webhooks and ca… |
+| 2026-12-28 19:49:59 | [aws-sdk-kiroadmin](https://rubygems.org/gems/aws-sdk-kiroadmin) | 1.0.0 | Amazon Web Services | Apache-2.0 | Official AWS Ruby gem for Kiro Admin. This gem is part of the AWS SDK for Ruby. |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T19:23:48.091Z,runguard-sdk,1.0.0,101,Robion Systems BV,MIT,"Send the errors of your Ruby app to RunGuard, where your own AI can read and fix them."
+2026-12-28T19:30:22.422Z,shiplico,0.1.0,108,Shiplico,MIT,"Lists the carriers and the prices of a shop for its checkout, sends its orders to Shiplico, reads their parcels and tracking numbers, and checks the webhooks."
+2026-12-28T19:33:11.177Z,shiplico-rails,0.1.0,88,Shiplico,MIT,"Gives the client of Shiplico to a Rails application, checks its webhooks and calls your code for each event."
+2026-12-28T19:49:59.476Z,aws-sdk-kiroadmin,1.0.0,93,Amazon Web Services,Apache-2.0,Official AWS Ruby gem for Kiro Admin. This gem is part of the AWS SDK for Ruby.
