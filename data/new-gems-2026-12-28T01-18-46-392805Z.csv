@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T00:21:41.436Z,tenant_leaks,0.2.0,94,Ammar Kandel,MIT,"TenantLeaks checks the SQL your Rails app runs and stops queries that read or change another tenant's rows, in development and in your tests."

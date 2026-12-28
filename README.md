@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 00:21 UTC
+## Latest list — 2026-12-28 01:18 UTC
 
-New gems created between 2026-12-27 23:21 UTC and 2026-12-28 00:21 UTC.
+New gems created between 2026-12-28 00:21 UTC and 2026-12-28 01:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T00-21-08-781148Z.csv)
+[Full CSV](data/new-gems-2026-12-28T01-18-46-392805Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
-| 2026-12-27 23:50:11 | [conveyance](https://rubygems.org/gems/conveyance) | 0.2.10 | setdef | MIT | Moves each doc comment onto the signature it documents, and keeps it there |
+| 2026-12-28 00:21:41 | [tenant_leaks](https://rubygems.org/gems/tenant_leaks) | 0.2.0 | Ammar Kandel | MIT | TenantLeaks checks the SQL your Rails app runs and stops queries that read or c… |
 
 ## Data source
 
