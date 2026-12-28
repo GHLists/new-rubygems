@@ -9,36 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 05:20 UTC
+## Latest list — 2026-12-28 06:22 UTC
 
-New gems created between 2026-12-28 04:20 UTC and 2026-12-28 05:20 UTC.
+New gems created between 2026-12-28 05:20 UTC and 2026-12-28 06:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T05-20-51-811101Z.csv)
+[Full CSV](data/new-gems-2026-12-28T06-22-04-788153Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 04:21:34 | [k8c](https://rubygems.org/gems/k8c) | 0.1.0 | Waldemar Quevedo | Apache-2.0 | client-go's behavior compiled into pure Ruby. |
-| 2026-12-28 04:58:37 | [zanauth](https://rubygems.org/gems/zanauth) | 2026.12.0 | ZanHosting Corporation | Apache-2.0 | Sign users in with ZanAuth using OAuth 2.0 and PKCE, store sessions in sealed c… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:02:46 | [pdfspine-rb](https://rubygems.org/gems/pdfspine-rb) | 0.1.1 | Tim Lee | MIT | pdfspine-rb exposes the pdfspine Rust PDF engine to Ruby through a native exten… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:03:04 | [garu-rb](https://rubygems.org/gems/garu-rb) | 0.1.1 | Tim Lee | MIT | garu-rb exposes the garu-core Korean morphological analyzer to Ruby through a n… |
-| 2026-12-28 05:05:33 | [spicyapi](https://rubygems.org/gems/spicyapi) | 0.1.0 | SpicyAPI | MIT | Zero-dependency Ruby SDK for SpicyAPI (https://spicyapi.ai) providing public mo… |
-| 2026-12-28 05:19:54 | [tlruby](https://rubygems.org/gems/tlruby) | 0.2.0 | Tim Lee | MIT | A terminal coding agent written in Ruby |
+| 2026-12-28 05:52:48 | [k8c](https://rubygems.org/gems/k8c) | 0.1.1 | Waldemar Quevedo | Apache-2.0 | client-go's behavior compiled into pure Ruby. |
+| 2026-12-28 05:54:17 | [rake-cross-compiler](https://rubygems.org/gems/rake-cross-compiler) | 0.0.0 | Marco Roth | MIT | Placeholder release without any code. The first usable version will be 0.0.1. |
+| 2026-12-28 06:17:42 | [mindthedragons](https://rubygems.org/gems/mindthedragons) | 0.1.0 | Mind the Dragons | Apache-2.0 | One line in an MCP server written in Ruby: a Rack middleware for a server on th… |
 
 ## Data source
 

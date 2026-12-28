@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T05:52:48.419Z,k8c,0.1.1,136,Waldemar Quevedo,Apache-2.0,client-go's behavior compiled into pure Ruby.
+2026-12-28T05:54:17.816Z,rake-cross-compiler,0.0.0,80,Marco Roth,MIT,Placeholder release without any code. The first usable version will be 0.0.1.
+2026-12-28T06:17:42.073Z,mindthedragons,0.1.0,9,Mind the Dragons,Apache-2.0,"One line in an MCP server written in Ruby: a Rack middleware for a server on the web, one call for a server over standard input and output, and one call for a fast-mcp server. It has no dependencies, never slows or breaks a tool call, and sends no input values and nothing a tool sent back unless yo…"
