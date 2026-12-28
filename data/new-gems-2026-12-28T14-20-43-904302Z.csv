@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T13:46:19.571Z,ai_mention_tools_compare,1.0.0,76,Josh,MIT,"Dependency-free Ruby library and CLI comparing AI mention tracking tools on monthly price, engine coverage, free audits or trials, and citation depth. Companion dataset to https://aimentiontrackingtools.com/."
+2026-12-28T13:46:20.538Z,ai_citation_audit_kit,1.0.0,75,Josh,MIT,"Dependency-free Ruby library and CLI that builds a 20-prompt AI citation audit checklist across ChatGPT, Perplexity, Google AI Overviews, and Gemini, and computes citation share of voice from completed CSV logs. Companion to https://aicitationtracking.com/."
+2026-12-28T13:57:26.299Z,pocketalert,0.1.0,63,Pocket Alert,MIT,"Official Pocket Alert SDK. Send push notifications to iOS and Android from your code, ask for an approval and wait for the answer, and manage your Pocket Alert account."
