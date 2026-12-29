@@ -1,0 +1,9 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T16:24:48.145Z,crawlora-starbucks,0.1.0,94,Crawlora,MIT,"Ruby client for Crawlora's hosted Starbucks API. Access store locations, national menus, product details, and nutrition. Requires a Crawlora API key."
+2026-12-29T16:25:21.993Z,crawlora-7now,0.1.0,94,Crawlora,MIT,"Ruby client for Crawlora's hosted 7NOW API. Access store discovery, product catalogs, category and keyword search, deals, and availability. Requires a Crawlora API key."
+2026-12-29T16:25:31.061Z,crawlora-whatnot,0.1.0,94,Crawlora,MIT,"Ruby client for Crawlora's hosted Whatnot API. Access marketplace categories, live show discovery and details, and public seller profiles. Requires a Crawlora API key."
+2026-12-29T16:26:00.53Z,crawlora-lazada,0.1.0,94,Crawlora,MIT,"Ruby client for Crawlora's hosted Lazada API. Access regional storefronts, category trees, product discovery, flash sales, and item details. Requires a Crawlora API key."
+2026-12-29T16:26:15.097Z,crawlora-hackernews,0.1.0,96,Crawlora,MIT,"Ruby client for Crawlora's hosted Hacker News API. Access story and comment search, item threads, public user profiles, and story lists. Requires a Crawlora API key."
+2026-12-29T16:28:07.557Z,crawlora-steamcharts,0.1.0,84,Crawlora,MIT,"Ruby client for Crawlora's hosted SteamCharts API. Access game search, player counts and history, rankings, and trending games. Requires a Crawlora API key."
+2026-12-29T16:28:18.355Z,colombian_address,0.1.0,92,Jairo Moncada,MIT,"Normalize Colombian addresses: carrera, calle, diagonal, transversal. Normaliza direcciones y nomenclatura de Colombia."
+2026-12-29T16:51:59.715Z,ethiopian_calendar,0.1.0,72,Nebiyu,MIT,"Converts between the Gregorian and Ethiopian calendars, formats Ethiopian dates with a strftime-style API in Amharic or English, renders Ge'ez numerals, and optionally plugs into I18n.l / Rails so localized dates use the Ethiopian calendar."
