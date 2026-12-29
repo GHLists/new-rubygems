@@ -9,23 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 11:22 UTC
+## Latest list — 2026-12-29 12:18 UTC
 
-New gems created between 2026-12-29 10:22 UTC and 2026-12-29 11:22 UTC.
+New gems created between 2026-12-29 11:22 UTC and 2026-12-29 12:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T11-22-16-031421Z.csv)
+[Full CSV](data/new-gems-2026-12-29T12-18-49-529573Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 10:22:54 | [smart_graph](https://rubygems.org/gems/smart_graph) | 0.4.0 | Kaíque Kandy Koga | BSD-3-Clause | Build AI automation from a few primitives: steps that are any Ruby object with… |
-| 2026-12-29 10:35:53 | [railigent](https://rubygems.org/gems/railigent) | 0.1.0 | Goktug Erol | MIT | Railigent is a production-oriented, open-source agentic AI framework designed s… |
-| 2026-12-29 10:44:35 | [pym](https://rubygems.org/gems/pym) | 0.4.1 | setdef | Apache-2.0; 0BSD; BSD-3-Claus… | Poka-Yoke Mutation verifies your poka-yokes, your Minitest or RSpec tests. A re… |
-| 2026-12-29 10:44:35 | [pym](https://rubygems.org/gems/pym) | 0.4.1 | setdef | Apache-2.0; 0BSD; BSD-3-Claus… | Poka-Yoke Mutation verifies your poka-yokes, your Minitest or RSpec tests. A re… |
-| 2026-12-29 10:44:35 | [pym](https://rubygems.org/gems/pym) | 0.4.1 | setdef | Apache-2.0; 0BSD; BSD-3-Claus… | Poka-Yoke Mutation verifies your poka-yokes, your Minitest or RSpec tests. A re… |
-| 2026-12-29 10:44:35 | [pym](https://rubygems.org/gems/pym) | 0.4.1 | setdef | Apache-2.0; 0BSD; BSD-3-Claus… | Poka-Yoke Mutation verifies your poka-yokes, your Minitest or RSpec tests. A re… |
-| 2026-12-29 10:44:35 | [pym](https://rubygems.org/gems/pym) | 0.4.1 | setdef | Apache-2.0; 0BSD; BSD-3-Claus… | Poka-Yoke Mutation verifies your poka-yokes, your Minitest or RSpec tests. A re… |
-| 2026-12-29 10:44:35 | [pym](https://rubygems.org/gems/pym) | 0.4.1 | setdef | Apache-2.0; 0BSD; BSD-3-Claus… | Poka-Yoke Mutation verifies your poka-yokes, your Minitest or RSpec tests. A re… |
-| 2026-12-29 11:19:20 | [xdefend-console](https://rubygems.org/gems/xdefend-console) | 0.1.0 | Xtarwall | Apache-2.0 | The only XDefend for Ruby code that talks to the network, kept apart from the g… |
+| 2026-12-29 11:34:19 | [fusion-rails](https://rubygems.org/gems/fusion-rails) | 0.1.0 | Craig Davidson | MIT | fusion-rails is the consolidated Fusion platform for Rails 8.1+ applications: a… |
+| 2026-12-29 11:34:21 | [fusion-agent](https://rubygems.org/gems/fusion-agent) | 0.1.0 | Craig Davidson | MIT | fusion-agent extends fusion-rails with the agent layer: conversational engageme… |
+| 2026-12-29 11:56:20 | [precono](https://rubygems.org/gems/precono) | 0.1.2 | Ribose Inc. | MIT | Precono is the shared core data model for harmonized diagnostics and logging ch… |
 
 ## Data source
 
