@@ -9,25 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 07:20 UTC
+## Latest list — 2026-12-29 08:19 UTC
 
-New gems created between 2026-12-29 06:18 UTC and 2026-12-29 07:20 UTC.
+New gems created between 2026-12-29 07:20 UTC and 2026-12-29 08:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T07-20-44-260947Z.csv)
+[Full CSV](data/new-gems-2026-12-29T08-19-01-862182Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:42:10 | [fledge](https://rubygems.org/gems/fledge) | 0.37.0 | Kerrick Long | MIT | Ship a Ruby app to people who don't use Ruby. |
-| 2026-12-29 06:51:20 | [spin-dle](https://rubygems.org/gems/spin-dle) | 0.1.0 | Ruby Spins | MIT | spindle starts an app's server, job workers and dev tools together, labels thei… |
-| 2026-12-29 07:14:25 | [vagrant-wsl2](https://rubygems.org/gems/vagrant-wsl2) | 0.1.0 | Joaquin Menchaca | MIT | Runs Vagrant machines as WSL2 distros on Windows, Home edition included, from w… |
-| 2026-12-29 07:19:34 | [v_rtl_composer](https://rubygems.org/gems/v_rtl_composer) | 0.1.1 | Junichiro Minamitani | MIT | V-RTL Composer is a Ruby toolkit for parsing, integrating, refactoring, buffer… |
+| 2026-12-29 07:23:25 | [multichain_preflight_validator](https://rubygems.org/gems/multichain_preflight_validator) | 1.0.0 | AllSwap Engineering | MIT | Zero-dependency Ruby pre-flight validation library for EVM (0x), Bitcoin (Bech3… |
+| 2026-12-29 07:44:23 | [vobiz](https://rubygems.org/gems/vobiz) | 0.1.0 | Vobiz | MIT | Use the Vobiz API from Ruby: voice calls, SIP trunking, phone numbers and messa… |
+| 2026-12-29 07:54:30 | [precono](https://rubygems.org/gems/precono) | 0.1.1 | Ribose Inc. | MIT | Precono is the shared core data model for harmonized diagnostics and logging ch… |
+| 2026-12-29 08:13:42 | [smart_graph](https://rubygems.org/gems/smart_graph) | 0.3.0 | Kaíque Kandy Koga | BSD-3-Clause | Build AI automation from a few primitives: steps that are any Ruby object with… |
 
 ## Data source
 

@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T07:23:25.159Z,multichain_preflight_validator,1.0.0,91,AllSwap Engineering,MIT,"Zero-dependency Ruby pre-flight validation library for EVM (0x), Bitcoin (Bech32/Bech32m/Base58), Solana, TRON, Polkadot SS58, and mandatory Destination Tag/Memo chains (XRP, XLM, TON, EOS, ATOM)."
+2026-12-29T07:44:23.256Z,vobiz,0.1.0,69,Vobiz,MIT,"Use the Vobiz API from Ruby: voice calls, SIP trunking, phone numbers and messaging (SMS, MMS and RCS)."
+2026-12-29T07:54:30.126Z,precono,0.1.1,204,Ribose Inc.,MIT,"Precono is the shared core data model for harmonized diagnostics and logging channels: frozen, Ractor-safe Diagnostic, Location, Channel, LogEvent and Diagnostics value objects with schema-driven validation, shared enums and dictionary, and per-library profiles. Stdlib only, no runtime dependencies."
+2026-12-29T08:13:42.598Z,smart_graph,0.3.0,10,Kaíque Kandy Koga,BSD-3-Clause,"Build AI automation from a few primitives: steps that are any Ruby object with a call method, graphs that connect them and run in parallel where they can, and agents with tools on top."
