@@ -9,16 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 01:18 UTC
+## Latest list — 2026-12-29 02:21 UTC
 
-New gems created between 2026-12-29 00:20 UTC and 2026-12-29 01:18 UTC.
+New gems created between 2026-12-29 01:18 UTC and 2026-12-29 02:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T01-18-50-414035Z.csv)
+[Full CSV](data/new-gems-2026-12-29T02-21-56-531001Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 00:27:50 | [logira-sdk-ruby](https://rubygems.org/gems/logira-sdk-ruby) | 0.1.0 | Logira | MIT | Official Ruby client library for the Logira structured logging API. Buffers and… |
-| 2026-12-29 00:37:47 | [transcriptyt-client](https://rubygems.org/gems/transcriptyt-client) | 0.1.0 | Transcriptyt | MIT | YouTube transcripts from your own machine, with an opt-in fallback to the Trans… |
+| 2026-12-29 01:30:24 | [ruby_langfuse](https://rubygems.org/gems/ruby_langfuse) | 0.2.1 | Kaíque Kandy Koga | BSD-3-Clause | Trace LLM applications with Langfuse from Ruby. Tracing is built on OpenTelemet… |
+| 2026-12-29 01:48:40 | [omnibuf](https://rubygems.org/gems/omnibuf) | 0.1.0 | Kevin McDonald | Apache-2.0 | Self-describing, header-hoppable binary serialization implementing the OmniBuf… |
+| 2026-12-29 01:48:40 | [omnibuf](https://rubygems.org/gems/omnibuf) | 0.1.0 | Kevin McDonald | Apache-2.0 | Self-describing, header-hoppable binary serialization implementing the OmniBuf… |
+| 2026-12-29 01:48:40 | [omnibuf](https://rubygems.org/gems/omnibuf) | 0.1.0 | Kevin McDonald | Apache-2.0 | Self-describing, header-hoppable binary serialization implementing the OmniBuf… |
+| 2026-12-29 01:48:40 | [omnibuf](https://rubygems.org/gems/omnibuf) | 0.1.0 | Kevin McDonald | Apache-2.0 | Self-describing, header-hoppable binary serialization implementing the OmniBuf… |
+| 2026-12-29 01:48:40 | [omnibuf](https://rubygems.org/gems/omnibuf) | 0.1.0 | Kevin McDonald | Apache-2.0 | Self-describing, header-hoppable binary serialization implementing the OmniBuf… |
+| 2026-12-29 02:05:52 | [selagraph](https://rubygems.org/gems/selagraph) | 0.0.1 | Ribose Inc. | MIT | The Ruby runtime for Selagraph — the one engine, bound through its C ABI |
 
 ## Data source
 
