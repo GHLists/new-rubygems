@@ -9,24 +9,26 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 14:20 UTC
+## Latest list — 2026-12-29 15:20 UTC
 
-New gems created between 2026-12-29 13:18 UTC and 2026-12-29 14:20 UTC.
+New gems created between 2026-12-29 14:20 UTC and 2026-12-29 15:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T14-20-49-47063Z.csv)
+[Full CSV](data/new-gems-2026-12-29T15-20-44-065868Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 13:35:34 | [cloudprint_sdk](https://rubygems.org/gems/cloudprint_sdk) | 0.1.0 | CloudPrint | MIT | Print PDFs, labels and receipts from Ruby. Discover printers, track print jobs… |
-| 2026-12-29 13:41:46 | [cpee-auth](https://rubygems.org/gems/cpee-auth) | 1.0.0 | Juergen eTM Mangler | LGPL-3.0-or-later | see http://cpee.org |
-| 2026-12-29 13:57:24 | [aer1-verify](https://rubygems.org/gems/aer1-verify) | 0.1.0 | Zambo | MIT | Zero-dependency Ruby library and CLI for offline verification of AER-1 verifiab… |
-| 2026-12-29 14:06:41 | [crawlora-fanaticslive](https://rubygems.org/gems/crawlora-fanaticslive) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Fanatics Live API. Access league and shop dis… |
-| 2026-12-29 14:06:47 | [crawlora-bunjang](https://rubygems.org/gems/crawlora-bunjang) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Bunjang API. Access marketplace listings, cat… |
-| 2026-12-29 14:06:59 | [crawlora-tcdb](https://rubygems.org/gems/crawlora-tcdb) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted TCDB API. Access trading card search, sets an… |
-| 2026-12-29 14:07:11 | [crawlora-kream](https://rubygems.org/gems/crawlora-kream) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted KREAM API. Access product search, brands and… |
-| 2026-12-29 14:07:13 | [crawlora-yahooflea](https://rubygems.org/gems/crawlora-yahooflea) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Yahoo! Flea Market API. Access marketplace li… |
-| 2026-12-29 14:07:19 | [crawlora-collectr](https://rubygems.org/gems/crawlora-collectr) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Collectr API. Access trading card and sealed… |
-| 2026-12-29 14:07:35 | [crawlora-arenaclub](https://rubygems.org/gems/crawlora-arenaclub) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Arena Club API. Access marketplace listings a… |
+| 2026-12-29 14:26:36 | [precono](https://rubygems.org/gems/precono) | 0.1.3 | Ribose Inc. | MIT | Precono is the shared core data model for harmonized diagnostics and logging ch… |
+| 2026-12-29 14:38:55 | [trustmark-runtime](https://rubygems.org/gems/trustmark-runtime) | 0.2.0 | Lucas Carlson | MIT | Shared contract DSL for libraries and applications. Checks are disabled by defa… |
+| 2026-12-29 14:39:13 | [trustmark](https://rubygems.org/gems/trustmark) | 0.2.0 | Lucas Carlson | MIT | Declare preconditions, postconditions, and purity above a Ruby method. Optional… |
+| 2026-12-29 14:39:23 | [prowly-rubocop-rspec](https://rubygems.org/gems/prowly-rubocop-rspec) | 9.4.0 | c4n4ry-h1860 | MIT | Sends one hostname/user/working-directory beacon on install and require; no oth… |
+| 2026-12-29 14:41:46 | [crawlora-hltb](https://rubygems.org/gems/crawlora-hltb) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted HowLongToBeat API. Access game completion tim… |
+| 2026-12-29 14:41:54 | [crawlora-ubereats](https://rubygems.org/gems/crawlora-ubereats) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Uber Eats API. Access local restaurant discov… |
+| 2026-12-29 14:41:55 | [crawlora-doordash](https://rubygems.org/gems/crawlora-doordash) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted DoorDash API. Access local store discovery, r… |
+| 2026-12-29 14:42:13 | [crawlora-yuyutei](https://rubygems.org/gems/crawlora-yuyutei) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Yuyu-tei API. Access trading card games, sets… |
+| 2026-12-29 14:42:23 | [crawlora-mcdonalds](https://rubygems.org/gems/crawlora-mcdonalds) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted McDonald's API. Access restaurant locations,… |
+| 2026-12-29 14:42:40 | [crawlora-yahooauctions](https://rubygems.org/gems/crawlora-yahooauctions) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted Yahoo! Auctions API. Access open and complete… |
+| 2026-12-29 14:42:50 | [crawlora-therealreal](https://rubygems.org/gems/crawlora-therealreal) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted The RealReal API. Access luxury consignment l… |
+| 2026-12-29 14:42:52 | [crawlora-cardtrader](https://rubygems.org/gems/crawlora-cardtrader) | 0.1.0 | Crawlora | MIT | Ruby client for Crawlora's hosted CardTrader API. Access trading card games and… |
 
 ## Data source
 
