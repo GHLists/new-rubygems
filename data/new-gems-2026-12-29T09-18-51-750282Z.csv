@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T09:12:17.145Z,validemail-client,0.1.0,14,ValidEmail,MIT,"Checks whether email addresses can receive mail, one at a time or as a list, without sending an email to them."
