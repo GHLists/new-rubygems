@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T19:27:02.539Z,graaf-lang,0.1.0,95,"Timon Vonk, Bosun.ai",MIT,Check references and graph policies with the Rust reader embedded as WebAssembly.
+2026-12-29T19:39:04.312Z,journeys,0.1.1,92,Avdi Grimm,MIT,"Process objects for multi-step, non-transactional work"
+2026-12-29T20:03:24.825Z,osc508,0.4.0,64,Henry Catalini Smith,MIT,"Adds OSC 508 support to terminal programs, which gives screen readers and other assistive technology an accessibility tree instead of a grid of characters. It has no dependencies, and isn't tied to a TUI framework."
+2026-12-29T20:13:53.862Z,tencentcloud-sdk-cmr,3.0.1411,5,Tencent Cloud,Apache-2.0,"Tencent Cloud Ruby SDK is the official software development kit, which allows Ruby developers to write software that makes use of Tencent Cloud service CMR."
+2026-12-29T20:14:19.07Z,tencentcloud-sdk-fwm,3.0.1411,2,Tencent Cloud,Apache-2.0,"Tencent Cloud Ruby SDK is the official software development kit, which allows Ruby developers to write software that makes use of Tencent Cloud service FWM."

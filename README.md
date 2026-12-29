@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 19:21 UTC
+## Latest list — 2026-12-29 20:20 UTC
 
-New gems created between 2026-12-29 18:19 UTC and 2026-12-29 19:21 UTC.
+New gems created between 2026-12-29 19:21 UTC and 2026-12-29 20:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T19-21-00-928595Z.csv)
+[Full CSV](data/new-gems-2026-12-29T20-20-55-631901Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 18:28:49 | [bancard-rails](https://rubygems.org/gems/bancard-rails) | 0.1.0 | Maxi | MIT | Cliente de Bancard vPOS (single_buy, confirmaciones, rollback, catastro de tarj… |
-| 2026-12-29 18:47:17 | [spin-doctor](https://rubygems.org/gems/spin-doctor) | 0.1.0 | Ruby Spins contributors | MIT | Read-only checks of a project and the tools it needs, with a next step for each… |
+| 2026-12-29 19:27:02 | [graaf-lang](https://rubygems.org/gems/graaf-lang) | 0.1.0 | Timon Vonk, Bosun.ai | MIT | Check references and graph policies with the Rust reader embedded as WebAssembl… |
+| 2026-12-29 19:39:04 | [journeys](https://rubygems.org/gems/journeys) | 0.1.1 | Avdi Grimm | MIT | Process objects for multi-step, non-transactional work |
+| 2026-12-29 20:03:24 | [osc508](https://rubygems.org/gems/osc508) | 0.4.0 | Henry Catalini Smith | MIT | Adds OSC 508 support to terminal programs, which gives screen readers and other… |
+| 2026-12-29 20:13:53 | [tencentcloud-sdk-cmr](https://rubygems.org/gems/tencentcloud-sdk-cmr) | 3.0.1411 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-29 20:14:19 | [tencentcloud-sdk-fwm](https://rubygems.org/gems/tencentcloud-sdk-fwm) | 3.0.1411 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
 
 ## Data source
 
