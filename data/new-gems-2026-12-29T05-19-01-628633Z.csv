@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T05:10:43.169Z,precono,0.1.0,26,Ribose Inc.,MIT,"Precono is the shared core data model for harmonized diagnostics and logging channels: frozen, Ractor-safe Diagnostic, Location, Channel, LogEvent and Diagnostics value objects with schema-driven validation, shared enums and dictionary, and per-library profiles. Stdlib only, no runtime dependencies."
