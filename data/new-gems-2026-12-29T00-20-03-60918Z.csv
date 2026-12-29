@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-28T23:49:30.678Z,lobzique-nokogiri,0.3.0,76,Jury Razumau,MIT,"lobzique as Nokogiri, for apps that need Nokogiri for HTML and XML"
+2026-12-29T00:08:26.609Z,ruby_langfuse,0.2.0,69,Kaíque Kandy Koga,BSD-3-Clause,"Trace LLM applications with Langfuse from Ruby. Tracing is built on OpenTelemetry, as in the Python and JavaScript SDKs of Langfuse. Prompt management, scores and datasets are included."
+2026-12-29T00:10:35.412Z,efs-ts,0.1.0,28,Juha Korpela,MIT,"Join dated observations across calendars, audit missing and carried prices, compute rolling statistics and analyze returns with TS and TSS."

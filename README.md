@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-28 22:20 UTC
+## Latest list — 2026-12-29 00:20 UTC
 
-New gems created between 2026-12-28 21:20 UTC and 2026-12-28 22:20 UTC.
+New gems created between 2026-12-28 23:21 UTC and 2026-12-29 00:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-28T22-20-50-035591Z.csv)
+[Full CSV](data/new-gems-2026-12-29T00-20-03-60918Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 21:43:29 | [charon-io](https://rubygems.org/gems/charon-io) | 0.1.1 | h3xc4t | MIT; Apache-2.0 | Files, sockets, processes and timers through io_uring, kqueue and a pool of thr… |
-| 2026-12-28 22:19:42 | [omni_loader](https://rubygems.org/gems/omni_loader) | 0.0.0 | Brooke Kuhlmann | Hippocratic-2.1 | A monadic loader of multiple data formats. |
+| 2026-12-28 23:49:30 | [lobzique-nokogiri](https://rubygems.org/gems/lobzique-nokogiri) | 0.3.0 | Jury Razumau | MIT | lobzique as Nokogiri, for apps that need Nokogiri for HTML and XML |
+| 2026-12-29 00:08:26 | [ruby_langfuse](https://rubygems.org/gems/ruby_langfuse) | 0.2.0 | Kaíque Kandy Koga | BSD-3-Clause | Trace LLM applications with Langfuse from Ruby. Tracing is built on OpenTelemet… |
+| 2026-12-29 00:10:35 | [efs-ts](https://rubygems.org/gems/efs-ts) | 0.1.0 | Juha Korpela | MIT | Join dated observations across calendars, audit missing and carried prices, com… |
 
 ## Data source
 
