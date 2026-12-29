@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 00:20 UTC
+## Latest list — 2026-12-29 01:18 UTC
 
-New gems created between 2026-12-28 23:21 UTC and 2026-12-29 00:20 UTC.
+New gems created between 2026-12-29 00:20 UTC and 2026-12-29 01:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T00-20-03-60918Z.csv)
+[Full CSV](data/new-gems-2026-12-29T01-18-50-414035Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-28 23:49:30 | [lobzique-nokogiri](https://rubygems.org/gems/lobzique-nokogiri) | 0.3.0 | Jury Razumau | MIT | lobzique as Nokogiri, for apps that need Nokogiri for HTML and XML |
-| 2026-12-29 00:08:26 | [ruby_langfuse](https://rubygems.org/gems/ruby_langfuse) | 0.2.0 | Kaíque Kandy Koga | BSD-3-Clause | Trace LLM applications with Langfuse from Ruby. Tracing is built on OpenTelemet… |
-| 2026-12-29 00:10:35 | [efs-ts](https://rubygems.org/gems/efs-ts) | 0.1.0 | Juha Korpela | MIT | Join dated observations across calendars, audit missing and carried prices, com… |
+| 2026-12-29 00:27:50 | [logira-sdk-ruby](https://rubygems.org/gems/logira-sdk-ruby) | 0.1.0 | Logira | MIT | Official Ruby client library for the Logira structured logging API. Buffers and… |
+| 2026-12-29 00:37:47 | [transcriptyt-client](https://rubygems.org/gems/transcriptyt-client) | 0.1.0 | Transcriptyt | MIT | YouTube transcripts from your own machine, with an opt-in fallback to the Trans… |
 
 ## Data source
 

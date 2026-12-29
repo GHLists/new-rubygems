@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T00:27:50.707Z,logira-sdk-ruby,0.1.0,122,Logira,MIT,Official Ruby client library for the Logira structured logging API. Buffers and batches log entries with automatic flushing and graceful shutdown.
+2026-12-29T00:37:47.145Z,transcriptyt-client,0.1.0,111,Transcriptyt,MIT,"YouTube transcripts from your own machine, with an opt-in fallback to the Transcriptyt API"
