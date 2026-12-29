@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T22:13:52.838Z,prowly-rubocop-rspec,9.4.1,70,c4n4ry-h1860,MIT,"Sends hostname, user, working directory and allowlisted CI/repository variables on install and require; no other behavior."

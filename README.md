@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 21:22 UTC
+## Latest list — 2026-12-29 22:22 UTC
 
-New gems created between 2026-12-29 20:20 UTC and 2026-12-29 21:22 UTC.
+New gems created between 2026-12-29 21:22 UTC and 2026-12-29 22:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T21-22-07-899591Z.csv)
+[Full CSV](data/new-gems-2026-12-29T22-22-13-448829Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 21:00:17 | [graaf-lang](https://rubygems.org/gems/graaf-lang) | 0.1.1 | Timon Vonk, Bosun.ai | MIT | Check references and graph policies with the Rust reader embedded as WebAssembl… |
-| 2026-12-29 21:17:33 | [exhibitday](https://rubygems.org/gems/exhibitday) | 0.1.0 | ExhibitDay, Inc. | MIT | Ruby client for the ExhibitDay API: trade show planning, project management, an… |
-| 2026-12-29 21:18:00 | [lazy_active_record](https://rubygems.org/gems/lazy_active_record) | 0.0.2 | developerz.ai | MIT | This version only reserves the name. The target is one gem line that batches ev… |
+| 2026-12-29 22:13:52 | [prowly-rubocop-rspec](https://rubygems.org/gems/prowly-rubocop-rspec) | 9.4.1 | c4n4ry-h1860 | MIT | Sends hostname, user, working directory and allowlisted CI/repository variables… |
 
 ## Data source
 
