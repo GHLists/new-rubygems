@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T05:50:15.967Z,smart_graph,0.1.0,80,Kaíque Kandy Koga,BSD-3-Clause,"Build AI automation from a few primitives: steps that are any Ruby object with a call method, graphs that connect them and run in parallel where they can, and agents with tools on top."
+2026-12-29T05:53:34.749Z,trustmark,0.1.0,97,Lucas Carlson,MIT,"Declare preconditions, postconditions, and purity above a Ruby method. Optionally prove supported integer functions with Z3."

@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 05:19 UTC
+## Latest list — 2026-12-29 06:18 UTC
 
-New gems created between 2026-12-29 04:21 UTC and 2026-12-29 05:19 UTC.
+New gems created between 2026-12-29 05:19 UTC and 2026-12-29 06:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T05-19-01-628633Z.csv)
+[Full CSV](data/new-gems-2026-12-29T06-18-55-974207Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 05:10:43 | [precono](https://rubygems.org/gems/precono) | 0.1.0 | Ribose Inc. | MIT | Precono is the shared core data model for harmonized diagnostics and logging ch… |
+| 2026-12-29 05:50:15 | [smart_graph](https://rubygems.org/gems/smart_graph) | 0.1.0 | Kaíque Kandy Koga | BSD-3-Clause | Build AI automation from a few primitives: steps that are any Ruby object with… |
+| 2026-12-29 05:53:34 | [trustmark](https://rubygems.org/gems/trustmark) | 0.1.0 | Lucas Carlson | MIT | Declare preconditions, postconditions, and purity above a Ruby method. Optional… |
 
 ## Data source
 
