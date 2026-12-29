@@ -1,0 +1,11 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T13:35:34.909Z,cloudprint_sdk,0.1.0,85,CloudPrint,MIT,"Print PDFs, labels and receipts from Ruby. Discover printers, track print jobs and manage customer accounts with CloudPrint."
+2026-12-29T13:41:46.516Z,cpee-auth,1.0.0,71,Juergen eTM Mangler,LGPL-3.0-or-later,see http://cpee.org
+2026-12-29T13:57:24.154Z,aer1-verify,0.1.0,62,Zambo,MIT,Zero-dependency Ruby library and CLI for offline verification of AER-1 verifiable execution receipts and Zambo Handover bundles. Recomputes SHA-256 commitments over canonical JSON bytes with Ruby stdlib only.
+2026-12-29T14:06:41.056Z,crawlora-fanaticslive,0.1.0,47,Crawlora,MIT,"Ruby client for Crawlora's hosted Fanatics Live API. Access league and shop discovery, live and replay shows, card breaks, and spot search. Requires a Crawlora API key."
+2026-12-29T14:06:47.754Z,crawlora-bunjang,0.1.0,47,Crawlora,MIT,"Ruby client for Crawlora's hosted Bunjang API. Access marketplace listings, categories, similar products, shop profiles and reviews, and trending keywords. Requires a Crawlora API key."
+2026-12-29T14:06:59.414Z,crawlora-tcdb,0.1.0,45,Crawlora,MIT,"Ruby client for Crawlora's hosted TCDB API. Access trading card search, sets and checklists, card prices, players, teams, and card shows. Requires a Crawlora API key."
+2026-12-29T14:07:11.424Z,crawlora-kream,0.1.0,44,Crawlora,MIT,"Ruby client for Crawlora's hosted KREAM API. Access product search, brands and categories, product options, market snapshots, and price charts. Requires a Crawlora API key."
+2026-12-29T14:07:13.052Z,crawlora-yahooflea,0.1.0,46,Crawlora,MIT,"Ruby client for Crawlora's hosted Yahoo! Flea Market API. Access marketplace listings, categories and brands, products, seller ratings, catalogs, and public barter listings. Requires a Crawlora API key."
+2026-12-29T14:07:19.484Z,crawlora-collectr,0.1.0,41,Crawlora,MIT,"Ruby client for Crawlora's hosted Collectr API. Access trading card and sealed product discovery, set analytics, trending items, and public showcases. Requires a Crawlora API key."
+2026-12-29T14:07:35.324Z,crawlora-arenaclub,0.1.0,46,Crawlora,MIT,"Ruby client for Crawlora's hosted Arena Club API. Access marketplace listings and filters, auctions, graded item lookup, comparable sales, and population reports. Requires a Crawlora API key."
