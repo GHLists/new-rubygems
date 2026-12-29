@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 20:20 UTC
+## Latest list — 2026-12-29 21:22 UTC
 
-New gems created between 2026-12-29 19:21 UTC and 2026-12-29 20:20 UTC.
+New gems created between 2026-12-29 20:20 UTC and 2026-12-29 21:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T20-20-55-631901Z.csv)
+[Full CSV](data/new-gems-2026-12-29T21-22-07-899591Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 19:27:02 | [graaf-lang](https://rubygems.org/gems/graaf-lang) | 0.1.0 | Timon Vonk, Bosun.ai | MIT | Check references and graph policies with the Rust reader embedded as WebAssembl… |
-| 2026-12-29 19:39:04 | [journeys](https://rubygems.org/gems/journeys) | 0.1.1 | Avdi Grimm | MIT | Process objects for multi-step, non-transactional work |
-| 2026-12-29 20:03:24 | [osc508](https://rubygems.org/gems/osc508) | 0.4.0 | Henry Catalini Smith | MIT | Adds OSC 508 support to terminal programs, which gives screen readers and other… |
-| 2026-12-29 20:13:53 | [tencentcloud-sdk-cmr](https://rubygems.org/gems/tencentcloud-sdk-cmr) | 3.0.1411 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
-| 2026-12-29 20:14:19 | [tencentcloud-sdk-fwm](https://rubygems.org/gems/tencentcloud-sdk-fwm) | 3.0.1411 | Tencent Cloud | Apache-2.0 | Tencent Cloud Ruby SDK is the official software development kit, which allows R… |
+| 2026-12-29 21:00:17 | [graaf-lang](https://rubygems.org/gems/graaf-lang) | 0.1.1 | Timon Vonk, Bosun.ai | MIT | Check references and graph policies with the Rust reader embedded as WebAssembl… |
+| 2026-12-29 21:17:33 | [exhibitday](https://rubygems.org/gems/exhibitday) | 0.1.0 | ExhibitDay, Inc. | MIT | Ruby client for the ExhibitDay API: trade show planning, project management, an… |
+| 2026-12-29 21:18:00 | [lazy_active_record](https://rubygems.org/gems/lazy_active_record) | 0.0.2 | developerz.ai | MIT | This version only reserves the name. The target is one gem line that batches ev… |
 
 ## Data source
 

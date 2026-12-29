@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T21:00:17.577Z,graaf-lang,0.1.1,77,"Timon Vonk, Bosun.ai",MIT,Check references and graph policies with the Rust reader embedded as WebAssembly.
+2026-12-29T21:17:33.825Z,exhibitday,0.1.0,0,"ExhibitDay, Inc.",MIT,"Ruby client for the ExhibitDay API: trade show planning, project management, and event team collaboration software for exhibitors. Read and change Events, Tasks, budgets, booth services, shipments, travel and Asset reservations."
+2026-12-29T21:18:00.279Z,lazy_active_record,0.0.2,0,developerz.ai,MIT,"This version only reserves the name. The target is one gem line that batches every N+1 it can and stops loading what nobody reads, on by default, with the same results as plain Rails. The design, research and roadmap are in the repository."
