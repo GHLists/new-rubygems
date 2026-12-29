@@ -9,17 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 12:18 UTC
+## Latest list — 2026-12-29 13:18 UTC
 
-New gems created between 2026-12-29 11:22 UTC and 2026-12-29 12:18 UTC.
+New gems created between 2026-12-29 12:18 UTC and 2026-12-29 13:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T12-18-49-529573Z.csv)
+[Full CSV](data/new-gems-2026-12-29T13-18-51-792742Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 11:34:19 | [fusion-rails](https://rubygems.org/gems/fusion-rails) | 0.1.0 | Craig Davidson | MIT | fusion-rails is the consolidated Fusion platform for Rails 8.1+ applications: a… |
-| 2026-12-29 11:34:21 | [fusion-agent](https://rubygems.org/gems/fusion-agent) | 0.1.0 | Craig Davidson | MIT | fusion-agent extends fusion-rails with the agent layer: conversational engageme… |
-| 2026-12-29 11:56:20 | [precono](https://rubygems.org/gems/precono) | 0.1.2 | Ribose Inc. | MIT | Precono is the shared core data model for harmonized diagnostics and logging ch… |
+| 2026-12-29 12:36:30 | [muse_ai_pro](https://rubygems.org/gems/muse_ai_pro) | 0.1.0 | Muse AI | MIT | Utility gem providing metadata and URL helpers for Muse AI (https://muse-ai.pro… |
+| 2026-12-29 12:36:34 | [seedance2_app](https://rubygems.org/gems/seedance2_app) | 0.1.0 | Seedance 2 | MIT | Utility gem providing metadata and URL helpers for Seedance 2 (https://seedance… |
+| 2026-12-29 12:42:57 | [hr_template_kit](https://rubygems.org/gems/hr_template_kit) | 1.0.0 | Josh | MIT | MIT-licensed Ruby library and CLI providing practical templates for job descrip… |
+| 2026-12-29 12:43:00 | [geo_readiness_audit](https://rubygems.org/gems/geo_readiness_audit) | 1.0.0 | Josh | MIT | MIT-licensed Ruby library and CLI that checks robots.txt directives for common… |
+| 2026-12-29 13:03:58 | [zugpferd-zugferd-ps](https://rubygems.org/gems/zugpferd-zugferd-ps) | 10.08.1.1 | Alexander Zeitler | MIT; AGPL-3.0-or-later | zugferd.ps from Ghostscript 10.08.1, unchanged, and Zugpferd::ZugferdPs.path to… |
 
 ## Data source
 

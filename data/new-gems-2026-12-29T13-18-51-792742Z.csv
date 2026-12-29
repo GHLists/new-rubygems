@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T12:36:30.817Z,muse_ai_pro,0.1.0,77,Muse AI,MIT,Utility gem providing metadata and URL helpers for Muse AI (https://muse-ai.pro/).
+2026-12-29T12:36:34.72Z,seedance2_app,0.1.0,72,Seedance 2,MIT,Utility gem providing metadata and URL helpers for Seedance 2 (https://seedance-2.app/).
+2026-12-29T12:42:57.217Z,hr_template_kit,1.0.0,68,Josh,MIT,"MIT-licensed Ruby library and CLI providing practical templates for job descriptions, structured interview rubrics, and 90-day onboarding plans."
+2026-12-29T12:43:00.3Z,geo_readiness_audit,1.0.0,68,Josh,MIT,"MIT-licensed Ruby library and CLI that checks robots.txt directives for common AI crawlers, lists XML sitemaps, and reports GEO crawler readiness."
+2026-12-29T13:03:58.139Z,zugpferd-zugferd-ps,10.08.1.1,73,Alexander Zeitler,MIT; AGPL-3.0-or-later,"zugferd.ps from Ghostscript 10.08.1, unchanged, and Zugpferd::ZugferdPs.path to find it. zugpferd's Embedder and InMemoryEmbedder run zugferd.ps with Ghostscript to embed an invoice into a PDF/A-3. zugferd.ps is part of GPL Ghostscript and comes under the AGPL; the Ruby code of this gem is MIT."
