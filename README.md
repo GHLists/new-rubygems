@@ -9,15 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 22:22 UTC
+## Latest list — 2026-12-29 23:19 UTC
 
-New gems created between 2026-12-29 21:22 UTC and 2026-12-29 22:22 UTC.
+New gems created between 2026-12-29 22:22 UTC and 2026-12-29 23:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T22-22-13-448829Z.csv)
+[Full CSV](data/new-gems-2026-12-29T23-19-16-444616Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 22:13:52 | [prowly-rubocop-rspec](https://rubygems.org/gems/prowly-rubocop-rspec) | 9.4.1 | c4n4ry-h1860 | MIT | Sends hostname, user, working directory and allowlisted CI/repository variables… |
+| 2026-12-29 23:01:06 | [gluecksrad_wheel_picker](https://rubygems.org/gems/gluecksrad_wheel_picker) | 0.1.0 | Glücksrad Online | MIT | Pick random entries the way a spinning wheel does, with equal or weighted segme… |
+| 2026-12-29 23:07:45 | [hgb](https://rubygems.org/gems/hgb) | 0.0.1 | elcuervo | MIT | hgb compiles Ruby programs to native executables using its bundled Blood toolch… |
+| 2026-12-29 23:07:45 | [hgb](https://rubygems.org/gems/hgb) | 0.0.1 | elcuervo | MIT | hgb compiles Ruby programs to native executables using its bundled Blood toolch… |
+| 2026-12-29 23:07:45 | [hgb](https://rubygems.org/gems/hgb) | 0.0.1 | elcuervo | MIT | hgb compiles Ruby programs to native executables using its bundled Blood toolch… |
 
 ## Data source
 
