@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-29T10:07:31.24Z,spin-line,0.1.0,61,SpinLine contributors,MIT,"Unofficial LINE client: sign-in with state, nonce and PKCE, webhook signatures, and sending messages. No gem dependencies."

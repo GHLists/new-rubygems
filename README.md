@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-29 09:18 UTC
+## Latest list — 2026-12-29 10:22 UTC
 
-New gems created between 2026-12-29 08:19 UTC and 2026-12-29 09:18 UTC.
+New gems created between 2026-12-29 09:18 UTC and 2026-12-29 10:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-29T09-18-51-750282Z.csv)
+[Full CSV](data/new-gems-2026-12-29T10-22-10-035704Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-29 09:12:17 | [validemail-client](https://rubygems.org/gems/validemail-client) | 0.1.0 | ValidEmail | MIT | Checks whether email addresses can receive mail, one at a time or as a list, wi… |
+| 2026-12-29 10:07:31 | [spin-line](https://rubygems.org/gems/spin-line) | 0.1.0 | SpinLine contributors | MIT | Unofficial LINE client: sign-in with state, nonce and PKCE, webhook signatures,… |
 
 ## Data source
 
