@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T15:54:39.7Z,dcp-ruby,0.3.2,96,DataCompressionPrimitives,MIT,"Streaming bit I/O, variable-length integers, compression codecs and domain primitives for Data Compression Primitives (DCP) in Ruby."
+2026-12-30T15:55:37.019Z,jekyll-footnotes-title,0.1.0,79,방성범 (Bang Seongbeom),MIT,Inserts an <h2> heading into the footnotes section of pages and documents.
