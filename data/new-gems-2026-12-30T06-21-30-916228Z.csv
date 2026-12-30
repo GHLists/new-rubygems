@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T05:39:41.824Z,keyswap-dev,0.1.1,93,keyswap,,"Exchanges a workload's existing identity (an OIDC token, an AWS role, a Google Cloud service account) for a short-lived keyswap proxy token, and verifies webhooks forwarded by the proxy."
