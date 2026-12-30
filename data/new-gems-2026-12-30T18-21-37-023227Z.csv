@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T17:38:39.567Z,veneer-core,0.0.0,97,Joe Gaudet,MIT,"The core of the Ruby adapters of Veneer: the client of the render sidecar, the state script, the markup of an island, the page document and the fallback. It has no framework dependency. Veneer::Rack renders a page and an island for each Rack framework (Sinatra, Roda, Hanami or a plain Rack app). Th…"
+2026-12-30T17:42:45.964Z,veneer-rails,0.0.0,90,Joe Gaudet,MIT,The Rails adapter of Veneer. A controller loads the data for a page and sends it as props to the Veneer render sidecar. The sidecar renders the Ember app in Node. The gem writes the HTML and the state of the page into a Rails layout.
+2026-12-30T18:08:28.434Z,continuous-product,0.1.0,48,Continuous Product,MIT,"The Ruby package for Continuous Product: reports server errors, slow requests and slow queries."

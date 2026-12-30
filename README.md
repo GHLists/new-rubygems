@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 17:23 UTC
+## Latest list — 2026-12-30 18:21 UTC
 
-New gems created between 2026-12-30 16:19 UTC and 2026-12-30 17:23 UTC.
+New gems created between 2026-12-30 17:23 UTC and 2026-12-30 18:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T17-23-18-602963Z.csv)
+[Full CSV](data/new-gems-2026-12-30T18-21-37-023227Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 16:27:41 | [dcp-ruby](https://rubygems.org/gems/dcp-ruby) | 0.4.0 | DataCompressionPrimitives | MIT | Streaming bit I/O, variable-length integers, compression codecs and domain prim… |
-| 2026-12-30 16:49:05 | [colostrum_trial_durations](https://rubygems.org/gems/colostrum_trial_durations) | 1.0.0 | BIOMIXA | MIT | Offline dataset of 86 randomized human trials of bovine colostrum (PubMed, 1983… |
-| 2026-12-30 16:51:20 | [pisowifi_portal_check](https://rubygems.org/gems/pisowifi_portal_check) | 0.1.0 | Marco Reyes | MIT | Diagnostic Ruby library to test local HTTP 10.0.0.1 Piso WiFi captive portal re… |
-| 2026-12-30 17:00:51 | [fastlane-plugin-app_accessibility](https://rubygems.org/gems/fastlane-plugin-app_accessibility) | 0.2.0 | OrbitKit | MIT | Manage App Store Accessibility Nutrition Labels with OrbitKit’s fastlane plugin… |
-| 2026-12-30 17:06:13 | [wingsrb](https://rubygems.org/gems/wingsrb) | 0.1.0 | wings | MIT | drop-in acceleration for rails 8.1: patched hot-path framework files plus a nat… |
+| 2026-12-30 17:38:39 | [veneer-core](https://rubygems.org/gems/veneer-core) | 0.0.0 | Joe Gaudet | MIT | The core of the Ruby adapters of Veneer: the client of the render sidecar, the… |
+| 2026-12-30 17:42:45 | [veneer-rails](https://rubygems.org/gems/veneer-rails) | 0.0.0 | Joe Gaudet | MIT | The Rails adapter of Veneer. A controller loads the data for a page and sends i… |
+| 2026-12-30 18:08:28 | [continuous-product](https://rubygems.org/gems/continuous-product) | 0.1.0 | Continuous Product | MIT | The Ruby package for Continuous Product: reports server errors, slow requests a… |
 
 ## Data source
 
