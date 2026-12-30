@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 01:20 UTC
+## Latest list — 2026-12-30 02:19 UTC
 
-New gems created between 2026-12-30 00:19 UTC and 2026-12-30 01:20 UTC.
+New gems created between 2026-12-30 01:20 UTC and 2026-12-30 02:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T01-20-43-707309Z.csv)
+[Full CSV](data/new-gems-2026-12-30T02-19-16-824865Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 00:50:31 | [remotelock-sdk](https://rubygems.org/gems/remotelock-sdk) | 0.0.1 | RemoteLock | MIT | Not released yet. Don't install this. RemoteLock's SDK will be published under… |
+| 2026-12-30 02:07:37 | [trustmark-runtime](https://rubygems.org/gems/trustmark-runtime) | 0.3.0 | Lucas Carlson | MIT | Shared contract DSL for libraries and applications. Checks are disabled by defa… |
 
 ## Data source
 

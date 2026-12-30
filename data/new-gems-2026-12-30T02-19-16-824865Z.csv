@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T02:07:37.925Z,trustmark-runtime,0.3.0,0,Lucas Carlson,MIT,Shared contract DSL for libraries and applications. Checks are disabled by default with no per-call wrappers; opt in before loading contracted classes.
