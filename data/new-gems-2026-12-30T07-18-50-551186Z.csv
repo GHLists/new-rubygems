@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T06:44:21.296Z,gikyapi,1.0.1,66,Giky API,MIT,"Zero-dependency Ruby client for Giky API (https://gikyapi.com/) — unified async REST API and MCP gateway for 54 live AI image, video, and music models."
+2026-12-30T06:44:23.776Z,socialmediascraper,1.0.1,67,Social Media Scraper,MIT,Zero-dependency Ruby client for Social Media Scraper (https://socialmediascraper.org/) — 197 live public social media data operations across 25 platforms.
+2026-12-30T06:57:48.394Z,winvirt_calc,0.1.0,64,SysVirt Lab,MIT,"Deterministic 5-dimension multi-instance Android emulator capacity calculator, Windows 11 VBS/HVCI/Hyper-V read-only conflict analyzer, and CRLF-safe ldconsole.exe staggered batch launcher generator. Includes companion browser tools (https://winvirtdiag.pythonanywhere.com/ and https://winvirt-multi…"

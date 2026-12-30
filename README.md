@@ -9,15 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 06:21 UTC
+## Latest list — 2026-12-30 07:18 UTC
 
-New gems created between 2026-12-30 05:19 UTC and 2026-12-30 06:21 UTC.
+New gems created between 2026-12-30 06:21 UTC and 2026-12-30 07:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T06-21-30-916228Z.csv)
+[Full CSV](data/new-gems-2026-12-30T07-18-50-551186Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 05:39:41 | [keyswap-dev](https://rubygems.org/gems/keyswap-dev) | 0.1.1 | keyswap |  | Exchanges a workload's existing identity (an OIDC token, an AWS role, a Google… |
+| 2026-12-30 06:44:21 | [gikyapi](https://rubygems.org/gems/gikyapi) | 1.0.1 | Giky API | MIT | Zero-dependency Ruby client for Giky API (https://gikyapi.com/) — unified async… |
+| 2026-12-30 06:44:23 | [socialmediascraper](https://rubygems.org/gems/socialmediascraper) | 1.0.1 | Social Media Scraper | MIT | Zero-dependency Ruby client for Social Media Scraper (https://socialmediascrape… |
+| 2026-12-30 06:57:48 | [winvirt_calc](https://rubygems.org/gems/winvirt_calc) | 0.1.0 | SysVirt Lab | MIT | Deterministic 5-dimension multi-instance Android emulator capacity calculator,… |
 
 ## Data source
 
