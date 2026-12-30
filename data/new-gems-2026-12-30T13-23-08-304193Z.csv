@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T12:25:54.95Z,neochronic,1.0.0,104,Muhammad Zain Ul Abidin,MIT,"Turns text like ""next friday 3pm"" into a Time. A maintained fork of Chronic with the same API, and with its daylight saving bugs and crashes fixed."
+2026-12-30T12:29:30.29Z,ai_mention_matrix,1.0.0,100,AI Mention Tracking Team,MIT,Dependency-free MIT Ruby library and CLI for assembling prompt matrices and calculating share-of-voice across AI answer engines.
+2026-12-30T12:29:33.977Z,seo_package_band,1.0.0,91,Josh,MIT,"Dependency-free MIT Ruby library and CLI that maps SEO deliverables (pages, articles, technical audits, local SEO) into transparent monthly USD price bands."
+2026-12-30T12:52:53.783Z,allratestoday,1.0.0,83,AllRatesToday,MIT,"Ruby client for the AllRatesToday API: official exchange rates from central banks and tax authorities, plus mid-market rates for 160+ currencies."
+2026-12-30T13:09:52.023Z,fastlane-plugin-app_accessibility,0.1.1,68,OrbitKit,MIT,"Manage App Store Accessibility Nutrition Labels with OrbitKit’s fastlane plugin. Generate a JSON checklist, compare all nine accessibility features with App Store Connect, and stage or publish reviewed declarations for each device family. Export a JSON report for CI."
