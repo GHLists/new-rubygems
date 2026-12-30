@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 18:21 UTC
+## Latest list — 2026-12-30 19:19 UTC
 
-New gems created between 2026-12-30 17:23 UTC and 2026-12-30 18:21 UTC.
+New gems created between 2026-12-30 18:21 UTC and 2026-12-30 19:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T18-21-37-023227Z.csv)
+[Full CSV](data/new-gems-2026-12-30T19-19-07-062648Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 17:38:39 | [veneer-core](https://rubygems.org/gems/veneer-core) | 0.0.0 | Joe Gaudet | MIT | The core of the Ruby adapters of Veneer: the client of the render sidecar, the… |
-| 2026-12-30 17:42:45 | [veneer-rails](https://rubygems.org/gems/veneer-rails) | 0.0.0 | Joe Gaudet | MIT | The Rails adapter of Veneer. A controller loads the data for a page and sends i… |
-| 2026-12-30 18:08:28 | [continuous-product](https://rubygems.org/gems/continuous-product) | 0.1.0 | Continuous Product | MIT | The Ruby package for Continuous Product: reports server errors, slow requests a… |
+| 2026-12-30 19:16:04 | [btkv](https://rubygems.org/gems/btkv) | 0.1.0 | Juha Korpela | MIT | Track when a value was effective and when it became known. Query prior versions… |
+| 2026-12-30 19:17:52 | [jekyll-s3-writer](https://rubygems.org/gems/jekyll-s3-writer) | 0.1.0 | Sutty | GPL-3.0 | Uploads a Jekyll website directly to an S3 bucket |
 
 ## Data source
 

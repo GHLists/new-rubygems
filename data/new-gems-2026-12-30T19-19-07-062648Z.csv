@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T19:16:04.868Z,btkv,0.1.0,0,Juha Korpela,MIT,"Track when a value was effective and when it became known. Query prior versions, audit corrections and replace complete series with nanosecond timestamps using EFS DateTime."
+2026-12-30T19:17:52.544Z,jekyll-s3-writer,0.1.0,0,Sutty,GPL-3.0,Uploads a Jekyll website directly to an S3 bucket
