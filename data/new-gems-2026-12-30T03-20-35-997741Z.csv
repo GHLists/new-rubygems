@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T02:30:31.316Z,hgb,0.0.2,45,elcuervo,MIT,hgb compiles Ruby programs to native executables using its bundled Blood toolchain.
+2026-12-30T02:30:31.316Z,hgb,0.0.2,45,elcuervo,MIT,hgb compiles Ruby programs to native executables using its bundled Blood toolchain.
+2026-12-30T02:30:31.316Z,hgb,0.0.2,45,elcuervo,MIT,hgb compiles Ruby programs to native executables using its bundled Blood toolchain.
+2026-12-30T02:33:30.848Z,everygen,0.1.0,95,EveryGen AI,MIT,"Zero-dependency Ruby client for the EveryGen AI Automation API v1 (https://everygen-ai.com/api/automation/v1) and OAuth 2.1 S256 PKCE flows. Queue idempotent image and video generations with explicit max_credits ceilings, poll progress, and list finished media."
+2026-12-30T02:33:32.749Z,everygen-ai,0.1.0,94,EveryGen AI,MIT,"Generate verified Model Context Protocol (MCP) configs for Claude Code, Cursor, Codex, VS Code, and Cline targeting https://everygen-ai.com/mcp, inspect live OAuth 2.1 discovery metadata, and generate RFC 7636 S256 PKCE parameters."
+2026-12-30T03:15:49.106Z,keyswap-dev,0.1.0,0,keyswap,,"Exchanges a workload's existing identity (an OIDC token, an AWS role, a Google Cloud service account) for a short-lived keyswap proxy token, and verifies webhooks forwarded by the proxy."

@@ -9,15 +9,20 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 02:19 UTC
+## Latest list — 2026-12-30 03:20 UTC
 
-New gems created between 2026-12-30 01:20 UTC and 2026-12-30 02:19 UTC.
+New gems created between 2026-12-30 02:19 UTC and 2026-12-30 03:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T02-19-16-824865Z.csv)
+[Full CSV](data/new-gems-2026-12-30T03-20-35-997741Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 02:07:37 | [trustmark-runtime](https://rubygems.org/gems/trustmark-runtime) | 0.3.0 | Lucas Carlson | MIT | Shared contract DSL for libraries and applications. Checks are disabled by defa… |
+| 2026-12-30 02:30:31 | [hgb](https://rubygems.org/gems/hgb) | 0.0.2 | elcuervo | MIT | hgb compiles Ruby programs to native executables using its bundled Blood toolch… |
+| 2026-12-30 02:30:31 | [hgb](https://rubygems.org/gems/hgb) | 0.0.2 | elcuervo | MIT | hgb compiles Ruby programs to native executables using its bundled Blood toolch… |
+| 2026-12-30 02:30:31 | [hgb](https://rubygems.org/gems/hgb) | 0.0.2 | elcuervo | MIT | hgb compiles Ruby programs to native executables using its bundled Blood toolch… |
+| 2026-12-30 02:33:30 | [everygen](https://rubygems.org/gems/everygen) | 0.1.0 | EveryGen AI | MIT | Zero-dependency Ruby client for the EveryGen AI Automation API v1 (https://ever… |
+| 2026-12-30 02:33:32 | [everygen-ai](https://rubygems.org/gems/everygen-ai) | 0.1.0 | EveryGen AI | MIT | Generate verified Model Context Protocol (MCP) configs for Claude Code, Cursor,… |
+| 2026-12-30 03:15:49 | [keyswap-dev](https://rubygems.org/gems/keyswap-dev) | 0.1.0 | keyswap |  | Exchanges a workload's existing identity (an OIDC token, an AWS role, a Google… |
 
 ## Data source
 
