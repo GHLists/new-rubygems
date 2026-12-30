@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T21:08:19.875Z,bundler-why-not,0.2.0,69,Muhammad Zain Ul Abidin,MIT,"A Bundler plugin. `bundle why-not rails 8.1` lists the gems in your Gemfile.lock that don't allow that version, and the first release of each one that does."
