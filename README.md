@@ -9,19 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 13:23 UTC
+## Latest list — 2026-12-30 14:19 UTC
 
-New gems created between 2026-12-30 12:22 UTC and 2026-12-30 13:23 UTC.
+New gems created between 2026-12-30 13:23 UTC and 2026-12-30 14:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T13-23-08-304193Z.csv)
+[Full CSV](data/new-gems-2026-12-30T14-19-34-113232Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 12:25:54 | [neochronic](https://rubygems.org/gems/neochronic) | 1.0.0 | Muhammad Zain Ul Abidin | MIT | Turns text like "next friday 3pm" into a Time. A maintained fork of Chronic wit… |
-| 2026-12-30 12:29:30 | [ai_mention_matrix](https://rubygems.org/gems/ai_mention_matrix) | 1.0.0 | AI Mention Tracking Team | MIT | Dependency-free MIT Ruby library and CLI for assembling prompt matrices and cal… |
-| 2026-12-30 12:29:33 | [seo_package_band](https://rubygems.org/gems/seo_package_band) | 1.0.0 | Josh | MIT | Dependency-free MIT Ruby library and CLI that maps SEO deliverables (pages, art… |
-| 2026-12-30 12:52:53 | [allratestoday](https://rubygems.org/gems/allratestoday) | 1.0.0 | AllRatesToday | MIT | Ruby client for the AllRatesToday API: official exchange rates from central ban… |
-| 2026-12-30 13:09:52 | [fastlane-plugin-app_accessibility](https://rubygems.org/gems/fastlane-plugin-app_accessibility) | 0.1.1 | OrbitKit | MIT | Manage App Store Accessibility Nutrition Labels with OrbitKit’s fastlane plugin… |
+| 2026-12-30 14:17:43 | [spin-fake](https://rubygems.org/gems/spin-fake) | 0.1.0 | Ruby Spins contributors | MIT | A CRuby and Spinel replacement for faker with zero runtime dependencies and com… |
 
 ## Data source
 

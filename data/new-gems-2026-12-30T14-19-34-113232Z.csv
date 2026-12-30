@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T14:17:43.466Z,spin-fake,0.1.0,0,Ruby Spins contributors,MIT,"A CRuby and Spinel replacement for faker with zero runtime dependencies and compiled-in wordlists: seedable generators for names, emails, URLs, text, UUIDs, numbers, and dates."
