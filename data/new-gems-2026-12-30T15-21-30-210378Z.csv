@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T14:25:23.921Z,spin-zip,0.1.0,89,Ruby Spins contributors,MIT,"A CRuby and Spinel replacement for rubyzip and zip_kit using only Ruby's standard library: bounded streaming ZIP reader and writer with built-in zip-slip, symlink, and zip-bomb protection."
+2026-12-30T14:45:38.936Z,threat_intelligence,4.0.0,101,aleksandar-popovic,MIT,"Analyze IP, domain, URL and file reputation with optional intelligence providers."
+2026-12-30T15:01:09.24Z,uk_area_codes,1.0.0,62,Number Anywhere,MIT,"Give it a UK landline number, written any way you like, and it tells you which town the area code belongs to. It holds all 610 UK area codes and the 664 places Ofcom lists for them, including the codes shared between towns. No other gems needed."
+2026-12-30T15:09:25.439Z,dcp-ruby,0.1.0,40,DataCompressionPrimitives,MIT,"Streaming bit I/O, variable-length integers, compression codecs and domain primitives for Data Compression Primitives (DCP) in Ruby."
