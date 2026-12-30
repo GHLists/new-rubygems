@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T07:20:41.321Z,bloodpress,0.1.0,95,Austin Jacob,MIT,"Fast PDFs, images and text from HTML, for Ruby and Rails. No Node, Puppeteer or Chromium needed."
+2026-12-30T07:35:46.345Z,automatio,0.1.0,91,Automatio,MIT,"A small client for the Automatio API without dependencies, and tools for RubyLLM. Give a task to an AI agent and get its result, search the web, read a page as Markdown, take a screenshot."
+2026-12-30T07:38:15.887Z,mesh_budget,0.1.0,87,3D GPT,MIT,Zero-dependency Ruby library to inspect binary GLB and STL headers and estimate WebGL PBR texture VRAM budgets. Maintained by 3D GPT (https://3dgpt.net/).
+2026-12-30T08:09:23.177Z,huginn_automatio_agent,0.1.0,38,Automatio,MIT,"Describe a job in plain words; the agent opens a real browser, does research, writes and runs code, and the result comes back as a Huginn Event. It can also search the web, read a page and take a screenshot."
+2026-12-30T08:19:34.065Z,gikyapi,1.0.2,0,Giky API,MIT,"Zero-dependency Ruby client for Giky API (https://gikyapi.com/) — unified async REST API and MCP gateway for 54 live AI image, video, and music models."
