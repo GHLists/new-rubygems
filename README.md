@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 08:21 UTC
+## Latest list — 2026-12-30 10:21 UTC
 
-New gems created between 2026-12-30 07:18 UTC and 2026-12-30 08:21 UTC.
+New gems created between 2026-12-30 09:19 UTC and 2026-12-30 10:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T08-21-00-372007Z.csv)
+[Full CSV](data/new-gems-2026-12-30T10-21-34-725799Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 07:20:41 | [bloodpress](https://rubygems.org/gems/bloodpress) | 0.1.0 | Austin Jacob | MIT | Fast PDFs, images and text from HTML, for Ruby and Rails. No Node, Puppeteer or… |
-| 2026-12-30 07:35:46 | [automatio](https://rubygems.org/gems/automatio) | 0.1.0 | Automatio | MIT | A small client for the Automatio API without dependencies, and tools for RubyLL… |
-| 2026-12-30 07:38:15 | [mesh_budget](https://rubygems.org/gems/mesh_budget) | 0.1.0 | 3D GPT | MIT | Zero-dependency Ruby library to inspect binary GLB and STL headers and estimate… |
-| 2026-12-30 08:09:23 | [huginn_automatio_agent](https://rubygems.org/gems/huginn_automatio_agent) | 0.1.0 | Automatio | MIT | Describe a job in plain words; the agent opens a real browser, does research, w… |
-| 2026-12-30 08:19:34 | [gikyapi](https://rubygems.org/gems/gikyapi) | 1.0.2 | Giky API | MIT | Zero-dependency Ruby client for Giky API (https://gikyapi.com/) — unified async… |
+| 2026-12-30 09:29:45 | [jekyll-pagefind-search](https://rubygems.org/gems/jekyll-pagefind-search) | 0.1.0 | 방성범 (Bang Seongbeom) | MIT | Indexes the rendered HTML of every page, post and collection document with Page… |
+| 2026-12-30 09:41:19 | [fastlane-plugin-automatio](https://rubygems.org/gems/fastlane-plugin-automatio) | 0.1.0 | Automatio | MIT | Give an Automatio AI agent a task from a lane, read a web page or take a screen… |
+| 2026-12-30 10:06:22 | [cleo_instruments](https://rubygems.org/gems/cleo_instruments) | 0.1.0 | Gavin Morrice, Tom Winter, Mu… | MIT | ActiveSupport::Notifications-based instrumentation that makes instruments first… |
 
 ## Data source
 

@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T09:29:45.558Z,jekyll-pagefind-search,0.1.0,95,방성범 (Bang Seongbeom),MIT,"Indexes the rendered HTML of every page, post and collection document with Pagefind and adds a pagefind_url Liquid filter that links to the files Pagefind generates."
+2026-12-30T09:41:19.495Z,fastlane-plugin-automatio,0.1.0,86,Automatio,MIT,"Give an Automatio AI agent a task from a lane, read a web page or take a screenshot of it"
+2026-12-30T10:06:22.955Z,cleo_instruments,0.1.0,51,"Gavin Morrice, Tom Winter, Murad Iusufov, Stephen Bartholomew, Rob Stevenson, Josh Fleck, Cassiopei…",MIT,"ActiveSupport::Notifications-based instrumentation that makes instruments first-class citizens in Rails applications for counting, gauging, timing, logging and exception handling"
