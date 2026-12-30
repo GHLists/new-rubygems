@@ -9,28 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-30 04:20 UTC
+## Latest list — 2026-12-30 05:19 UTC
 
-New gems created between 2026-12-30 03:20 UTC and 2026-12-30 04:20 UTC.
+New gems created between 2026-12-30 04:20 UTC and 2026-12-30 05:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-30T04-20-05-488405Z.csv)
+[Full CSV](data/new-gems-2026-12-30T05-19-51-989659Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 03:39:59 | [gikyapi](https://rubygems.org/gems/gikyapi) | 1.0.0 | Giky API | MIT | Zero-dependency Ruby client for Giky API (https://gikyapi.com/) — unified async… |
-| 2026-12-30 03:40:01 | [socialmediascraper](https://rubygems.org/gems/socialmediascraper) | 1.0.0 | Social Media Scraper | MIT | Zero-dependency Ruby client for Social Media Scraper (https://socialmediascrape… |
-| 2026-12-30 03:44:31 | [guards-md](https://rubygems.org/gems/guards-md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:32 | [guardrails-md](https://rubygems.org/gems/guardrails-md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:34 | [mcp-guards](https://rubygems.org/gems/mcp-guards) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:35 | [mcp-guardrails](https://rubygems.org/gems/mcp-guardrails) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:36 | [guards-mcp](https://rubygems.org/gems/guards-mcp) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:37 | [guardrails-mcp](https://rubygems.org/gems/guardrails-mcp) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:39 | [guards-core](https://rubygems.org/gems/guards-core) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:40 | [guards-sdk](https://rubygems.org/gems/guards-sdk) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:41 | [guardrails-core](https://rubygems.org/gems/guardrails-core) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:42 | [guardrails-sdk](https://rubygems.org/gems/guardrails-sdk) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:43 | [guardsmd](https://rubygems.org/gems/guardsmd) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
-| 2026-12-30 03:44:44 | [guardrailsmd](https://rubygems.org/gems/guardrailsmd) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:32:52 | [guards.md](https://rubygems.org/gems/guards.md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:32:55 | [guardrails.md](https://rubygems.org/gems/guardrails.md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:32:57 | [mcp.guards](https://rubygems.org/gems/mcp.guards) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:32:59 | [mcp.guardrails](https://rubygems.org/gems/mcp.guardrails) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:01 | [mcp-guards-md](https://rubygems.org/gems/mcp-guards-md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:02 | [mcp-guardrails-md](https://rubygems.org/gems/mcp-guardrails-md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:04 | [mcp.guards.md](https://rubygems.org/gems/mcp.guards.md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:06 | [mcp.guardrails.md](https://rubygems.org/gems/mcp.guardrails.md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:11 | [guards-cli](https://rubygems.org/gems/guards-cli) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:13 | [guardrails-cli](https://rubygems.org/gems/guardrails-cli) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:15 | [guards_md](https://rubygems.org/gems/guards_md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:33:17 | [guardrails_md](https://rubygems.org/gems/guardrails_md) | 1.3.1 | Framers Lab, Inc. | Apache-2.0 | Zero-dependency Ruby 3.1+ policy parser, monotonic subdirectory policy inherita… |
+| 2026-12-30 04:57:24 | [verdictan](https://rubygems.org/gems/verdictan) | 0.1.0 | Verdictan | MIT | Verdictan gateway and control-plane API client |
 
 ## Data source
 
