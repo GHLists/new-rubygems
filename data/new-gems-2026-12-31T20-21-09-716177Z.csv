@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T19:35:51.62Z,handrails,0.1.0,105,Scott Gibson,MIT,"A Rails engine that stores guided tours, serves each person the ones their roles allow, marks what a tour created so they can keep or undo it, and voices narration. The @byscott-io/handrails npm package plays the tours in the browser."
+2026-12-31T20:12:37.06Z,cglm_bindings,0.1.0,8,Max Hatfull,MIT,"Native Ruby bindings for CGLM: inline Vec2/3/4, Mat2/3/4 and Quat types for fast OpenGL math"
