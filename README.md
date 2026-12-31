@@ -9,15 +9,21 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 21:19 UTC
+## Latest list — 2026-12-31 22:20 UTC
 
-New gems created between 2026-12-31 20:21 UTC and 2026-12-31 21:19 UTC.
+New gems created between 2026-12-31 21:19 UTC and 2026-12-31 22:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T21-19-13-352506Z.csv)
+[Full CSV](data/new-gems-2026-12-31T22-20-45-623972Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 20:23:29 | [cglm_bindings](https://rubygems.org/gems/cglm_bindings) | 0.1.1 | Max Hatfull | MIT | Native Ruby bindings for CGLM: inline Vec2/3/4, Mat2/3/4 and Quat types for fas… |
+| 2026-12-31 21:55:36 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.18.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 21:55:36 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.18.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 21:55:36 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.18.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 21:55:36 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.18.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 21:55:36 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.18.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 21:55:36 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.18.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 22:09:24 | [rutilus](https://rubygems.org/gems/rutilus) | 0.1.0 | Alberto Rocha | MIT | Rutilus is a lightweight, Hono-inspired Ruby web framework built on a Sans-I/O… |
 
 ## Data source
 
