@@ -9,23 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 01:20 UTC
+## Latest list — 2026-12-31 02:22 UTC
 
-New gems created between 2026-12-31 00:20 UTC and 2026-12-31 01:20 UTC.
+New gems created between 2026-12-31 01:20 UTC and 2026-12-31 02:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T01-20-35-209284Z.csv)
+[Full CSV](data/new-gems-2026-12-31T02-22-44-449088Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 00:25:13 | [eggtempera](https://rubygems.org/gems/eggtempera) | 0.4.0 | Bryce Lanham | NCSA | A Ruby DSL that lets agents (and people) draw game assets: high-resolution vect… |
-| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 00:57:57 | [uyota](https://rubygems.org/gems/uyota) | 0.1.0 | Uyota | MIT | Detect AI-generated and manipulated media with the Uyota platform. Supports ima… |
-| 2026-12-31 01:16:48 | [foley](https://rubygems.org/gems/foley) | 0.11.2 | setdef | AGPL-3.0-or-later | Sounds made from scratch in pure Ruby: instruments, mixing, and WAVE files, the… |
+| 2026-12-31 01:59:39 | [anonsession](https://rubygems.org/gems/anonsession) | 0.3.2 | Bytewave | MIT | Non-invasive anonymous sessions and progressive account upgrades for Ruby backe… |
+| 2026-12-31 02:02:09 | [test-unit-rubygems](https://rubygems.org/gems/test-unit-rubygems) | 0.0.1 | Kitaiti Makoto | Ruby; BSDL | Test::Unit assertions and testcases for RubyGems |
 
 ## Data source
 

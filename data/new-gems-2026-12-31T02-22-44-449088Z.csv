@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T01:59:39.306Z,anonsession,0.3.2,78,Bytewave,MIT,"Non-invasive anonymous sessions and progressive account upgrades for Ruby backends, Rails/Sinatra/Rack apps, CLIs, and autonomous agents. Verifies anonymous JWTs locally with zero network hops across ES256, RS256, and Post-Quantum ML-DSA-44 / ML-DSA-65, verifies signed webhooks, solves SHA-256 Proo…"
+2026-12-31T02:02:09.488Z,test-unit-rubygems,0.0.1,79,Kitaiti Makoto,Ruby; BSDL,Test::Unit assertions and testcases for RubyGems
