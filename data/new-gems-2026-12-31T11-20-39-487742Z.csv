@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T10:25:47.817Z,spin-zip,0.1.1,94,Ruby Spins contributors,MIT,"A CRuby and Spinel replacement for rubyzip and zip_kit using only Ruby's standard library: bounded streaming ZIP reader and writer with built-in zip-slip, symlink, and zip-bomb protection."
+2026-12-31T10:37:06.924Z,thunderbird_desktop,0.1.0,94,Martin Vysny,MIT,"Works with the Thunderbird on this computer, through its own files: finds its profile, searches and reads its mail, contacts and calendars from a snapshot, and opens a new mail, a reply or an event in it for the user to review. It never touches the network, never sends or imports anything itself, a…"
+2026-12-31T10:44:02.634Z,spreen-readme,0.1.0,81,hayat01sh1da,MIT,"Spreen — the falcon's stoop, then the preen. Creates the READMEs a repository is missing and refreshes versions, package names and badges in the existing ones, via the readme-update CLI."
+2026-12-31T11:10:00.427Z,coldchain_vial_tracker,1.0.0,43,NBK Devs,MIT,Evaluates laboratory freezer and refrigerator temperature logs for thermal excursions and estimates stability windows. For laboratory research use only.
