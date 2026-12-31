@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 16:24 UTC
+## Latest list — 2026-12-31 17:23 UTC
 
-New gems created between 2026-12-31 15:23 UTC and 2026-12-31 16:24 UTC.
+New gems created between 2026-12-31 16:24 UTC and 2026-12-31 17:23 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T16-24-02-397028Z.csv)
+[Full CSV](data/new-gems-2026-12-31T17-23-21-709293Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 15:25:46 | [flagman](https://rubygems.org/gems/flagman) | 0.2.1 | Niklas Babel | MIT | Pure-Ruby, zero-runtime-dependency CI gate toolkit. Provides multi-language PR… |
-| 2026-12-31 15:30:34 | [strong_jobs](https://rubygems.org/gems/strong_jobs) | 0.1.0 | Rachael Ghorbani | MIT | Compares your branch with main and warns when a change to an Active Job or Side… |
-| 2026-12-31 15:36:04 | [ecsecute](https://rubygems.org/gems/ecsecute) | 1.0.0 | James Paterni | MIT | Interactively find an AWS ECS cluster, task and container, then run a command o… |
+| 2026-12-31 16:34:53 | [spreen-readme](https://rubygems.org/gems/spreen-readme) | 1.0.0 | hayat01sh1da | MIT | Spreen — the falcon's stoop, then the preen. Creates the READMEs a repository i… |
+| 2026-12-31 17:04:52 | [spin-zone](https://rubygems.org/gems/spin-zone) | 0.1.0 | Ruby Spins Maintainers | MIT | Dependency-free IANA time zone library reading TZif v2/v3 zoneinfo files and PO… |
 
 ## Data source
 

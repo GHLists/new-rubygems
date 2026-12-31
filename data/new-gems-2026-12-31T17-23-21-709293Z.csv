@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T16:34:53.263Z,spreen-readme,1.0.0,95,hayat01sh1da,MIT,"Spreen — the falcon's stoop, then the preen. Creates the READMEs a repository is missing and refreshes versions, package names and badges in the existing ones, via the readme-update CLI."
+2026-12-31T17:04:52.996Z,spin-zone,0.1.0,66,Ruby Spins Maintainers,MIT,"Dependency-free IANA time zone library reading TZif v2/v3 zoneinfo files and POSIX TZ footer rules for UTC/local conversion, DST transitions, and local day bounds on CRuby and Spinel."
