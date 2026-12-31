@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-30T23:50:51.586Z,dope_sheet,0.16.4,74,setdef,AGPL-3.0-or-later,"Timing for animation: where things are, how far each motion has gone, and which cues fall in a span, at any time"
+2026-12-30T23:53:39.74Z,foley,0.11.0,82,setdef,AGPL-3.0-or-later,"Sounds made from scratch in pure Ruby: instruments, mixing, and WAVE files, the same samples for the same seed"
+2026-12-31T00:02:48.268Z,aot_mcp,0.1.1,69,TTBC,MIT; Apache-2.0,"An independent, AOT-first, pure-Ruby implementation of the MCP 2025-11-25 stdio tools server protocol with static tool registration, bounded JSON Schema validation and zero external runtime gem dependencies. One Ruby source runs on stock CRuby and compiles to standalone native binaries with the pin…"
