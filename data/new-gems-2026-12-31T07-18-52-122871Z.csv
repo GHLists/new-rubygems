@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T07:12:05.842Z,eikogram-ps,0.2.9,32,Ribose Inc.,BSD-3-Clause,"Eikogram::Ps is a pure-Ruby PostScript (PS) / EPS parser, typed domain model, and serializer. It is the lower layer of the postsvg converter and is independently reusable for any tool that needs to read, write, or transform PostScript source."

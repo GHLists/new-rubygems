@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 05:20 UTC
+## Latest list — 2026-12-31 07:18 UTC
 
-New gems created between 2026-12-31 04:22 UTC and 2026-12-31 05:20 UTC.
+New gems created between 2026-12-31 06:20 UTC and 2026-12-31 07:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T05-20-33-167837Z.csv)
+[Full CSV](data/new-gems-2026-12-31T07-18-52-122871Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 05:15:23 | [foley](https://rubygems.org/gems/foley) | 1.0.0 | setdef | AGPL-3.0-or-later | Sounds made from scratch in pure Ruby: instruments, mixing, and WAVE files, the… |
+| 2026-12-31 07:12:05 | [eikogram-ps](https://rubygems.org/gems/eikogram-ps) | 0.2.9 | Ribose Inc. | BSD-3-Clause | Eikogram::Ps is a pure-Ruby PostScript (PS) / EPS parser, typed domain model, a… |
 
 ## Data source
 
