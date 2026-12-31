@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T13:38:18.194Z,binmark,0.1.0,80,Nicholas J Humfrey,MIT,"Pure Ruby parser and command line tool for binmark, a markup language for describing binary files that is easier to read and write than a stream of hexadecimal characters."
+2026-12-31T14:00:10.061Z,serpbase,0.1.0,64,SerpBase,MIT,"Official Ruby SDK for SerpBase Real-Time Google Search, AI Mode, Amazon, YouTube & Web Scraping SERP JSON API (https://serpbase.dev)."
+2026-12-31T14:07:15.602Z,jugo,0.2.0,66,Atalanta Systems Ltd,BSD-2-Clause,FT4 and FT8 for Ruby
+2026-12-31T14:11:38.129Z,flagman,0.1.3,27,Niklas Babel,MIT,"Pure-Ruby, zero-runtime-dependency CI gate toolkit. Provides multi-language PR test-integrity diff guards (Ruby, JS/TS, Python, Go, Swift), zero-work and JUnit XML / Minitest gate verification with strict timeout and process-group supervision, fast-failing parallel CI step overlap for Rails 8.1+ co…"
+2026-12-31T14:16:48.669Z,answeringservicecare,1.0.0,0,Answering Service Care,MIT,"Official client and CLI for the Answering Service Care public API: company details, services, plan pricing, and site search. No API key needed."

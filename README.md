@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 13:25 UTC
+## Latest list — 2026-12-31 14:21 UTC
 
-New gems created between 2026-12-31 12:19 UTC and 2026-12-31 13:25 UTC.
+New gems created between 2026-12-31 13:25 UTC and 2026-12-31 14:21 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T13-25-08-293829Z.csv)
+[Full CSV](data/new-gems-2026-12-31T14-21-24-482561Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 12:56:40 | [skip-the-rest](https://rubygems.org/gems/skip-the-rest) | 0.1.0 | Skip The Rest | MIT | Asks the free API of Skip The Rest what a tool such as Calendly or HubSpot cost… |
-| 2026-12-31 13:04:48 | [anonymous_mask](https://rubygems.org/gems/anonymous_mask) | 0.1.0 | Rafael Pinheiro, Luiz Filipe… | MIT | Masks selected attributes, method results, and associations on Active Record in… |
+| 2026-12-31 13:38:18 | [binmark](https://rubygems.org/gems/binmark) | 0.1.0 | Nicholas J Humfrey | MIT | Pure Ruby parser and command line tool for binmark, a markup language for descr… |
+| 2026-12-31 14:00:10 | [serpbase](https://rubygems.org/gems/serpbase) | 0.1.0 | SerpBase | MIT | Official Ruby SDK for SerpBase Real-Time Google Search, AI Mode, Amazon, YouTub… |
+| 2026-12-31 14:07:15 | [jugo](https://rubygems.org/gems/jugo) | 0.2.0 | Atalanta Systems Ltd | BSD-2-Clause | FT4 and FT8 for Ruby |
+| 2026-12-31 14:11:38 | [flagman](https://rubygems.org/gems/flagman) | 0.1.3 | Niklas Babel | MIT | Pure-Ruby, zero-runtime-dependency CI gate toolkit. Provides multi-language PR… |
+| 2026-12-31 14:16:48 | [answeringservicecare](https://rubygems.org/gems/answeringservicecare) | 1.0.0 | Answering Service Care | MIT | Official client and CLI for the Answering Service Care public API: company deta… |
 
 ## Data source
 
