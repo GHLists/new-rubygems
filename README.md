@@ -9,15 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 07:18 UTC
+## Latest list — 2026-12-31 08:19 UTC
 
-New gems created between 2026-12-31 06:20 UTC and 2026-12-31 07:18 UTC.
+New gems created between 2026-12-31 07:18 UTC and 2026-12-31 08:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T07-18-52-122871Z.csv)
+[Full CSV](data/new-gems-2026-12-31T08-19-43-422146Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 07:12:05 | [eikogram-ps](https://rubygems.org/gems/eikogram-ps) | 0.2.9 | Ribose Inc. | BSD-3-Clause | Eikogram::Ps is a pure-Ruby PostScript (PS) / EPS parser, typed domain model, a… |
+| 2026-12-31 07:57:28 | [fuz](https://rubygems.org/gems/fuz) | 0.5.5 | Tristan La Rusic | MIT | Fuz checks and formats Ruby code using your RuboCop configuration. This alpha i… |
+| 2026-12-31 07:57:28 | [fuz](https://rubygems.org/gems/fuz) | 0.5.5 | Tristan La Rusic | MIT | Fuz checks and formats Ruby code using your RuboCop configuration. This alpha i… |
 
 ## Data source
 

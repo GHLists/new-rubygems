@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T07:57:28.372Z,fuz,0.5.5,47,Tristan La Rusic,MIT,"Fuz checks and formats Ruby code using your RuboCop configuration. This alpha includes a native executable for the command line, editors and CI."
+2026-12-31T07:57:28.372Z,fuz,0.5.5,47,Tristan La Rusic,MIT,"Fuz checks and formats Ruby code using your RuboCop configuration. This alpha includes a native executable for the command line, editors and CI."
