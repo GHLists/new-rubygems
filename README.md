@@ -9,17 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 00:20 UTC
+## Latest list — 2026-12-31 01:20 UTC
 
-New gems created between 2026-12-30 23:19 UTC and 2026-12-31 00:20 UTC.
+New gems created between 2026-12-31 00:20 UTC and 2026-12-31 01:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T00-20-59-167455Z.csv)
+[Full CSV](data/new-gems-2026-12-31T01-20-35-209284Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-30 23:50:51 | [dope_sheet](https://rubygems.org/gems/dope_sheet) | 0.16.4 | setdef | AGPL-3.0-or-later | Timing for animation: where things are, how far each motion has gone, and which… |
-| 2026-12-30 23:53:39 | [foley](https://rubygems.org/gems/foley) | 0.11.0 | setdef | AGPL-3.0-or-later | Sounds made from scratch in pure Ruby: instruments, mixing, and WAVE files, the… |
-| 2026-12-31 00:02:48 | [aot_mcp](https://rubygems.org/gems/aot_mcp) | 0.1.1 | TTBC | MIT; Apache-2.0 | An independent, AOT-first, pure-Ruby implementation of the MCP 2025-11-25 stdio… |
+| 2026-12-31 00:25:13 | [eggtempera](https://rubygems.org/gems/eggtempera) | 0.4.0 | Bryce Lanham | NCSA | A Ruby DSL that lets agents (and people) draw game assets: high-resolution vect… |
+| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 00:30:26 | [rdoculous](https://rubygems.org/gems/rdoculous) | 0.17.2 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2026-12-31 00:57:57 | [uyota](https://rubygems.org/gems/uyota) | 0.1.0 | Uyota | MIT | Detect AI-generated and manipulated media with the Uyota platform. Supports ima… |
+| 2026-12-31 01:16:48 | [foley](https://rubygems.org/gems/foley) | 0.11.2 | setdef | AGPL-3.0-or-later | Sounds made from scratch in pure Ruby: instruments, mixing, and WAVE files, the… |
 
 ## Data source
 
