@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 20:21 UTC
+## Latest list — 2026-12-31 21:19 UTC
 
-New gems created between 2026-12-31 19:21 UTC and 2026-12-31 20:21 UTC.
+New gems created between 2026-12-31 20:21 UTC and 2026-12-31 21:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T20-21-09-716177Z.csv)
+[Full CSV](data/new-gems-2026-12-31T21-19-13-352506Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 19:35:51 | [handrails](https://rubygems.org/gems/handrails) | 0.1.0 | Scott Gibson | MIT | A Rails engine that stores guided tours, serves each person the ones their role… |
-| 2026-12-31 20:12:37 | [cglm_bindings](https://rubygems.org/gems/cglm_bindings) | 0.1.0 | Max Hatfull | MIT | Native Ruby bindings for CGLM: inline Vec2/3/4, Mat2/3/4 and Quat types for fas… |
+| 2026-12-31 20:23:29 | [cglm_bindings](https://rubygems.org/gems/cglm_bindings) | 0.1.1 | Max Hatfull | MIT | Native Ruby bindings for CGLM: inline Vec2/3/4, Mat2/3/4 and Quat types for fas… |
 
 ## Data source
 

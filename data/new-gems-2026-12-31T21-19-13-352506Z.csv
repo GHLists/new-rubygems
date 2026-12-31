@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T20:23:29.22Z,cglm_bindings,0.1.1,124,Max Hatfull,MIT,"Native Ruby bindings for CGLM: inline Vec2/3/4, Mat2/3/4 and Quat types for fast OpenGL math"
