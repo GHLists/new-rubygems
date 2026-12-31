@@ -9,16 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 02:22 UTC
+## Latest list — 2026-12-31 03:20 UTC
 
-New gems created between 2026-12-31 01:20 UTC and 2026-12-31 02:22 UTC.
+New gems created between 2026-12-31 02:22 UTC and 2026-12-31 03:20 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T02-22-44-449088Z.csv)
+[Full CSV](data/new-gems-2026-12-31T03-20-38-867942Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 01:59:39 | [anonsession](https://rubygems.org/gems/anonsession) | 0.3.2 | Bytewave | MIT | Non-invasive anonymous sessions and progressive account upgrades for Ruby backe… |
-| 2026-12-31 02:02:09 | [test-unit-rubygems](https://rubygems.org/gems/test-unit-rubygems) | 0.0.1 | Kitaiti Makoto | Ruby; BSDL | Test::Unit assertions and testcases for RubyGems |
+| 2026-12-31 02:26:29 | [test-unit-rubygems](https://rubygems.org/gems/test-unit-rubygems) | 0.0.2 | Kitaiti Makoto | Ruby; BSDL | Test::Unit assertions and testcases for RubyGems |
 
 ## Data source
 
