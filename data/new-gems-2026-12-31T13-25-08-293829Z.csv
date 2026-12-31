@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T12:56:40.656Z,skip-the-rest,0.1.0,76,Skip The Rest,MIT,"Asks the free API of Skip The Rest what a tool such as Calendly or HubSpot costs a team of a given size: the plan it needs, the sum per month and per year, and the page and day where the price was seen. The command software-bill adds up a whole list. No key and no account."
+2026-12-31T13:04:48.084Z,anonymous_mask,0.1.0,74,"Rafael Pinheiro, Luiz Filipe Neves",MIT,"Masks selected attributes, method results, and associations on Active Record instances."
