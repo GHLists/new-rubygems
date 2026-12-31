@@ -1,0 +1,7 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T14:36:07.118Z,scraper-check,0.1.0,105,JDODER260,MIT,"An ""Are you human?"" page for the visitors who look like scrapers and AI crawlers, and only for them. For any Rack site."
+2026-12-31T14:36:42.943Z,rails-scraper-check,0.1.0,89,JDODER260,MIT,"An ""Are you human?"" page for the visitors of your Rails site who look like scrapers and AI crawlers, and only for them."
+2026-12-31T14:43:21.762Z,flagman,0.2.0,90,Niklas Babel,MIT,"Pure-Ruby, zero-runtime-dependency CI gate toolkit. Provides multi-language PR test-integrity diff guards (Ruby, JS/TS, Python, Go, Swift), zero-work and JUnit XML / Minitest gate verification with strict timeout and process-group supervision, fast-failing parallel CI step overlap for Rails 8.1+ co…"
+2026-12-31T14:52:44.701Z,spin-mock,0.1.0,78,Ruby Spins contributors,MIT,"Explicit injectable test doubles, spies, argument matchers, interface checks, and call-count expectations without global monkey-patching (mocha and minitest-mock equivalent for CRuby and Spinel)."
+2026-12-31T15:09:53.477Z,spin-weave,0.1.1,83,Ruby Spins contributors,MIT,"Writes Haml and Slim templates as ERB when an app is built, so `road views` compiles all three into plain Ruby. Development only: a native binary contains none of it."
+2026-12-31T15:13:52.855Z,deep_research,0.0.1,42,Mateo Williford,MIT,"Give DeepResearch a question and get back a report with verified citations. Persistence-agnostic, plug-and-play, built on RubyLLM's agents, tools and structured output."
