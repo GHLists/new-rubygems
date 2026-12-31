@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T11:51:39.681Z,lab_batch_cost_ledger,1.0.0,75,Peptides Costa Rica,MIT,"Calculates tiered laboratory vial procurement totals (1-4 standard, 5-9 -15%, 10+ -20%), savings, and cost per mg. For laboratory research use only. Not medical advice."

@@ -9,18 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 11:20 UTC
+## Latest list — 2026-12-31 12:19 UTC
 
-New gems created between 2026-12-31 10:22 UTC and 2026-12-31 11:20 UTC.
+New gems created between 2026-12-31 11:20 UTC and 2026-12-31 12:19 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T11-20-39-487742Z.csv)
+[Full CSV](data/new-gems-2026-12-31T12-19-33-9977Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 10:25:47 | [spin-zip](https://rubygems.org/gems/spin-zip) | 0.1.1 | Ruby Spins contributors | MIT | A CRuby and Spinel replacement for rubyzip and zip_kit using only Ruby's standa… |
-| 2026-12-31 10:37:06 | [thunderbird_desktop](https://rubygems.org/gems/thunderbird_desktop) | 0.1.0 | Martin Vysny | MIT | Works with the Thunderbird on this computer, through its own files: finds its p… |
-| 2026-12-31 10:44:02 | [spreen-readme](https://rubygems.org/gems/spreen-readme) | 0.1.0 | hayat01sh1da | MIT | Spreen — the falcon's stoop, then the preen. Creates the READMEs a repository i… |
-| 2026-12-31 11:10:00 | [coldchain_vial_tracker](https://rubygems.org/gems/coldchain_vial_tracker) | 1.0.0 | NBK Devs | MIT | Evaluates laboratory freezer and refrigerator temperature logs for thermal excu… |
+| 2026-12-31 11:51:39 | [lab_batch_cost_ledger](https://rubygems.org/gems/lab_batch_cost_ledger) | 1.0.0 | Peptides Costa Rica | MIT | Calculates tiered laboratory vial procurement totals (1-4 standard, 5-9 -15%, 1… |
 
 ## Data source
 
