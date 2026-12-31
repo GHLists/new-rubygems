@@ -9,19 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 09:20 UTC
+## Latest list — 2026-12-31 10:22 UTC
 
-New gems created between 2026-12-31 08:19 UTC and 2026-12-31 09:20 UTC.
+New gems created between 2026-12-31 09:20 UTC and 2026-12-31 10:22 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T09-20-52-989903Z.csv)
+[Full CSV](data/new-gems-2026-12-31T10-22-10-208893Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 08:40:34 | [runaiapi_endpoints](https://rubygems.org/gems/runaiapi_endpoints) | 0.1.0 | xiaosanpao | MIT | Zero-dependency Ruby helper defining official OpenAI-compatible (/api/v1), Anth… |
-| 2026-12-31 08:40:38 | [kdp_cover_spec](https://rubygems.org/gems/kdp_cover_spec) | 0.1.0 | xiaosanpao | MIT | Zero-dependency Ruby calculator for exact Amazon KDP paperback cover dimensions… |
-| 2026-12-31 08:41:00 | [ai_video_bench](https://rubygems.org/gems/ai_video_bench) | 0.1.0 | xiaosanpao | MIT | Zero-dependency Ruby dataset helper and sequence credit budget estimator for th… |
-| 2026-12-31 08:43:16 | [fbd_physics_solver](https://rubygems.org/gems/fbd_physics_solver) | 0.1.0 | xiaosanpao | MIT | Zero-dependency Ruby solver for inclined-plane Newtonian mechanics with tilted… |
-| 2026-12-31 09:20:21 | [kanti-tts](https://rubygems.org/gems/kanti-tts) | 1.0.1 | Kanti AI | Apache-2.0 | A small English voice that speaks offline. The gem holds the engine and the voi… |
+| 2026-12-31 09:26:20 | [spin-frame](https://rubygems.org/gems/spin-frame) | 0.1.1 | Ruby Spins contributors | MIT | Windows, widgets, layout, drawing and timers on CRuby and Spinel native binarie… |
+| 2026-12-31 09:49:22 | [analizador_estadisticas_futbol](https://rubygems.org/gems/analizador_estadisticas_futbol) | 1.0.0 | Futbol 11 Tools | MIT | Calcula goles/90, asistencias/90, G+A/90, eficacia de remate e índice de contri… |
+| 2026-12-31 09:55:05 | [destatis-client](https://rubygems.org/gems/destatis-client) | 0.1.0 | cubasepp | MIT | Unofficial client for GENESIS-Online, the database of the German Federal Statis… |
+| 2026-12-31 09:55:33 | [spin-yarn](https://rubygems.org/gems/spin-yarn) | 0.1.0 | SpinYarn contributors | MIT | Small text helpers that respect emoji and every alphabet, with no core class to… |
+| 2026-12-31 10:13:14 | [jugo](https://rubygems.org/gems/jugo) | 0.1.0 | Atalanta Systems Ltd | BSD-2-Clause | FT4 and FT8 for Ruby |
 
 ## Data source
 

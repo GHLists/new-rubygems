@@ -1,0 +1,6 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T09:26:20.001Z,spin-frame,0.1.1,101,Ruby Spins contributors,MIT,"Windows, widgets, layout, drawing and timers on CRuby and Spinel native binaries, with optional bars and docks for Wayland and a client for Hyprland."
+2026-12-31T09:49:22.04Z,analizador_estadisticas_futbol,1.0.0,82,Futbol 11 Tools,MIT,"Calcula goles/90, asistencias/90, G+A/90, eficacia de remate e índice de contribución por demarcación."
+2026-12-31T09:55:05.176Z,destatis-client,0.1.0,83,cubasepp,MIT,"Unofficial client for GENESIS-Online, the database of the German Federal Statistical Office"
+2026-12-31T09:55:33.974Z,spin-yarn,0.1.0,78,SpinYarn contributors,MIT,"Small text helpers that respect emoji and every alphabet, with no core class touched unless you ask. No dependencies. Compiles natively with Spinel."
+2026-12-31T10:13:14.193Z,jugo,0.1.0,10,Atalanta Systems Ltd,BSD-2-Clause,FT4 and FT8 for Ruby
