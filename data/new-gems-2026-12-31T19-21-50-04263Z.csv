@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T17:36:01.947Z,strong_jobs,0.1.1,124,Rachael Ghorbani,MIT,"Compares your branch with main and warns when a change to an Active Job or Sidekiq job's arguments would break jobs already in the queue, or servers still running the old code."
+2026-12-31T17:38:00.84Z,spin-zone,0.1.1,148,Ruby Spins Maintainers,MIT,"Dependency-free IANA time zone library reading TZif v2/v3 zoneinfo files and POSIX TZ footer rules for UTC/local conversion, DST transitions, and local day bounds on CRuby and Spinel."
+2026-12-31T17:46:07.465Z,all_state_auto_transport_calculator,1.0.0,110,David Parker,MIT,A Ruby gem providing basic vehicle shipping distance and preparation utilities for All State to State Auto Transport.
+2026-12-31T18:40:26.263Z,stripe-fake,0.1.0,81,Jonathan MacGregor,MIT,"A Stripe that remembers, for the tests of Ruby applications. Experimental."
