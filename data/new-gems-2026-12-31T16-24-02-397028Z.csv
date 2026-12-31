@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2026-12-31T15:25:46.653Z,flagman,0.2.1,136,Niklas Babel,MIT,"Pure-Ruby, zero-runtime-dependency CI gate toolkit. Provides multi-language PR test-integrity diff guards (Ruby, JS/TS, Python, Go, Swift), zero-work and JUnit XML / Minitest gate verification with strict timeout and process-group supervision, fast-failing parallel CI step overlap for Rails 8.1+ co…"
+2026-12-31T15:30:34.659Z,strong_jobs,0.1.0,90,Rachael Ghorbani,MIT,"Compares your branch with main and warns when a change to an Active Job or Sidekiq job's arguments would break jobs already in the queue, or servers still running the old code."
+2026-12-31T15:36:04.697Z,ecsecute,1.0.0,85,James Paterni,MIT,"Interactively find an AWS ECS cluster, task and container, then run a command or open a shell in it."
