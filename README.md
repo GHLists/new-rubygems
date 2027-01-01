@@ -9,22 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2026-12-31 23:20 UTC
+## Latest list — 2027-01-01 02:18 UTC
 
-New gems created between 2026-12-31 22:20 UTC and 2026-12-31 23:20 UTC.
+New gems created between 2027-01-01 01:19 UTC and 2027-01-01 02:18 UTC.
 
-[Full CSV](data/new-gems-2026-12-31T23-20-20-063038Z.csv)
+[Full CSV](data/new-gems-2027-01-01T02-18-42-587962Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2026-12-31 22:27:18 | [spin-dial](https://rubygems.org/gems/spin-dial) | 0.1.0 | Ruby Spins contributors | MIT | Dial features up from 0.01% to 100%, allow specific actors, or shut a flag off… |
-| 2026-12-31 22:27:34 | [spin-reel](https://rubygems.org/gems/spin-reel) | 0.1.0 | Ruby Spins contributors | MIT | HTTP cassette recording and deterministic replay built on spin-trap (vcr equiva… |
-| 2026-12-31 22:50:05 | [rdoculous](https://rubygems.org/gems/rdoculous) | 1.0.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 22:50:05 | [rdoculous](https://rubygems.org/gems/rdoculous) | 1.0.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 22:50:05 | [rdoculous](https://rubygems.org/gems/rdoculous) | 1.0.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 22:50:05 | [rdoculous](https://rubygems.org/gems/rdoculous) | 1.0.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 22:50:05 | [rdoculous](https://rubygems.org/gems/rdoculous) | 1.0.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
-| 2026-12-31 22:50:05 | [rdoculous](https://rubygems.org/gems/rdoculous) | 1.0.0 | Kerrick Long | AGPL-3.0-or-later | RDoculous builds a documentation site for a Ruby project, with the docs of its… |
+| 2027-01-01 01:25:34 | [rutilus](https://rubygems.org/gems/rutilus) | 0.2.0 | Alberto Rocha | MIT | Rutilus is a lightweight, Hono-inspired Ruby web framework built on a Sans-I/O… |
+| 2027-01-01 01:45:55 | [arrivamail](https://rubygems.org/gems/arrivamail) | 0.2.1 | ArrivaMail | MIT | Thin, standard-library-only Ruby client for the ArrivaMail API: create inboxes,… |
 
 ## Data source
 

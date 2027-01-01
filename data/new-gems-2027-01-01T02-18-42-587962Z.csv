@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T01:25:34.447Z,rutilus,0.2.0,174,Alberto Rocha,MIT,"Rutilus is a lightweight, Hono-inspired Ruby web framework built on a Sans-I/O Fiber effect architecture for Cloudflare Workers via ruby.wasm. Routes, middleware, and business logic stay pure Ruby and test locally in milliseconds, while a thin edge host executes Cloudflare bindings (R2, D1, KV, fet…"
+2027-01-01T01:45:55.179Z,arrivamail,0.2.1,85,ArrivaMail,MIT,"Thin, standard-library-only Ruby client for the ArrivaMail API: create inboxes, send and reply, and block on wait_for_code / wait_for_link / wait_for_message with typed errors and Idempotency-Key support."
