@@ -1,0 +1,10 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T10:09:07.577Z,qrace,2027.1.0,27,Chalmers Next Labs AB,Apache-2.0,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device."
+2027-01-01T10:09:07.577Z,qrace,2027.1.0,27,Chalmers Next Labs AB,Apache-2.0,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device."
+2027-01-01T10:09:07.577Z,qrace,2027.1.0,27,Chalmers Next Labs AB,Apache-2.0,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device."
+2027-01-01T10:09:10.511Z,qrace-control,2027.1.0,28,Chalmers Next Labs AB,Apache-2.0,Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin stands in for the hardware.
+2027-01-01T10:09:10.511Z,qrace-control,2027.1.0,28,Chalmers Next Labs AB,Apache-2.0,Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin stands in for the hardware.
+2027-01-01T10:09:10.511Z,qrace-control,2027.1.0,28,Chalmers Next Labs AB,Apache-2.0,Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin stands in for the hardware.
+2027-01-01T10:09:15.123Z,qrace-tuner,2027.1.0,29,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-01T10:09:15.123Z,qrace-tuner,2027.1.0,29,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-01T10:09:15.123Z,qrace-tuner,2027.1.0,29,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.

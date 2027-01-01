@@ -9,15 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 09:19 UTC
+## Latest list — 2027-01-01 10:22 UTC
 
-New gems created between 2027-01-01 08:19 UTC and 2027-01-01 09:19 UTC.
+New gems created between 2027-01-01 09:19 UTC and 2027-01-01 10:22 UTC.
 
-[Full CSV](data/new-gems-2027-01-01T09-19-52-617624Z.csv)
+[Full CSV](data/new-gems-2027-01-01T10-22-36-461491Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 08:36:50 | [openproject-automatio](https://rubygems.org/gems/openproject-automatio) | 1.0.0 | Automatio | GPL-3.0-only | Write a comment that starts with @automatio and a question. An AI agent at auto… |
+| 2027-01-01 10:09:07 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 10:09:07 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 10:09:07 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 10:09:10 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 10:09:10 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 10:09:10 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 10:09:15 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 10:09:15 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 10:09:15 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
 
 ## Data source
 
