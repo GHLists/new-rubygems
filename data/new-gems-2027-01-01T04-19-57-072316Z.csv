@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T03:56:29.8Z,flux-asm,0.1.0,55,SuperInstance,MIT,"Pure Ruby implementation of the FLUX ISA v3.0 virtual machine. Includes a text assembler, bytecode disassembler, binary loader, and reference execution engine. Designed for FLUX bytecode generation, inspection, and agent coordination scripting."
