@@ -9,19 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 14:20 UTC
+## Latest list — 2027-01-01 15:21 UTC
 
-New gems created between 2027-01-01 13:21 UTC and 2027-01-01 14:20 UTC.
+New gems created between 2027-01-01 14:20 UTC and 2027-01-01 15:21 UTC.
 
-[Full CSV](data/new-gems-2027-01-01T14-20-12-596959Z.csv)
+[Full CSV](data/new-gems-2027-01-01T15-21-36-492934Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 13:31:51 | [rack-request-guard](https://rubygems.org/gems/rack-request-guard) | 0.2.0 | Request Guard contributors | MIT | Reject malformed URLs and common scanner probes before Rails routing |
-| 2027-01-01 13:32:06 | [registro-cadena-frio-lab](https://rubygems.org/gems/registro-cadena-frio-lab) | 0.1.0 | NBK Devs | MIT | Laboratory cold-chain temperature excursion calculator: minutes out of range, d… |
-| 2027-01-01 13:59:50 | [rbcv](https://rubygems.org/gems/rbcv) | 0.1.1 | Doiyun | MIT | Nearly all functions of OpenCV 5 with a Ruby-style API: image processing, video… |
-| 2027-01-01 14:08:10 | [akatsuki](https://rubygems.org/gems/akatsuki) | 0.1.0 | S.H. | BSD-2-Clause | Akatsuki builds a seL4 Microkit boot image from a Rails app's existing Dockerfi… |
-| 2027-01-01 14:19:21 | [spin-i18n](https://rubygems.org/gems/spin-i18n) | 0.1.0 | Ruby Spins contributors | MIT; Unicode-3.0 | Uses generated CLDR data loaded by language and plain Ruby translation catalogs. |
+| 2027-01-01 14:29:51 | [handrails](https://rubygems.org/gems/handrails) | 0.1.2 | Scott Gibson | MIT | A Rails engine that stores guided tours, serves each person the ones their role… |
+| 2027-01-01 14:56:29 | [yardwork](https://rubygems.org/gems/yardwork) | 0.1.0 | Quintin Adam | MIT | Yardwork gives every Git worktree a deterministic port slot, a Copy-on-Write cl… |
+| 2027-01-01 14:58:30 | [arrivamail](https://rubygems.org/gems/arrivamail) | 0.2.2 | ArrivaMail | MIT | Thin, standard-library-only Ruby client for the ArrivaMail API: create inboxes,… |
+| 2027-01-01 15:14:49 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 15:14:49 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 15:14:49 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 15:14:54 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 15:14:54 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 15:14:54 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 15:14:58 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 15:14:58 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 15:14:58 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.2 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 15:17:15 | [duoplus_market_notes](https://rubygems.org/gems/duoplus_market_notes) | 0.1.0 | Ethan Zhang | MIT | A small Ruby helper that turns weekly storefront notes (accounts, check minutes… |
 
 ## Data source
 

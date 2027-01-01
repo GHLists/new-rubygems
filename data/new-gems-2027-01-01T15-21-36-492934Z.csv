@@ -1,0 +1,14 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T14:29:51.242Z,handrails,0.1.2,184,Scott Gibson,MIT,"A Rails engine that stores guided tours, serves each person the ones their roles allow, marks what a tour created so they can keep or undo it, and voices narration. The @byscott-io/handrails npm package plays the tours in the browser."
+2027-01-01T14:56:29.324Z,yardwork,0.1.0,68,Quintin Adam,MIT,"Yardwork gives every Git worktree a deterministic port slot, a Copy-on-Write cloned PostgreSQL cluster (APFS clonefile / Linux reflink), an optional isolated Redis instance, automatic Rails boot wiring, safety guards against accidental shared-database drops, and an installable AI agent skill pack f…"
+2027-01-01T14:58:30.888Z,arrivamail,0.2.2,75,ArrivaMail,MIT,"Thin, standard-library-only Ruby client for the ArrivaMail API: create inboxes, send and reply, and block on wait_for_code / wait_for_link / wait_for_message with typed errors and Idempotency-Key support."
+2027-01-01T15:14:49.649Z,qrace,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device."
+2027-01-01T15:14:49.649Z,qrace,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device."
+2027-01-01T15:14:49.649Z,qrace,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,"Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device."
+2027-01-01T15:14:54.236Z,qrace-control,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin stands in for the hardware.
+2027-01-01T15:14:54.236Z,qrace-control,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin stands in for the hardware.
+2027-01-01T15:14:54.236Z,qrace-control,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin stands in for the hardware.
+2027-01-01T15:14:58.333Z,qrace-tuner,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-01T15:14:58.333Z,qrace-tuner,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-01T15:14:58.333Z,qrace-tuner,2027.1.2,0,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-01T15:17:15.645Z,duoplus_market_notes,0.1.0,0,Ethan Zhang,MIT,"A small Ruby helper that turns weekly storefront notes (accounts, check minutes, flagged stores) into a summary and a Markdown table. Includes a device-isolation checklist for sellers running several marketplace accounts."
