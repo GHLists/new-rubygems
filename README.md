@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 08:19 UTC
+## Latest list — 2027-01-01 09:19 UTC
 
-New gems created between 2027-01-01 07:19 UTC and 2027-01-01 08:19 UTC.
+New gems created between 2027-01-01 08:19 UTC and 2027-01-01 09:19 UTC.
 
-[Full CSV](data/new-gems-2027-01-01T08-19-40-988832Z.csv)
+[Full CSV](data/new-gems-2027-01-01T09-19-52-617624Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 07:35:06 | [qroom-client](https://rubygems.org/gems/qroom-client) | 0.1.0 | SuperInstance | MIT | qroom-client lets an agent be a guest in a qroom. It pairs a session with a roo… |
+| 2027-01-01 08:36:50 | [openproject-automatio](https://rubygems.org/gems/openproject-automatio) | 1.0.0 | Automatio | GPL-3.0-only | Write a comment that starts with @automatio and a question. An AI agent at auto… |
 
 ## Data source
 

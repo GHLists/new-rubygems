@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T08:36:50.211Z,openproject-automatio,1.0.0,80,Automatio,GPL-3.0-only,"Write a comment that starts with @automatio and a question. An AI agent at automatio.ai, a large language model with a web search, looks it up, and the answer with its sources appears as the next comment. Needs OpenProject."
