@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 06:19 UTC
+## Latest list — 2027-01-01 08:19 UTC
 
-New gems created between 2027-01-01 05:19 UTC and 2027-01-01 06:19 UTC.
+New gems created between 2027-01-01 07:19 UTC and 2027-01-01 08:19 UTC.
 
-[Full CSV](data/new-gems-2027-01-01T06-19-07-87969Z.csv)
+[Full CSV](data/new-gems-2027-01-01T08-19-40-988832Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 05:27:51 | [receipt-rail](https://rubygems.org/gems/receipt-rail) | 0.1.0 | SuperInstance Fleet | MIT | Built on the fleet-tape Ruby verifier: receipt-rail verify (multi-file fleet ve… |
-| 2027-01-01 06:07:35 | [fluent-plugin-automatio](https://rubygems.org/gems/fluent-plugin-automatio) | 1.0.0 | Automatio | MIT | Asks an AI agent at automatio.ai what causes a new error and how it is fixed. T… |
-| 2027-01-01 06:08:11 | [flux-conformance](https://rubygems.org/gems/flux-conformance) | 0.1.1 | SuperInstance | MIT | Independent conformance arbiter for the FLUX bytecode ISA dialects. Carries the… |
+| 2027-01-01 07:35:06 | [qroom-client](https://rubygems.org/gems/qroom-client) | 0.1.0 | SuperInstance | MIT | qroom-client lets an agent be a guest in a qroom. It pairs a session with a roo… |
 
 ## Data source
 

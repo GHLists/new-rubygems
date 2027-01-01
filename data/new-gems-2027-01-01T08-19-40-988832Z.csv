@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T07:35:06.632Z,qroom-client,0.1.0,93,SuperInstance,MIT,"qroom-client lets an agent be a guest in a qroom. It pairs a session with a room, calls room actions with the right capability, surfaces approval requests instead of silently granting them, follows the room's event log, and fold-verifies the log itself with the SAME canonical dialect the Rust kerne…"
