@@ -9,15 +9,23 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 20:20 UTC
+## Latest list — 2027-01-01 21:22 UTC
 
-New gems created between 2027-01-01 19:20 UTC and 2027-01-01 20:20 UTC.
+New gems created between 2027-01-01 20:20 UTC and 2027-01-01 21:22 UTC.
 
-[Full CSV](data/new-gems-2027-01-01T20-20-41-915261Z.csv)
+[Full CSV](data/new-gems-2027-01-01T21-22-50-048788Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 19:42:51 | [deik](https://rubygems.org/gems/deik) | 1.0.0 | Hallison Batista | MIT | Deik v1.0.0 (2027-01-01) |
+| 2027-01-01 20:48:35 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 20:48:35 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 20:48:35 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
+| 2027-01-01 20:48:42 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 20:48:42 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 20:48:42 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
+| 2027-01-01 20:48:45 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 20:48:45 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 20:48:45 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.4 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
 
 ## Data source
 
