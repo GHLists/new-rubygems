@@ -1,0 +1,5 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T10:27:27.831Z,vanraso,0.7.0,99,Vanraso,MIT,"Ruby client and ::Logger for Vanraso (https://vanraso.com). A logging call never blocks and never raises: entries buffer in a bounded queue and ship as NDJSON batches with retry and backoff (429-aware), drop-on-backpressure, and automatic enrichment (source, release, commit SHA, environment, hostna…"
+2027-01-01T10:37:41.521Z,stripe-fake,0.2.0,116,Jonathan MacGregor,MIT,"A Stripe that remembers, for the tests of Ruby applications. Experimental."
+2027-01-01T11:03:07.925Z,powertraces,0.1.0,62,PowerTraces contributors,Nonstandard,"Bodies, headers, users, database parameters and service calls on your OpenTelemetry spans, with sensitive fields masked."
+2027-01-01T11:09:58.509Z,rack-request-guard,0.1.0,45,Request Guard contributors,MIT,Reject malformed URLs and common scanner probes before Rails routing

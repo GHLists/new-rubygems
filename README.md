@@ -9,23 +9,18 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-01 10:22 UTC
+## Latest list — 2027-01-01 11:19 UTC
 
-New gems created between 2027-01-01 09:19 UTC and 2027-01-01 10:22 UTC.
+New gems created between 2027-01-01 10:22 UTC and 2027-01-01 11:19 UTC.
 
-[Full CSV](data/new-gems-2027-01-01T10-22-36-461491Z.csv)
+[Full CSV](data/new-gems-2027-01-01T11-19-31-409795Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 10:09:07 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
-| 2027-01-01 10:09:07 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
-| 2027-01-01 10:09:07 | [qrace](https://rubygems.org/gems/qrace) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Quantum circuits on OpenQASM 3: built, drawn, simulated and fitted to a device. |
-| 2027-01-01 10:09:10 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
-| 2027-01-01 10:09:10 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
-| 2027-01-01 10:09:10 | [qrace-control](https://rubygems.org/gems/qrace-control) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Compiles OpenQASM 3 programs for Qblox clusters and runs them there. A twin sta… |
-| 2027-01-01 10:09:15 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
-| 2027-01-01 10:09:15 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
-| 2027-01-01 10:09:15 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.0 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-01 10:27:27 | [vanraso](https://rubygems.org/gems/vanraso) | 0.7.0 | Vanraso | MIT | Ruby client and ::Logger for Vanraso (https://vanraso.com). A logging call neve… |
+| 2027-01-01 10:37:41 | [stripe-fake](https://rubygems.org/gems/stripe-fake) | 0.2.0 | Jonathan MacGregor | MIT | A Stripe that remembers, for the tests of Ruby applications. Experimental. |
+| 2027-01-01 11:03:07 | [powertraces](https://rubygems.org/gems/powertraces) | 0.1.0 | PowerTraces contributors | Nonstandard | Bodies, headers, users, database parameters and service calls on your OpenTelem… |
+| 2027-01-01 11:09:58 | [rack-request-guard](https://rubygems.org/gems/rack-request-guard) | 0.1.0 | Request Guard contributors | MIT | Reject malformed URLs and common scanner probes before Rails routing |
 
 ## Data source
 
