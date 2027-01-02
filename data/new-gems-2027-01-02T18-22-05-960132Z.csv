@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T17:28:49.657Z,fdp-index-mcp,0.1.1,107,Mark D. Wilkinson,MIT,"Lets AI agents (Claude, Hermes and other MCP clients) explore a FAIR Data Point Index: keyword search, the kinds of data service it lists, the services of one kind with their endpoints, everything the index holds about one record, and read-only SPARQL where the index allows it. Works with a Lean FD…"
+2027-01-02T17:38:55.609Z,rostrum,0.6.0,135,setdef,AGPL-3.0-or-later,"Films made into files: a picture for every frame, shot by a camera you choose, a WAVE file for the score, and a video of both"
+2027-01-02T17:38:56.977Z,rostrum-asobi,0.7.0,107,setdef,AGPL-3.0-or-later; MIT-0,"A camera for Rostrum that draws films with asobi in Chrome, and asobi's pictures as Rostrum's"
+2027-01-02T17:38:58.169Z,rostrum-core_graphics,0.4.0,119,setdef,AGPL-3.0-or-later,"A camera for Rostrum that draws films with Apple's Core Graphics and Core Text on macOS, through Step"
+2027-01-02T17:38:59.368Z,rostrum-lota,0.4.0,132,setdef,AGPL-3.0-or-later,"A camera for Rostrum that draws films with Lota, LÖVE's engine for Ruby, inside a Lota game"
+2027-01-02T17:43:58.898Z,motive,0.2.0,93,setdef,AGPL-3.0-or-later,Motive is a Ruby gem that installs and loads the gems for making things that move and sound
+2027-01-02T17:51:53.446Z,fbtxt-micro,0.0.1,81,Gerald Bauer,Public Domain,"fbtxt-micro - football.txt, the micro edition - (reference) lexer, parser & more"
