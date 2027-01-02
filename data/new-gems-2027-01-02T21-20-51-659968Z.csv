@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T21:12:52.034Z,chrysalid,0.1.0,4,"Love Wins Media, Inc.",MIT,"A Rake task (and command) that turns a Ruby gem's source checkout into a Crystal shard of typed wrappers for the ruby_interop shard, from the gem's RBS or RBI signatures or, without any, by reflection."
