@@ -9,17 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 12:21 UTC
+## Latest list — 2027-01-02 13:22 UTC
 
-New gems created between 2027-01-02 11:18 UTC and 2027-01-02 12:21 UTC.
+New gems created between 2027-01-02 12:21 UTC and 2027-01-02 13:22 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T12-21-29-10071Z.csv)
+[Full CSV](data/new-gems-2027-01-02T13-22-23-3967Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 11:24:51 | [genmagic](https://rubygems.org/gems/genmagic) | 0.1.0 | GenMagic | MIT | Zero-dependency Ruby client for the GenMagic OpenAI-compatible multimodal API.… |
-| 2027-01-02 11:31:47 | [mailsarecheap](https://rubygems.org/gems/mailsarecheap) | 1.1.0 | mailsarecheap | MIT | The mailsarecheap API: transactional email, newsletters, domains and webhooks. |
-| 2027-01-02 12:12:38 | [ruby-ai-panel](https://rubygems.org/gems/ruby-ai-panel) | 0.1.0 | mPhpMaster | MIT | Mount it in a Rails app: staff ask in their own words, in Arabic or English, an… |
+| 2027-01-02 13:08:50 | [getread](https://rubygems.org/gems/getread) | 0.1.0 | getread | MIT | Email delivery, signed inbound notifications, and Action Mailer support. |
+| 2027-01-02 13:11:31 | [mailsarecheap](https://rubygems.org/gems/mailsarecheap) | 1.2.0 | mailsarecheap | MIT | The mailsarecheap API: transactional email, newsletters, domains and webhooks. |
 
 ## Data source
 
