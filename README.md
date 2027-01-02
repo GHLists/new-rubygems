@@ -9,15 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 14:21 UTC
+## Latest list — 2027-01-02 15:22 UTC
 
-New gems created between 2027-01-02 13:22 UTC and 2027-01-02 14:21 UTC.
+New gems created between 2027-01-02 14:21 UTC and 2027-01-02 15:22 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T14-21-45-834297Z.csv)
+[Full CSV](data/new-gems-2027-01-02T15-22-10-37987Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 13:58:02 | [mutagenic](https://rubygems.org/gems/mutagenic) | 1.1.0 | Metehan Gulac | MIT | Breaks the lines a branch changed, one at a time, and runs the specs that cover… |
+| 2027-01-02 14:54:50 | [imhuman](https://rubygems.org/gems/imhuman) | 1.0.0 | ImHuman | MIT | Zero-dependency Ruby SDK and CLI for ImHuman (https://imhuman.cc). Detect renam… |
 
 ## Data source
 

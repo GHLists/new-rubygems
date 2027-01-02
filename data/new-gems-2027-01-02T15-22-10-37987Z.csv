@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T14:54:50.874Z,imhuman,1.0.0,75,ImHuman,MIT,"Zero-dependency Ruby SDK and CLI for ImHuman (https://imhuman.cc). Detect renamed-variable AI copy-paste clones locally with alpha-renamed structural AST hashing, generate line-anchored oral-defense probes, and run live federal CMS NPI and ORCID v3.0 verification lookups."
