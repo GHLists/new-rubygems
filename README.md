@@ -9,16 +9,16 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 05:19 UTC
+## Latest list — 2027-01-02 06:21 UTC
 
-New gems created between 2027-01-02 04:23 UTC and 2027-01-02 05:19 UTC.
+New gems created between 2027-01-02 05:19 UTC and 2027-01-02 06:21 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T05-19-45-521895Z.csv)
+[Full CSV](data/new-gems-2027-01-02T06-21-48-461844Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 04:29:31 | [pragon](https://rubygems.org/gems/pragon) | 2027.01.01 | Rafael Peña-Azar | MIT | Configures your applications with verified, reversible steps, and keeps checkin… |
-| 2027-01-02 05:09:11 | [polisd](https://rubygems.org/gems/polisd) | 0.3.0 | Will | MIT; Apache-2.0 | Pure-Ruby SDK for the Polis Daemon (polisd), LUPUM's local-first coordination w… |
+| 2027-01-02 05:26:26 | [ngesend](https://rubygems.org/gems/ngesend) | 1.0.0 | ngesend | MIT | Zero-dependency Ruby client, webhook signature verifier, and optional Rails Act… |
+| 2027-01-02 05:29:25 | [aluicons-rails](https://rubygems.org/gems/aluicons-rails) | 0.3.0 | Denise Bueno | MIT | Outline icons designed by Denise Bueno, inlined as SVG by a view helper. Names… |
 
 ## Data source
 

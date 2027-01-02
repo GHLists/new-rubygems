@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T05:26:26.431Z,ngesend,1.0.0,106,ngesend,MIT,"Zero-dependency Ruby client, webhook signature verifier, and optional Rails ActionMailer delivery method for ngesend (https://ngesend.dev)."
+2027-01-02T05:29:25.118Z,aluicons-rails,0.3.0,106,Denise Bueno,MIT,"Outline icons designed by Denise Bueno, inlined as SVG by a view helper. Names follow current Lucide names; older names resolve as aliases. Optional lucide_icon compatibility for a drop-in swap."
