@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-01T23:33:56.662Z,xy,0.1.0,94,Juha Korpela,Apache-2.0,"Ruby port of the declarative API of the Python charting library xy. Uses the same Rust core, as a native extension, and the same WebGL2 client. Exports HTML, SVG, PNG, PDF, JPEG and WebP. Installing it needs cargo."
+2027-01-01T23:55:15.073Z,elx_app,0.7.2,102,Didier Belot,MIT,"ElxApp gives Ruby command-line applications a predictable lifecycle, reusable option groups, YAML configuration with file, reader, vars and builder plugins, level-aware formatted output, command execution helpers, and file-generation utilities."
