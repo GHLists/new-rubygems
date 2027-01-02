@@ -1,0 +1,8 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T19:03:30.631Z,automationhub,1.0.0,55,Ashish Goswami,MIT,"AutomationHub provides a declarative, DAG-based workflow orchestration engine with local SQLite persistence, plugin extensibility, and concurrency control."
+2027-01-02T19:10:58.02Z,gagarchive,0.1.1,15,Gagarchive contributors,0BSD,Read and write Gagarchive files and pack directories
+2027-01-02T19:10:58.02Z,gagarchive,0.1.1,15,Gagarchive contributors,0BSD,Read and write Gagarchive files and pack directories
+2027-01-02T19:10:58.02Z,gagarchive,0.1.1,15,Gagarchive contributors,0BSD,Read and write Gagarchive files and pack directories
+2027-01-02T19:11:09.244Z,gagarchive-s3,0.1.1,12,Gagarchive contributors,0BSD,Amazon S3 support for gagarchive
+2027-01-02T19:11:09.244Z,gagarchive-s3,0.1.1,12,Gagarchive contributors,0BSD,Amazon S3 support for gagarchive
+2027-01-02T19:11:09.244Z,gagarchive-s3,0.1.1,12,Gagarchive contributors,0BSD,Amazon S3 support for gagarchive
