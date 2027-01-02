@@ -9,19 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 01:19 UTC
+## Latest list — 2027-01-02 02:19 UTC
 
-New gems created between 2027-01-02 00:21 UTC and 2027-01-02 01:19 UTC.
+New gems created between 2027-01-02 01:19 UTC and 2027-01-02 02:19 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T01-19-43-405692Z.csv)
+[Full CSV](data/new-gems-2027-01-02T02-19-19-883458Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 00:57:08 | [mutagenic](https://rubygems.org/gems/mutagenic) | 1.0.1 | Metehan Gulac | MIT | Breaks the lines a branch changed, one at a time, and runs the specs that cover… |
-| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
-| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
-| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
-| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
+| 2027-01-02 01:44:25 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.6 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-02 01:44:25 | [qrace-tuner](https://rubygems.org/gems/qrace-tuner) | 2027.1.6 | Chalmers Next Labs AB | Apache-2.0 | Tunes up superconducting qubits through qrace-control. |
+| 2027-01-02 01:46:15 | [suprsonic](https://rubygems.org/gems/suprsonic) | 0.1.1 | Suprsonic (O-mega Enterprise,… | MIT | Zero-dependency Ruby SDK, CLI, and RubyLLM/Rails/Sidekiq tool client for Suprso… |
 
 ## Data source
 

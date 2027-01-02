@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T01:44:25.076Z,qrace-tuner,2027.1.6,44,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-02T01:44:25.076Z,qrace-tuner,2027.1.6,44,Chalmers Next Labs AB,Apache-2.0,Tunes up superconducting qubits through qrace-control.
+2027-01-02T01:46:15.295Z,suprsonic,0.1.1,118,"Suprsonic (O-mega Enterprise, Inc.)",MIT,"Zero-dependency Ruby SDK, CLI, and RubyLLM/Rails/Sidekiq tool client for Suprsonic (https://suprsonic.ai). Call Google Search, anti-bot JS-to-Markdown scraping, YouTube/TikTok/IG/FB video downloads & captions, B2B company/email enrichment, text-to-speech, and image generation with one API key. Fail…"
