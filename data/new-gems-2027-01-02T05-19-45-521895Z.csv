@@ -1,0 +1,3 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T04:29:31.581Z,pragon,2027.01.01,189,Rafael Peña-Azar,MIT,"Configures your applications with verified, reversible steps, and keeps checking that they stay as you declared them."
+2027-01-02T05:09:11.263Z,polisd,0.3.0,45,Will,MIT; Apache-2.0,"Pure-Ruby SDK for the Polis Daemon (polisd), LUPUM's local-first coordination wire protocol and client (https://lupum.io/). Implements canonical polis.local.v2 validation, encoding, correlated reply decoding, and the private UnixDoor socket client over Ruby stdlib UNIXSocket with zero native compil…"
