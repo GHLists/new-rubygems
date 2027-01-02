@@ -9,30 +9,27 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 03:19 UTC
+## Latest list — 2027-01-02 04:23 UTC
 
-New gems created between 2027-01-02 02:19 UTC and 2027-01-02 03:19 UTC.
+New gems created between 2027-01-02 03:19 UTC and 2027-01-02 04:23 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T03-19-13-658226Z.csv)
+[Full CSV](data/new-gems-2027-01-02T04-23-01-140657Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 02:27:23 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.2 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 03:08:28 | [graining](https://rubygems.org/gems/graining) | 0.1.0 | setdef | AGPL-3.0-or-later | Graining is a Ruby gem that makes procedural textures |
-| 2027-01-02 03:08:45 | [french_curve](https://rubygems.org/gems/french_curve) | 0.1.0 | setdef | AGPL-3.0-or-later | French Curve is a Ruby gem that draws smooth lines and outlines, and lets a pro… |
-| 2027-01-02 03:09:06 | [picture_plane](https://rubygems.org/gems/picture_plane) | 0.1.0 | setdef | AGPL-3.0-or-later | Picture Plane is a Ruby gem that turns places in space into outlines on a pictu… |
-| 2027-01-02 03:09:47 | [pantomime](https://rubygems.org/gems/pantomime) | 0.1.0 | setdef | AGPL-3.0-or-later | Pantomime is a Ruby gem for posing figures |
-| 2027-01-02 03:10:04 | [dailies](https://rubygems.org/gems/dailies) | 0.1.0 | setdef | AGPL-3.0-or-later | Dailies is a Ruby gem that watches films made in code, and reports what happens… |
-| 2027-01-02 03:11:57 | [lighting](https://rubygems.org/gems/lighting) | 0.1.0 | setdef | AGPL-3.0-or-later | Lighting is a Ruby gem that works out how light falls from the light sources in… |
-| 2027-01-02 03:17:41 | [rostrum](https://rubygems.org/gems/rostrum) | 0.5.0 | setdef | AGPL-3.0-or-later | Films made into files: a picture for every frame, shot by a camera you choose,… |
-| 2027-01-02 03:18:10 | [ratatui-interact](https://rubygems.org/gems/ratatui-interact) | 0.1.1 | Tim Lee | MIT | ratatui-interact brings the focus and the mouse handling of the ratatui-interac… |
-| 2027-01-02 03:18:11 | [ratatui-tui-widgets](https://rubygems.org/gems/ratatui-tui-widgets) | 0.1.2 | Tim Lee | MIT | ratatui-tui-widgets brings the tui-widgets collection to ratatui-rb: a playing… |
+| 2027-01-02 03:24:43 | [lota](https://rubygems.org/gems/lota) | 0.10.0 | Kerrick Long | AGPL-3.0-or-later | == Make 2D Games in Ruby Lota is a Ruby gem for making 2D games. It builds a mo… |
+| 2027-01-02 03:24:43 | [lota](https://rubygems.org/gems/lota) | 0.10.0 | Kerrick Long | AGPL-3.0-or-later | == Make 2D Games in Ruby Lota is a Ruby gem for making 2D games. It builds a mo… |
+| 2027-01-02 03:24:43 | [lota](https://rubygems.org/gems/lota) | 0.10.0 | Kerrick Long | AGPL-3.0-or-later | == Make 2D Games in Ruby Lota is a Ruby gem for making 2D games. It builds a mo… |
+| 2027-01-02 03:24:43 | [lota](https://rubygems.org/gems/lota) | 0.10.0 | Kerrick Long | AGPL-3.0-or-later | == Make 2D Games in Ruby Lota is a Ruby gem for making 2D games. It builds a mo… |
+| 2027-01-02 03:24:43 | [lota](https://rubygems.org/gems/lota) | 0.10.0 | Kerrick Long | AGPL-3.0-or-later | == Make 2D Games in Ruby Lota is a Ruby gem for making 2D games. It builds a mo… |
+| 2027-01-02 03:24:43 | [lota](https://rubygems.org/gems/lota) | 0.10.0 | Kerrick Long | AGPL-3.0-or-later | == Make 2D Games in Ruby Lota is a Ruby gem for making 2D games. It builds a mo… |
+| 2027-01-02 03:41:36 | [pragon](https://rubygems.org/gems/pragon) | 0.14.0 | Rafael Peña-Azar | MIT | Configures your applications with verified, reversible steps, and keeps checkin… |
+| 2027-01-02 03:54:40 | [rostrum](https://rubygems.org/gems/rostrum) | 0.5.1 | setdef | AGPL-3.0-or-later | Films made into files: a picture for every frame, shot by a camera you choose,… |
+| 2027-01-02 03:54:42 | [rostrum-asobi](https://rubygems.org/gems/rostrum-asobi) | 0.5.5 | setdef | AGPL-3.0-or-later; MIT-0 | A camera for Rostrum that draws films with asobi in Chrome, and asobi's picture… |
+| 2027-01-02 03:54:43 | [rostrum-core_graphics](https://rubygems.org/gems/rostrum-core_graphics) | 0.3.1 | setdef | AGPL-3.0-or-later | A camera for Rostrum that draws films with Apple's Core Graphics and Core Text… |
+| 2027-01-02 03:54:45 | [rostrum-lota](https://rubygems.org/gems/rostrum-lota) | 0.3.1 | setdef | AGPL-3.0-or-later | A camera for Rostrum that draws films with Lota, LÖVE's engine for Ruby, inside… |
+| 2027-01-02 03:54:46 | [rostrum-projector](https://rubygems.org/gems/rostrum-projector) | 0.2.2 | setdef | AGPL-3.0-or-later | The command for a film made with Rostrum: shows it in asobi's live view while y… |
+| 2027-01-02 04:04:15 | [motive](https://rubygems.org/gems/motive) | 0.1.0 | setdef | AGPL-3.0-or-later | Motive is a Ruby gem that installs and loads the gems for making things that mo… |
 
 ## Data source
 
