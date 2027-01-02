@@ -1,0 +1,17 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T02:27:23.873Z,rustycop,0.0.2,45,Daniel Pepper,MIT,"Runs RuboCop's cops natively, and everything else through your project's own RuboCop."
+2027-01-02T03:08:28.256Z,graining,0.1.0,45,setdef,AGPL-3.0-or-later,Graining is a Ruby gem that makes procedural textures
+2027-01-02T03:08:45.535Z,french_curve,0.1.0,43,setdef,AGPL-3.0-or-later,"French Curve is a Ruby gem that draws smooth lines and outlines, and lets a program measure, follow, and reshape them"
+2027-01-02T03:09:06.164Z,picture_plane,0.1.0,48,setdef,AGPL-3.0-or-later,Picture Plane is a Ruby gem that turns places in space into outlines on a picture
+2027-01-02T03:09:47.794Z,pantomime,0.1.0,41,setdef,AGPL-3.0-or-later,Pantomime is a Ruby gem for posing figures
+2027-01-02T03:10:04.583Z,dailies,0.1.0,41,setdef,AGPL-3.0-or-later,"Dailies is a Ruby gem that watches films made in code, and reports what happens in them"
+2027-01-02T03:11:57.503Z,lighting,0.1.0,20,setdef,AGPL-3.0-or-later,"Lighting is a Ruby gem that works out how light falls from the light sources in a scene, incident and reflected, diffuse and specular"
+2027-01-02T03:17:41.065Z,rostrum,0.5.0,0,setdef,AGPL-3.0-or-later,"Films made into files: a picture for every frame, shot by a camera you choose, a WAVE file for the score, and a video of both"
+2027-01-02T03:18:10.179Z,ratatui-interact,0.1.1,0,Tim Lee,MIT,"ratatui-interact brings the focus and the mouse handling of the ratatui-interact crate to ratatui-rb: a focus manager that keeps the order of the components, a mouse router that sends the events to the component under the cursor and a router that ties the two together. It is pure Ruby, so installin…"
+2027-01-02T03:18:11.823Z,ratatui-tui-widgets,0.1.2,0,Tim Lee,MIT,"ratatui-tui-widgets brings the tui-widgets collection to ratatui-rb: a playing card, popup, equalizer, box and pixel text, text prompt, QR code and scrollable buffer. This extension is pure Ruby; the core dependency has its own native build requirements."
