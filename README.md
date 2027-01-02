@@ -9,17 +9,15 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 08:21 UTC
+## Latest list — 2027-01-02 09:20 UTC
 
-New gems created between 2027-01-02 07:21 UTC and 2027-01-02 08:21 UTC.
+New gems created between 2027-01-02 08:21 UTC and 2027-01-02 09:20 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T08-21-52-234896Z.csv)
+[Full CSV](data/new-gems-2027-01-02T09-20-50-887787Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 07:37:34 | [fastlane-plugin-before_launch](https://rubygems.org/gems/fastlane-plugin-before_launch) | 1.0.0 | LaunchYay | MIT | Reads the addresses from your fastlane metadata and opens each one: does it ans… |
-| 2027-01-02 07:48:40 | [fluent-plugin-before-launch](https://rubygems.org/gems/fluent-plugin-before-launch) | 1.0.0 | LaunchYay | MIT | Fluentd input plugin: opens your web pages at an interval and gives a record of… |
-| 2027-01-02 07:49:45 | [fluent-plugin-skip-the-rest](https://rubygems.org/gems/fluent-plugin-skip-the-rest) | 1.0.0 | Skip The Rest | MIT | Fluentd input plugin: gives a record a day of what each online tool you use cos… |
+| 2027-01-02 08:36:03 | [mailsarecheap](https://rubygems.org/gems/mailsarecheap) | 1.0.0 | mailsarecheap | MIT | The mailsarecheap API: transactional email, newsletters, domains and webhooks. |
 
 ## Data source
 
