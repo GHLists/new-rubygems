@@ -9,16 +9,19 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 00:21 UTC
+## Latest list — 2027-01-02 01:19 UTC
 
-New gems created between 2027-01-01 23:19 UTC and 2027-01-02 00:21 UTC.
+New gems created between 2027-01-02 00:21 UTC and 2027-01-02 01:19 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T00-21-04-943599Z.csv)
+[Full CSV](data/new-gems-2027-01-02T01-19-43-405692Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-01 23:33:56 | [xy](https://rubygems.org/gems/xy) | 0.1.0 | Juha Korpela | Apache-2.0 | Ruby port of the declarative API of the Python charting library xy. Uses the sa… |
-| 2027-01-01 23:55:15 | [elx_app](https://rubygems.org/gems/elx_app) | 0.7.2 | Didier Belot | MIT | ElxApp gives Ruby command-line applications a predictable lifecycle, reusable o… |
+| 2027-01-02 00:57:08 | [mutagenic](https://rubygems.org/gems/mutagenic) | 1.0.1 | Metehan Gulac | MIT | Breaks the lines a branch changed, one at a time, and runs the specs that cover… |
+| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
+| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
+| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
+| 2027-01-02 01:08:18 | [crosslint](https://rubygems.org/gems/crosslint) | 0.10.1 | setdef | MIT | CrossLint is a linter for the rules that span files, in any project and any lan… |
 
 ## Data source
 
