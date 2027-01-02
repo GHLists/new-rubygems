@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T11:24:51.934Z,genmagic,0.1.0,107,GenMagic,MIT,"Zero-dependency Ruby client for the GenMagic OpenAI-compatible multimodal API. Run Meta Muse Video 2, Seedance 2.6, Kling 4.5, Wan 3.0, Veo 3.1, Nano Banana 3, FLUX 3, Lyria 4 music, and 480+ models with upfront quotes, max_cost_cents spend caps, automatic fallbacks, batches up to 100 items, and fr…"
+2027-01-02T11:31:47.723Z,mailsarecheap,1.1.0,153,mailsarecheap,MIT,"The mailsarecheap API: transactional email, newsletters, domains and webhooks."
+2027-01-02T12:12:38.561Z,ruby-ai-panel,0.1.0,0,mPhpMaster,MIT,"Mount it in a Rails app: staff ask in their own words, in Arabic or English, and the assistant searches, adds up, creates, updates and deletes through your models. Nothing is written before the user confirms it on a card, and your own permission rules are asked each time."

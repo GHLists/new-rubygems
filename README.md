@@ -9,22 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 10:21 UTC
+## Latest list — 2027-01-02 12:21 UTC
 
-New gems created between 2027-01-02 09:20 UTC and 2027-01-02 10:21 UTC.
+New gems created between 2027-01-02 11:18 UTC and 2027-01-02 12:21 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T10-21-44-398389Z.csv)
+[Full CSV](data/new-gems-2027-01-02T12-21-29-10071Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 09:53:26 | [rustycop](https://rubygems.org/gems/rustycop) | 0.0.3 | Daniel Pepper | MIT | Runs RuboCop's cops natively, and everything else through your project's own Ru… |
-| 2027-01-02 10:03:38 | [moonshot-design-system](https://rubygems.org/gems/moonshot-design-system) | 0.2.1 | Moonshot | MIT | Reusable Rails interface components for Moonshot applications |
+| 2027-01-02 11:24:51 | [genmagic](https://rubygems.org/gems/genmagic) | 0.1.0 | GenMagic | MIT | Zero-dependency Ruby client for the GenMagic OpenAI-compatible multimodal API.… |
+| 2027-01-02 11:31:47 | [mailsarecheap](https://rubygems.org/gems/mailsarecheap) | 1.1.0 | mailsarecheap | MIT | The mailsarecheap API: transactional email, newsletters, domains and webhooks. |
+| 2027-01-02 12:12:38 | [ruby-ai-panel](https://rubygems.org/gems/ruby-ai-panel) | 0.1.0 | mPhpMaster | MIT | Mount it in a Rails app: staff ask in their own words, in Arabic or English, an… |
 
 ## Data source
 
