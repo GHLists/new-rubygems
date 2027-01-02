@@ -1,0 +1,11 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T15:30:58.287Z,gagarchive,0.1.0,54,Gagarchive contributors,0BSD,Read and write Gagarchive files and pack directories
+2027-01-02T15:30:58.287Z,gagarchive,0.1.0,54,Gagarchive contributors,0BSD,Read and write Gagarchive files and pack directories
+2027-01-02T15:30:58.287Z,gagarchive,0.1.0,54,Gagarchive contributors,0BSD,Read and write Gagarchive files and pack directories
+2027-01-02T15:31:02.663Z,gagarchive-s3,0.1.0,50,Gagarchive contributors,0BSD,Amazon S3 support for gagarchive
+2027-01-02T15:31:02.663Z,gagarchive-s3,0.1.0,50,Gagarchive contributors,0BSD,Amazon S3 support for gagarchive
+2027-01-02T15:31:02.663Z,gagarchive-s3,0.1.0,50,Gagarchive contributors,0BSD,Amazon S3 support for gagarchive
+2027-01-02T15:31:44.833Z,ai_canadian_workflow_roi,1.0.0,91,Artem Varganych — AI Canadian.Top,MIT,"Practical Ruby ROI calculator by AI Canadian.Top (Calgary, Alberta, Canada) quantifying weekly admin savings, lead response speedup, and payback period for Canadian SMB AI workflow deployments."
+2027-01-02T15:33:09.604Z,vbrothers_ai_governance,1.0.0,94,Maksym Varhanych — V Brothers AI Consulting,MIT,Fractional AI consulting governance & TCO calculator by V Brothers AI Consulting (Calgary & North America) comparing embedded fractional AI engineering teams against full-time ML hiring and stalled pilot programs.
+2027-01-02T16:04:21.734Z,mutagenic,1.2.0,79,Metehan Gulac,MIT,"Breaks the lines a branch changed, one at a time, and runs the specs that cover them. What still passes is a line nobody checks. For Rails with RSpec or Minitest, and for plain Ruby with RSpec."
+2027-01-02T16:19:37.815Z,pragon,2027.01.02,0,Rafael Peña-Azar,MIT,"Creates and configures your applications with verified, reversible steps, and keeps checking that they stay as you declared them."
