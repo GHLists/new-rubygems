@@ -1,0 +1,12 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T19:43:41.089Z,shiori,0.1.0,88,Renato Nitta,MIT,"Builds Markdown, ERB, and Tailwind CSS into static HTML. No Node.js required."
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T19:50:15.207Z,alibi,0.6.1,51,setdef,MIT,Checks files in any language against an alibi file that records each suppression and its reason
+2027-01-02T20:06:57.449Z,construction,0.0.1,52,setdef,AGPL-3.0-or-later,"Construction is a Ruby gem for building solid things, such as a bottle, a house, or thick letters. This version only holds its name, and can't build anything yet"
+2027-01-02T20:07:05.501Z,sculpture,0.0.1,51,setdef,AGPL-3.0-or-later,"Sculpture is a Ruby gem for shaping things that are soft or alive, such as a face, an animal, or a cushion. This version only holds its name, and can't shape anything yet"
+2027-01-02T20:11:09.344Z,pay-polar,0.1.1,29,Alexey Poimtsev,MIT,"Adds Polar (polar.sh) to Pay: customers, hosted checkout, subscriptions, orders, refunds, the customer portal and verified webhooks."
