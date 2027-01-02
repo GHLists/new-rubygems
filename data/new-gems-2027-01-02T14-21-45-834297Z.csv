@@ -1,0 +1,2 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T13:58:02.07Z,mutagenic,1.1.0,99,Metehan Gulac,MIT,"Breaks the lines a branch changed, one at a time, and runs the specs that cover them. What still passes is a line nobody checks. For Rails with RSpec or Minitest, and for plain Ruby with RSpec."
