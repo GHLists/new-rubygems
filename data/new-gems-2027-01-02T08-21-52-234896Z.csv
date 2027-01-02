@@ -1,0 +1,4 @@
+created_at,gem,version,downloads,author,licenses,description
+2027-01-02T07:37:34.049Z,fastlane-plugin-before_launch,1.0.0,84,LaunchYay,MIT,"Reads the addresses from your fastlane metadata and opens each one: does it answer, is it still a test page, does a shared link show a picture. So the reviewer isn't the first to see a dead support page."
+2027-01-02T07:48:40.706Z,fluent-plugin-before-launch,1.0.0,81,LaunchYay,MIT,"Fluentd input plugin: opens your web pages at an interval and gives a record of each, with what a visitor, a chat app or a search engine would trip over and whether that changed."
+2027-01-02T07:49:45.594Z,fluent-plugin-skip-the-rest,1.0.0,76,Skip The Rest,MIT,"Fluentd input plugin: gives a record a day of what each online tool you use costs for your number of people, with the maker's own page behind the price, and says when it changed."

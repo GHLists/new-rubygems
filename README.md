@@ -9,16 +9,17 @@ the previous list and commits one CSV per run to [`data/`](data/), e.g.
 
 Read the latest list below.
 
-## Latest list — 2027-01-02 06:21 UTC
+## Latest list — 2027-01-02 08:21 UTC
 
-New gems created between 2027-01-02 05:19 UTC and 2027-01-02 06:21 UTC.
+New gems created between 2027-01-02 07:21 UTC and 2027-01-02 08:21 UTC.
 
-[Full CSV](data/new-gems-2027-01-02T06-21-48-461844Z.csv)
+[Full CSV](data/new-gems-2027-01-02T08-21-52-234896Z.csv)
 
 | Created (UTC) | Gem | Version | Author | Licenses | Description |
 | :------------ | :-- | :------ | :----- | :------- | :---------- |
-| 2027-01-02 05:26:26 | [ngesend](https://rubygems.org/gems/ngesend) | 1.0.0 | ngesend | MIT | Zero-dependency Ruby client, webhook signature verifier, and optional Rails Act… |
-| 2027-01-02 05:29:25 | [aluicons-rails](https://rubygems.org/gems/aluicons-rails) | 0.3.0 | Denise Bueno | MIT | Outline icons designed by Denise Bueno, inlined as SVG by a view helper. Names… |
+| 2027-01-02 07:37:34 | [fastlane-plugin-before_launch](https://rubygems.org/gems/fastlane-plugin-before_launch) | 1.0.0 | LaunchYay | MIT | Reads the addresses from your fastlane metadata and opens each one: does it ans… |
+| 2027-01-02 07:48:40 | [fluent-plugin-before-launch](https://rubygems.org/gems/fluent-plugin-before-launch) | 1.0.0 | LaunchYay | MIT | Fluentd input plugin: opens your web pages at an interval and gives a record of… |
+| 2027-01-02 07:49:45 | [fluent-plugin-skip-the-rest](https://rubygems.org/gems/fluent-plugin-skip-the-rest) | 1.0.0 | Skip The Rest | MIT | Fluentd input plugin: gives a record a day of what each online tool you use cos… |
 
 ## Data source
 
